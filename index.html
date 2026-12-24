@@ -1602,21 +1602,7 @@ const capi=s=>s.charAt(0).toUpperCase()+s.slice(1);
 
 /* ---------- sound ---------- */
 let AC=null;
-// iPhone and iPad: Web Audio follows the ring/silent switch unless the page asks for "playback",
-// and it only starts from inside a tap. So ask for playback, and wake the sound on every tap.
-function wantPlayback(){ try{ if(navigator.audioSession&&navigator.audioSession.type!=='playback') navigator.audioSession.type='playback'; }catch(e){} }
-wantPlayback();
-function ac(){ if(!AC){ wantPlayback(); try{ AC=new (window.AudioContext||window.webkitAudioContext)(); }catch(e){} } if(AC&&AC.state!=='running'&&AC.state!=='closed'){ try{AC.resume();}catch(e){} } return AC; }
-let silentEl=null;
-function audioUnlock(){ wantPlayback(); const a=ac(); if(!a) return;
-  if(a.state!=='running'){ try{ const b=a.createBuffer(1,1,22050), src=a.createBufferSource(); src.buffer=b; src.connect(a.destination); src.start(0); }catch(e){} }
-  // Older iOS has no audioSession: a short silent media clip moves the page to "playback" so the silent switch doesn't mute it.
-  if(!navigator.audioSession&&!silentEl&&/iP(hone|ad|od)|Macintosh/.test(navigator.userAgent)&&'ontouchend' in document){ try{
-    silentEl=document.createElement('audio'); silentEl.setAttribute('playsinline',''); silentEl.setAttribute('x-webkit-airplay','deny'); silentEl.preload='auto'; silentEl.loop=false;
-    silentEl.src='data:audio/wav;base64,UklGRkQDAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YSADAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==';
-    const pr=silentEl.play(); if(pr&&pr.catch) pr.catch(()=>{ silentEl=null; }); }catch(e){ silentEl=null; } } }
-['touchend','pointerup','click','keydown'].forEach(ev=>document.addEventListener(ev,audioUnlock,{capture:true,passive:true}));
-document.addEventListener('visibilitychange',()=>{ if(!document.hidden&&AC&&AC.state!=='running'&&AC.state!=='closed'){ try{AC.resume();}catch(e){} } });
+function ac(){ if(!AC){ try{ AC=new (window.AudioContext||window.webkitAudioContext)(); }catch(e){} } if(AC&&AC.state==='suspended'){ try{AC.resume();}catch(e){} } return AC; }
 function tone(freq,dur,when,type,vol){
   const a=ac(); if(!a) return; dur=dur||0.15; when=when||0; vol=vol||0.16;
   const o=a.createOscillator(), g=a.createGain(); o.type=type||'sine'; o.frequency.value=freq;
@@ -6190,12 +6176,12 @@ function xVerseShow(n,stk,opts){ opts=opts||{};
 <div class="x-vline">&nbsp;</div>${stickerRow(stk)}<div class="x-vbtns"><button class="pill x-skip">Skip the song</button><button class="big x-go" style="display:none">${opts.btn||'Back to the tree'}</button></div></div></div>`);
   app.appendChild(ov); xStartSnow(ov);
   const items=[...ov.querySelectorAll('.x-vg')], line=ov.querySelector('.x-vline'), go=ov.querySelector('.x-go'), skip=ov.querySelector('.x-skip');
-  const fin=()=>{ skip.style.display='none'; go.style.display=''; items.forEach(x=>x.classList.add('on')); };
+  let ended=false; const fin=()=>{ if(ended) return; ended=true; skip.style.display='none'; go.style.display=''; items.forEach(x=>x.classList.add('on')); sfx.chime(); say((n===1?'You found the partridge! ':`You found ${XGIFTS[n-1].sh}! `)+(stk?`And a new sticker: ${stk.n}! `:'')+(n<12?`The music box can sing ${n} ${n===1?'verse':'verses'} now.`:'The music box is ready for the whole song!')); };
   xStopSong(); let t=0.4;
   line.textContent=`On the ${XORD[n-1]} day of Christmas...`;
   ph.forEach((x,i)=>{ const at=t; t=xPlay(x.notes,beat,{delay:at,jingle:1});
-    if(i>0) T(()=>{ const el=items[i-1]; el.classList.add('on','pop'); xBurst(el.querySelector('.x-vi'),8); line.textContent=i===ph.length-1&&n>1?'and a partridge in a pear tree!':XGIFTS[x.g].line; },at*1000); });
-  T(()=>{ fin(); sfx.chime(); say((n===1?'You found the partridge! ':`You found ${XGIFTS[n-1].sh}! `)+(stk?`And a new sticker: ${stk.n}! `:'')+(n<12?`The music box can sing ${n} ${n===1?'verse':'verses'} now.`:'The music box is ready for the whole song!')); },(t+0.3)*1000);
+    if(i>0) T(()=>{ if(ended) return; const el=items[i-1]; el.classList.add('on','pop'); xBurst(el.querySelector('.x-vi'),8); line.textContent=i===ph.length-1&&n>1?'and a partridge in a pear tree!':XGIFTS[x.g].line; },at*1000); });
+  T(fin,(t+0.3)*1000);
   skip.onclick=()=>{ sfx.tap(); xStopSong(); fin(); };
   go.onclick=()=>{ sfx.tap(); xStopSong(); if(opts.onEnd) opts.onEnd(); else showMap(); };
 }
