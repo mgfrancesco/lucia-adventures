@@ -6,5 +6,5 @@ L.forEach((s,i)=>{ const [wh,sc,x,y]=s.split('@'); const [W,H]=wh.split('x').map
   const d=document.createElement('div'); d.className='f'; d.style.cssText=`left:${x}px;top:${y}px;width:${W*k}px;height:${H*k}px`;
   const f=document.createElement('iframe'); f.src='index.html'; f.style.cssText=`width:${W}px;height:${H}px;transform:scale(${k})`;
   f.onload=()=>setTimeout(()=>{ try{ f.contentWindow.eval(q.get('do')||''); n++; document.title='ran '+n; setTimeout(()=>d.style.visibility='visible',150); }catch(e){ document.title='ERR '+e.message; } },700+i*150);
-  d.style.visibility='hidden'; d.appendChild(f); document.body.appendChild(d); });
+  d.style.visibility='hidden'; d.setAttribute('aria-hidden','true'); d.appendChild(f); document.body.appendChild(d); });
 </script></body></html>
