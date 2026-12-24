@@ -1238,6 +1238,288 @@ svg{display:block}
 @media (orientation:portrait){.h-tray.h-boots{max-width:88vw}.h-patchrow.n6{gap:1.6vmin}.h-patchrow.n6 .h-pk{width:calc(min(14.5vmin,140px) * var(--s))}}
 @media (orientation:landscape) and (max-height:520px){.h-tray .h-item{width:14vmin;height:10vmin}.h-tray.h-boots .h-boot{width:10vmin}}
 
+
+/* ===== Story 8: The Twelve Days of Christmas ===== */
+.x-snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:block}
+.overlay.x-verse .x-snow{z-index:0}
+.x-aur{animation:x-aur 7s ease-in-out infinite alternate}@keyframes x-aur{from{opacity:.18;transform:translateY(0)}to{opacity:.42;transform:translateY(-18px)}}
+.x-flap{animation:x-flap .9s ease-in-out infinite alternate}@keyframes x-flap{to{transform:translate(0,-14px) scaleY(.7)}}
+.x-hopb{animation:hop 2.2s ease-in-out infinite}
+.x-bob{animation:x-bob 3s ease-in-out infinite}@keyframes x-bob{50%{transform:translate(12px,-4px)}}
+.x-glide{animation:x-glide 9s ease-in-out infinite alternate}@keyframes x-glide{to{transform:translateX(90px)}}
+.x-floatice{animation:x-floatice 10s ease-in-out infinite alternate}@keyframes x-floatice{to{transform:translateX(70px)}}
+.x-note{animation:x-note 5s ease-in-out infinite}@keyframes x-note{0%,100%{opacity:0;transform:translateY(20px)}40%,60%{opacity:.8}50%{transform:translateY(-30px)}}
+.x-spinr{transform-box:fill-box;transform-origin:50% 50%;animation:x-ringglow 2.4s ease-in-out infinite}@keyframes x-ringglow{50%{transform:scale(1.12);opacity:.75}}
+.x-fw{animation:x-fw 3.2s ease-out infinite}@keyframes x-fw{0%{transform:scale(.1);opacity:0}15%{opacity:1}60%{transform:scale(1);opacity:.9}100%{transform:scale(1.15);opacity:0}}
+.x-flame{transform-box:fill-box;transform-origin:50% 100%;animation:x-flame .5s ease-in-out infinite alternate}@keyframes x-flame{to{transform:scaleY(1.1) scaleX(.94)}}
+.x-lights circle:nth-child(3n){animation:twinkle 1.8s ease-in-out infinite}.x-lights circle:nth-child(3n+1){animation:twinkle 2.6s ease-in-out infinite -.8s}
+.x-spk{position:fixed;width:12px;height:12px;margin:-6px 0 0 -6px;z-index:80;pointer-events:none;background:var(--c);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:x-spk 1.1s ease-out forwards;filter:drop-shadow(0 0 4px var(--c))}
+@keyframes x-spk{0%{transform:translate(0,0) scale(.4) rotate(0)}70%{opacity:1}100%{transform:translate(var(--dx),var(--dy)) scale(1.2) rotate(200deg);opacity:0}}
+.x-gold{position:fixed;top:-30px;z-index:70;pointer-events:none;color:#fde047;font-size:clamp(16px,3.4vmin,30px);text-shadow:0 0 10px #fde047,0 0 2px #fff;animation:x-gold linear forwards}
+@keyframes x-gold{to{transform:translateY(110vh) rotate(540deg)}}
+.xsc .area{background:rgba(12,18,52,.44);border-color:rgba(255,255,255,.35);max-width:96vw;max-height:calc(100% - 4px)}
+.xsc .stage{justify-content:center}
+.xsc .num{color:#1e1b4b}
+.x-d6.xsc .area,.x-d8.xsc .area{background:rgba(30,41,59,.5)}
+
+/* cover */
+.xmasc .cart{background:radial-gradient(circle at 70% 18%,#fef9c3 0 5%,#1e3a8a 6%,#0b1033 75%);position:relative}
+.xmasc .cart::after{content:'❄ ✦ ❄';position:absolute;top:6%;left:8%;color:#fff;font-size:clamp(10px,2vmin,16px);opacity:.85;letter-spacing:4px}
+.x-cvlu{width:44%}.x-cvmb{width:46%;margin-left:-2%}.cover .cart .x-cvlu svg,.cover .cart .x-cvmb svg{height:auto;width:100%}
+
+/* day 1: partridge */
+.x-clues{display:flex;flex-direction:column;gap:1vmin;align-items:center}
+.x-clue{display:flex;align-items:center;gap:1.2vmin;background:#fff;color:#1e1b4b;border-radius:16px;padding:.5vmin 1.6vmin;font-weight:800;font-size:clamp(15px,2.9vmin,24px);box-shadow:0 4px 0 #0003;max-width:88vw}
+.x-cic{font-size:clamp(16px,3.2vmin,26px);line-height:1;display:flex}
+.x-sw{width:clamp(18px,3.4vmin,28px);height:clamp(18px,3.4vmin,28px);border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #0003;display:inline-block;position:relative}
+.x-sw.x-no::after{content:'';position:absolute;left:-20%;right:-20%;top:45%;height:12%;background:#dc2626;transform:rotate(-40deg);border-radius:4px}
+.x-ptree{position:relative;width:min(84vw,62vmin,460px);aspect-ratio:1.25;display:flex;align-items:center;justify-content:center}
+.x-crown{position:absolute;inset:0 0 10% 0;border-radius:50% 50% 44% 44%;background:radial-gradient(circle at 40% 30%,#22c55e,#15803d 60%,#14532d);box-shadow:inset 0 -12px 0 #ffffffcc,0 8px 30px #0006}
+.x-trunk{position:absolute;bottom:0;left:46%;width:8%;height:14%;background:#5b3a1e;border-radius:4px}
+.x-pgrid{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:1vmin 2.4vmin;padding:6% 8% 14%}
+.x-pear{width:min(15vw,11vmin,82px);aspect-ratio:60/72;position:relative;transition:transform .2s}
+.x-pear svg{width:100%;height:100%;filter:drop-shadow(0 4px 2px #0005)}
+.x-pear:active{transform:scale(.92)}
+.x-pear.found svg{opacity:.35}
+.x-partr{position:absolute;left:-30%;right:-30%;bottom:10%;animation:x-peek .6s cubic-bezier(.3,1.6,.5,1) forwards}
+@keyframes x-peek{from{transform:translateY(40%) scale(.2);opacity:0}to{transform:translateY(-30%) scale(1);opacity:1}}
+
+/* day 2: dove pairs */
+.x-cards{gap:min(1.6vmin,12px)}
+.x-cards .card{width:min(16vmin,19vw,118px);height:min(19vmin,23vw,140px)}
+.x-cards .cb{background:radial-gradient(circle at 50% 35%,#e0f2fe,#60a5fa 70%,#1d4ed8);box-shadow:0 5px 0 #0004,inset 0 0 0 3px #fde68a99}
+.x-cardback{width:80%;display:block}.x-cardback svg{width:100%}
+.x-cards .cf{background:radial-gradient(#fff,#fef9c3);border-color:#fde68a}
+.x-cards.n12{grid-template-columns:repeat(4,1fr)}.x-cards.n16{grid-template-columns:repeat(4,1fr)}.x-cards.n20{grid-template-columns:repeat(4,1fr)}
+@media (orientation:landscape){.x-cards.n12{grid-template-columns:repeat(6,1fr)}.x-cards.n16{grid-template-columns:repeat(8,1fr)}.x-cards.n20{grid-template-columns:repeat(7,1fr)}
+  .x-cards.n20 .card,.x-cards.n16 .card{height:min(17vmin,140px);width:min(14vmin,118px)}}
+@media (orientation:portrait){.x-cards.n20 .card{height:min(15vmin,18vw,140px)}}
+
+/* day 3: hens */
+.x-coop{display:flex;gap:2.4vmin;align-items:flex-end;justify-content:center;flex-wrap:wrap}
+.x-nestbox{display:flex;flex-direction:column;align-items:center;gap:.3vmin;background:#ffffff1c;border-radius:20px;padding:1vmin 1.4vmin}
+.x-nestbox b{font-size:clamp(14px,2.6vmin,22px)}
+.x-hen{width:min(14vmin,96px)}
+.x-nest{display:flex;flex-wrap:wrap;gap:.6vmin;justify-content:center;max-width:min(36vmin,240px);min-height:min(8vmin,50px);background:linear-gradient(#a16207,#78350f);border-radius:12px 12px 40px 40px;padding:1vmin}
+.x-egg{width:min(6.4vmin,40px);animation:dropin .5s both;cursor:pointer}.x-egg svg{width:100%}
+.x-egg.hatched{animation:x-hatch .5s}@keyframes x-hatch{50%{transform:scale(1.4) rotate(10deg)}}
+.x-chick{display:block;width:100%}.x-chick svg{width:100%}
+.x-qm{font-size:min(9vmin,56px);font-weight:800;color:#fde047;line-height:1;padding:0 2vmin}
+.x-total{display:flex;flex-direction:column;align-items:center;background:#fde047;color:#78350f;border-radius:20px;padding:1vmin 2vmin;align-self:center}
+.x-total span{font-size:min(10vmin,60px);font-weight:800;line-height:1}.x-total small{font-weight:800}
+.x-ans{gap:2.4vmin}
+
+/* day 4: birds */
+.x-songlen{display:flex;gap:1vmin;font-size:clamp(18px,4vmin,32px)}.x-songlen i{opacity:.3;font-style:normal}.x-songlen i.on{opacity:1;color:#fde047;text-shadow:0 0 8px #fde047}
+.x-branch{position:relative;display:flex;gap:min(4vmin,30px);padding:0 3vmin 4vmin}
+.x-twig{position:absolute;left:-4%;right:-4%;bottom:5vmin;height:2.2vmin;min-height:10px;background:linear-gradient(#a16207,#78350f);border-radius:99px}
+.x-sbird{position:relative;width:min(19vw,18vmin,130px);aspect-ratio:1;transition:transform .12s}
+.x-sbird span{position:absolute;inset:0}.x-sbird svg{width:100%;height:100%}
+.x-bdo{opacity:0}.x-sbird.sing .x-bd{opacity:0}.x-sbird.sing .x-bdo{opacity:1}
+.x-sbird.sing{transform:translateY(-12%) scale(1.12);filter:drop-shadow(0 0 16px #fde047)}
+.x-fnote{position:absolute;top:-10%;left:60%;font-style:normal;font-size:min(7vmin,40px);color:#fde047;animation:x-fnote 1.1s ease-out forwards;pointer-events:none}
+@keyframes x-fnote{to{transform:translate(20px,-60px);opacity:0}}
+
+/* day 5: ring toss */
+.x-rtop{display:flex;gap:3vmin;align-items:center}
+.x-target,.x-score{display:flex;flex-direction:column;align-items:center;border-radius:18px;padding:.4vmin 2.4vmin;line-height:1}
+.x-target{background:linear-gradient(#fde047,#f59e0b);color:#78350f;box-shadow:0 0 22px #fde04788}.x-score{background:#ffffffe0;color:#1e1b4b}
+.x-target small,.x-score small{font-weight:800;font-size:clamp(12px,2.2vmin,18px)}.x-target b,.x-score b{font-size:min(10vmin,56px)}
+.x-field{position:relative;width:min(90vw,110vmin,620px);height:min(46vh,58vmin,420px);touch-action:none;perspective:600px}
+.x-lawn{position:absolute;inset:8% 0 0;border-radius:50% 50% 24px 24px/30% 30% 24px 24px;background:radial-gradient(ellipse at 50% 100%,#fff,#e0e7ff 55%,#a5b4fc);box-shadow:inset 0 10px 30px #6366f155}
+.x-peg{position:absolute;width:min(9vmin,56px);transform:translate(-50%,-92%) scale(var(--s,1));transform-origin:50% 100%;display:flex;flex-direction:column;align-items:center}
+.x-peg svg{width:60%;height:auto}
+.x-peg b{position:absolute;bottom:-28%;background:#1e1b4b;color:#fde047;border:3px solid #fde047;border-radius:50%;width:1.7em;height:1.7em;display:flex;align-items:center;justify-content:center;font-size:min(5vmin,26px)}
+.x-stack{position:absolute;bottom:2%;display:flex;flex-direction:column-reverse;align-items:center}
+.x-stack i{display:block;width:min(7vmin,44px);height:min(2.2vmin,12px);border:min(1vmin,5px) solid #facc15;border-radius:50%;margin-top:-30%;box-shadow:0 0 8px #fde047}
+.x-ring{position:absolute;left:0;top:0;width:min(13vmin,80px);z-index:20;filter:drop-shadow(0 0 10px #fde047);pointer-events:auto}
+.x-ring svg{width:100%}
+.x-rhint{font-size:clamp(13px,2.4vmin,18px);opacity:.85;font-weight:700}
+
+/* day 6: geese */
+.x-word{display:flex;align-items:center;gap:2vmin}.x-wpic{font-size:min(12vmin,70px);line-height:1}
+.x-wslots{display:flex;gap:1vmin}
+.x-wslots i{width:min(10vmin,58px);height:min(12vmin,68px);border-radius:14px;background:#ffffff26;border:3px dashed #fde68a;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:800;font-size:min(8vmin,46px);color:transparent}
+.x-wslots i.hint{color:#ffffff55}.x-wslots i.on{color:#78350f;background:#fde047;border-style:solid;animation:popin .4s}
+.x-geese{display:flex;gap:1vmin}.x-goose{width:min(10vmin,13vw,70px);animation:x-waddle 1.6s ease-in-out infinite}.x-goose svg{width:100%}
+@keyframes x-waddle{50%{transform:rotate(6deg) translateY(-3px)}}
+.x-eggs{display:flex;flex-wrap:wrap;gap:1.6vmin;justify-content:center;max-width:min(92vw,640px)}
+.x-gegg{position:relative;width:min(12vmin,15vw,76px);animation:dropin .5s both}.x-gegg svg{width:100%;filter:drop-shadow(0 0 10px #fde04799)}
+.x-gegg b{position:absolute;inset:14% 0 0;display:flex;align-items:center;justify-content:center;font-size:min(7vmin,40px);font-weight:800;color:#78350f}
+.x-gegg.used{opacity:.25;transform:scale(.85)}
+
+/* day 7: swans */
+.x-slidewrap{display:flex;flex-direction:column;align-items:center;gap:2vmin}
+.x-lake{--cell:min(calc(76vw / var(--c)),calc(44vh / var(--r)),64px);position:relative;display:grid;grid-template-columns:repeat(var(--c),var(--cell));grid-auto-rows:var(--cell);background:linear-gradient(135deg,#bae6fd,#e0f2fe 40%,#93c5fd);border:4px solid #fff;border-radius:16px;box-shadow:0 8px 24px #0005,inset 0 0 20px #fff;touch-action:none}
+.x-ice{border:1px solid #ffffff66}
+.x-ice.rock{display:flex;align-items:flex-end;justify-content:center}
+.x-mound{width:90%;height:76%;border-radius:50% 50% 20% 20%;background:radial-gradient(circle at 40% 30%,#fff,#e2e8f0 60%,#94a3b8);box-shadow:0 3px 0 #64748b}
+.x-nest2,.x-swan{position:absolute;left:0;top:0;width:var(--cell);height:var(--cell);transform:translate(calc(var(--x) * var(--cell)),calc(var(--y) * var(--cell)))}
+.x-nest2{display:flex;align-items:flex-end;justify-content:center}.x-nest2 svg{width:96%}
+.x-swan{transition:transform .3s cubic-bezier(.45,.05,.4,1);z-index:2}
+.x-swan svg{width:110%;margin:-10% 0 0 -5%}
+.x-swan.face-l svg{transform:scaleX(-1)}
+.x-swan.home svg{animation:x-twirl .9s}@keyframes x-twirl{50%{transform:scale(1.3) rotate(20deg)}}
+.x-slidectl{display:flex;flex-direction:column;align-items:center;gap:1.4vmin}
+.x-moves{font-weight:800;font-size:clamp(15px,2.8vmin,22px)}
+.x-arrows{display:grid;grid-template-columns:repeat(3,auto);gap:1.4vmin}
+.x-arrows [data-d=up]{grid-column:2}.x-arrows [data-d=left]{grid-column:1;grid-row:2}.x-arrows [data-d=right]{grid-column:3;grid-row:2}.x-arrows [data-d=down]{grid-column:2;grid-row:3}
+@media (orientation:portrait){.x-arrows{grid-template-columns:repeat(4,auto)}.x-arrows [data-d]{grid-row:1!important;grid-column:auto!important}}
+@media (orientation:landscape){.x-slidewrap{flex-direction:row}.x-lake{--cell:min(calc(56vw / var(--c)),calc(66vh / var(--r)),70px)}}
+
+/* day 8: milk */
+.x-maids{display:flex;gap:.6vmin}.x-maid{width:min(7vmin,9.5vw,52px);animation:x-waddle 1.4s ease-in-out infinite}.x-maid svg{width:100%}
+.x-milk{display:flex;flex-wrap:wrap;gap:1.2vmin;justify-content:center;align-items:flex-end;max-width:min(92vw,700px)}
+.x-crate{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:2px;padding:4px;background:linear-gradient(#b45309,#92400e);border-radius:8px;border:3px solid #78350f;width:min(17vmin,22vw,110px);cursor:pointer}
+.x-crate span svg,.x-loose span svg{width:100%;display:block}
+.x-crate.counted{box-shadow:0 0 0 3px #fde047,0 0 16px #fde047}
+.x-crate.counted::after,.x-loose span.counted::after{content:attr(data-n);position:absolute;top:-12px;right:-10px;background:#6366f1;color:#fff;border-radius:999px;min-width:1.8em;height:1.8em;padding:0 .3em;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:clamp(12px,2.4vmin,18px);border:2px solid #fff}
+.x-loose{display:flex;gap:3px;flex-wrap:wrap;max-width:min(30vmin,180px)}
+.x-loose span{position:relative;width:min(3.6vmin,4.6vw,22px);cursor:pointer}
+.x-goal{font-size:clamp(20px,4.4vmin,36px);font-weight:800}.x-goal b{color:#fde047;font-size:1.3em}
+.x-bctl{display:flex;flex-wrap:wrap;gap:1.2vmin;justify-content:center;align-items:center}
+.x-bctl .pill{font-size:clamp(15px,2.8vmin,22px)}
+.x-have{font-weight:800;font-size:clamp(16px,3vmin,24px)}.x-have b{color:#fde047}
+.x-build{min-height:min(18vmin,110px)}
+
+/* day 9: dance patterns */
+.x-stage2{display:flex;flex-wrap:wrap;gap:1vmin;justify-content:center;max-width:min(94vw,820px);background:linear-gradient(#78350f00 60%,#78350f88);border-bottom:6px solid #fde68a;padding:0 1vmin 1vmin}
+.x-dslot{width:min(17vw,11vmin,84px);aspect-ratio:100/130;display:flex;align-items:center;justify-content:center}
+.x-dslot svg{width:100%;height:100%}
+.x-dslot.blank{border:3px dashed #fde68a;border-radius:14px;background:#ffffff18}
+.x-dslot.blank span{font-size:min(7vmin,40px);font-weight:800;color:#fde68a}
+.x-dslot.twirl svg{animation:x-twirl .7s}
+.x-dopts{display:flex;flex-wrap:wrap;gap:1.6vmin;justify-content:center}
+.x-dopt{width:min(17vw,13vmin,92px);aspect-ratio:100/130;background:#ffffffde;border-radius:18px;box-shadow:0 5px 0 #0004;padding:4px}.x-dopt svg{width:100%;height:100%}
+
+/* day 10: leaping */
+.x-lcount{display:flex;gap:1.4vmin;font-size:min(7vmin,36px)}.x-lcount span{opacity:.3;filter:grayscale(1)}.x-lcount span.on{opacity:1;filter:none}
+.x-river{position:relative;width:min(92vw,110vmin,640px);height:min(50vh,62vmin,440px);display:flex;flex-direction:column;border-radius:20px;overflow:hidden;border:4px solid #fff;touch-action:none}
+.x-bank{flex:1;background:linear-gradient(#fff,#dbeafe);display:flex;align-items:center;justify-content:flex-end;padding:0 3%}
+.x-flag{font-size:min(6vmin,32px)}
+.x-lane{flex:1;position:relative;background:linear-gradient(#1d4ed8,#0369a1);border-top:1px solid #93c5fd55}
+.x-lane:nth-child(odd){background:linear-gradient(#1e40af,#075985)}
+.x-floe{position:absolute;top:12%;height:76%;border-radius:40% 30% 45% 35%/50%;background:radial-gradient(ellipse at 40% 30%,#fff,#e0f2fe 60%,#7dd3fc);box-shadow:0 4px 0 #0c4a6e}
+.x-lord{position:absolute;width:min(10vmin,60px);transform:translate(-50%,calc(-72% - var(--hop,0) * 60%));z-index:3;pointer-events:none}
+.x-lord svg{width:100%}
+.x-lord.splash svg{animation:x-splash 1.2s forwards}@keyframes x-splash{30%{transform:translateY(20%) scale(.8);opacity:.7}100%{transform:translateY(40%) scale(.3);opacity:0}}
+.x-leap{min-width:min(40vmin,260px)}
+
+/* day 11: pipes */
+.x-pipes{display:flex;align-items:stretch;gap:1vmin}
+.x-pgrid2{--cell:min(calc(62vw / var(--c)),calc(42vh / var(--r)),82px);display:grid;grid-template-columns:repeat(var(--c),var(--cell));grid-auto-rows:var(--cell);gap:3px;background:#1e1b4b99;padding:6px;border-radius:16px;border:3px solid #fde68a88}
+.x-tile{background:linear-gradient(135deg,#334155,#1e293b);border-radius:10px;overflow:hidden}
+.x-tin{display:block;width:100%;height:100%;transition:transform .2s}.x-tin svg{width:100%;height:100%}
+.x-tile.lit{background:linear-gradient(135deg,#78350f,#451a03);box-shadow:inset 0 0 12px #fde04788}
+.x-tile.lit .x-pfill{stroke:#fde047}
+.x-tile.flow .x-pshine{stroke-dasharray:10 14;animation:flow .6s linear infinite;opacity:1}
+.x-piper,.x-sink{position:relative;width:min(13vmin,15vw,84px)}
+.x-piper>svg,.x-sink>svg{position:absolute;left:0;width:100%;top:calc((var(--row) + .5) / var(--rows) * 100%);transform:translateY(-60%)}
+
+/* day 12: drums */
+.x-band{display:flex;gap:.2vmin}.x-dr{width:min(5.6vmin,7.4vw,40px)}.x-dr svg{width:100%}
+.x-band.bang .x-dr{animation:x-bang .25s}@keyframes x-bang{50%{transform:translateY(-12%)}}
+.x-band.cheer .x-dr{animation:hop 1s ease-in-out infinite}
+.x-rhy{display:flex;gap:1.6vmin;background:#ffffff18;border-radius:18px;padding:1vmin 2vmin}
+.x-beat{display:flex;flex-direction:column;align-items:center;width:min(13vmin,17vw,84px);border-radius:14px;padding:.6vmin;transition:background .1s}
+.x-beat .x-nt{width:70%}.x-beat svg{width:100%}
+.x-beat small{font-weight:800;font-size:clamp(13px,2.6vmin,20px);color:#fde68a}
+.x-beat.on{background:#fde04755;box-shadow:0 0 18px #fde047}
+.x-taps{display:flex;gap:1vmin;min-height:14px}.x-taps i{width:14px;height:14px;border-radius:50%;background:#fde047;box-shadow:0 0 8px #fde047}
+.x-bigdrum{width:min(32vmin,40vw,200px);touch-action:none}.x-bigdrum svg{width:100%}
+.x-bigdrum.hit svg{animation:x-hit .18s}@keyframes x-hit{50%{transform:scale(.93,.88)}}
+
+/* the star on top */
+.x-lyric{font-size:clamp(16px,3.2vmin,26px);font-weight:800;text-align:center;max-width:90vw;min-height:2.4em;color:#fef9c3}
+.x-gifts{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4vmin}
+@media (orientation:landscape){.x-gifts{grid-template-columns:repeat(6,1fr)}}
+.x-gift{position:relative;width:min(19vw,13vmin,92px);aspect-ratio:1;background:radial-gradient(#fff,#fef3c7);border-radius:18px;box-shadow:0 5px 0 #0004;padding:6%}
+.x-gift svg{width:100%;height:100%}
+.x-gift em{position:absolute;top:-8px;left:-8px;background:#dc2626;color:#fff;border-radius:50%;width:1.7em;height:1.7em;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:800;font-size:clamp(12px,2.2vmin,17px);border:2px solid #fff}
+.x-gift.sung{box-shadow:0 0 0 4px #fde047,0 0 20px #fde047;opacity:.6}
+
+/* verse overlay */
+.overlay.x-verse{background:radial-gradient(circle at 50% 30%,#1e3a8aee,#0b1033f5)}
+.x-vcard{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:1.2vmin;padding:2vmin 3vmin;max-width:96vw;max-height:96vh;color:#fff;text-align:center}
+.x-vbox{width:min(16vmin,100px);animation:bob 2s infinite}
+.x-vhead{font-size:clamp(17px,3.4vmin,30px);font-weight:800;line-height:1.15}.x-vhead b{color:#fde047}
+.x-vlist{display:grid;grid-template-columns:repeat(4,1fr);gap:1vmin 1.6vmin}
+.x-vlist.n1{grid-template-columns:1fr}.x-vlist.n2{grid-template-columns:repeat(2,1fr)}.x-vlist.n3{grid-template-columns:repeat(3,1fr)}
+@media (orientation:landscape){.x-vlist{grid-template-columns:repeat(6,1fr)}.x-vlist.n4{grid-template-columns:repeat(4,1fr)}.x-vlist.n5{grid-template-columns:repeat(5,1fr)}}
+.x-vg{display:flex;flex-direction:column;align-items:center;opacity:.12;transition:opacity .3s}
+.x-vg.on{opacity:1}.x-vg.pop .x-vi{animation:popin .5s}
+.x-vi{width:min(13vmin,17vw,80px);aspect-ratio:1;background:radial-gradient(#fff,#fef3c7);border-radius:16px;padding:6%;box-shadow:0 0 18px #fde04766}
+.x-vlist.n1 .x-vi{width:min(30vmin,180px)}.x-vlist.n2 .x-vi,.x-vlist.n3 .x-vi{width:min(22vmin,140px)}
+.x-vi svg{width:100%;height:100%}
+.x-vg small{font-weight:700;font-size:clamp(11px,2vmin,16px);line-height:1.1;max-width:11em}
+.x-vline{font-size:clamp(18px,3.6vmin,32px);font-weight:800;color:#fde047;text-shadow:0 0 12px #fde04788;min-height:1.3em}
+.x-vbtns{display:flex;gap:2vmin;align-items:center}
+@media (orientation:landscape) and (max-height:520px){.x-vbox{display:none}.x-vi{width:min(11vmin,64px)}.x-vg small{display:none}.x-vcard{gap:.8vmin}}
+
+/* map */
+.x-map{background:#0b1033}
+.x-map .scene~.mapwrap{position:relative;z-index:1}
+.x-mapwrap{display:flex;align-items:center;justify-content:center;gap:12px;width:100%}
+.x-map.x-port .x-mapwrap{flex-direction:column}
+.x-map.x-land .x-mapwrap{flex-direction:row-reverse}
+.x-treebox{position:relative;flex-shrink:0}
+.x-tree{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 10px 30px #000a)}
+.x-twk{animation:twinkle 1.6s ease-in-out infinite}
+.x-orb{--sz:calc(var(--ts,4px) * 13.5);position:absolute;width:var(--sz);height:var(--sz);transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;z-index:2}
+.x-ob{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 8%,hsl(calc(350deg + var(--h)),85%,62%) 30%,hsl(calc(350deg + var(--h)),80%,34%));box-shadow:0 4px 8px #0006,inset 0 -4px 10px #0004}
+.x-ob::before{content:'';position:absolute;left:38%;top:-14%;width:24%;height:18%;background:linear-gradient(#fde047,#ca8a04);border-radius:3px}
+.x-orb b{position:relative;font-size:calc(var(--sz) * .5);font-weight:800;color:#fff;text-shadow:0 2px 3px #0008;line-height:1}
+.x-orb.locked .x-ob{filter:grayscale(.75) brightness(.7)}.x-orb.locked b{opacity:.7}
+.x-orb.next .x-ob{animation:x-glowb 1.4s ease-in-out infinite}.x-orb.next{animation:pulse 1.4s infinite}
+@keyframes x-glowb{50%{box-shadow:0 0 0 4px #fde047,0 0 26px 8px #fde047}}
+.x-orb.done .x-ob{background:radial-gradient(circle,#fff,#fef9c3 60%,#fde047);box-shadow:0 0 0 3px #facc15,0 0 16px #fde047}
+.x-oi{position:relative;width:78%;height:78%}.x-oi svg{width:100%;height:100%}
+.x-orb em{position:absolute;right:-12%;bottom:-12%;background:#dc2626;color:#fff;border-radius:50%;width:42%;height:42%;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:800;font-size:calc(var(--sz) * .26);border:2px solid #fff}
+.x-star{position:absolute;width:calc(var(--ts,4px) * 18);height:calc(var(--ts,4px) * 18);transform:translate(-50%,-50%);z-index:2;filter:drop-shadow(0 0 12px #fde047)}
+.x-star svg{width:100%;height:100%}
+.x-star.locked{filter:brightness(.55) saturate(.4)}
+.x-star.next{animation:pulse 1.2s infinite;filter:drop-shadow(0 0 22px #fde047) drop-shadow(0 0 40px #fff)}
+.x-star.done svg{animation:rays 8s linear infinite}
+@keyframes rays{to{transform:rotate(360deg)}}
+.x-giftbar{display:flex;align-items:center;gap:1.4vmin;background:rgba(12,18,52,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1.5px solid #ffffff44;border-radius:22px;padding:1vmin 1.6vmin;flex-shrink:0}
+.x-gbox{width:min(12vmin,64px)}
+.x-gslots{display:grid;grid-template-columns:repeat(6,1fr);gap:.8vmin}
+.x-land .x-giftbar{flex-direction:column}.x-land .x-gslots{grid-template-columns:repeat(2,1fr)}
+.x-gslot{width:min(8vmin,11vw,46px);aspect-ratio:1;border-radius:10px;border:2px dashed #fde68a88;display:flex;align-items:center;justify-content:center;background:#ffffff10}
+.x-gslot b{color:#fde68a99;font-size:min(3.6vmin,18px)}
+.x-gslot.on{background:radial-gradient(#fff,#fef3c7);border:2px solid #fde047;padding:6%}.x-gslot svg{width:100%;height:100%}
+.x-sleigh{position:absolute;top:2%;left:0;width:min(30vmin,190px);z-index:0;animation:x-sleigh 22s linear infinite;pointer-events:none}
+.x-sleigh svg{width:100%}
+@keyframes x-sleigh{0%{transform:translate(-40vw,30px) rotate(-4deg)}50%{transform:translate(50vw,-6px) rotate(3deg)}100%{transform:translate(110vw,24px) rotate(-3deg)}}
+@media (orientation:landscape) and (max-height:520px){.x-gslot{width:min(9vmin,40px)}.x-gbox{width:min(10vmin,48px)}.x-sleigh{display:none}}
+
+/* intro */
+.x-intro{background:#4c0519}
+.x-intro .stage{justify-content:flex-end;padding-bottom:2vmin}
+.x-icast{display:flex;align-items:flex-end;gap:1vmin;justify-content:center}
+.xi-gr{width:min(17vmin,20vw,130px)}.xi-no{width:min(15vmin,18vw,112px)}.xi-lu{width:min(15vmin,18vw,112px)}.xi-sp{width:min(12vmin,14vw,90px)}.xi-em{width:min(11vmin,13vw,80px)}
+.x-icast>div{animation:bob 3s infinite}.x-icast>div:nth-child(even){animation-delay:-1.2s}
+.xi-mb{width:min(22vmin,26vw,170px);transition:transform .3s}
+.xi-mb.ready{animation:x-mbglow 1.4s ease-in-out infinite}@keyframes x-mbglow{50%{filter:drop-shadow(0 0 22px #fde047) drop-shadow(0 0 40px #fff);transform:scale(1.06)}}
+.x-intro.shaking .xi-mb{animation:x-shake .12s linear 8}@keyframes x-shake{25%{transform:rotate(-9deg) translateX(-6px)}75%{transform:rotate(9deg) translateX(6px)}}
+.x-flash{position:absolute;inset:0;background:radial-gradient(circle,#fff,#e0f2fe 60%,#fff0);opacity:0;pointer-events:none;z-index:9}
+.x-intro.flashing .x-flash{animation:x-flash 3.6s ease-in-out forwards}@keyframes x-flash{0%{opacity:0}25%{opacity:1}60%{opacity:.9}100%{opacity:.2}}
+.x-intro.flashing .xi-lu,.x-intro.flashing .xi-sp{animation:x-shrink 1.4s ease-in forwards}@keyframes x-shrink{to{transform:scale(.05) translateY(-200%);opacity:0}}
+.x-intro .introtxt{text-shadow:0 2px 8px #000;max-width:90vw}
+
+/* finale */
+.xfin{background:#7f1d1d}
+.xfin .stage{position:relative;z-index:1}
+.x-fcenter{position:relative;width:min(44vmin,280px);aspect-ratio:1;display:flex;align-items:center;justify-content:center}
+.x-fmb{width:46%;filter:drop-shadow(0 0 24px #fde047)}
+.x-orbit{position:absolute;inset:0;animation:rays 40s linear infinite}
+.x-orbit span{position:absolute;left:50%;top:50%;width:18%;aspect-ratio:1;margin:-9% 0 0 -9%;background:radial-gradient(#fff,#fef3c7);border-radius:50%;padding:2%;box-shadow:0 0 12px #fde047;transform:rotate(calc(var(--i) * 30deg)) translateY(-210%) rotate(calc(var(--i) * -30deg))}
+.x-orbit span svg{width:100%;height:100%}
+.x-orbit span.sing{animation:x-orbsing .6s}@keyframes x-orbsing{50%{box-shadow:0 0 0 4px #fde047,0 0 30px 10px #fde047}}
+.x-parade{position:absolute;left:0;right:0;bottom:min(2vmin,14px);height:min(12vmin,80px);overflow:hidden;z-index:2;pointer-events:none}
+.x-ptrack{display:flex;gap:3vmin;height:100%;width:max-content;animation:s-march 40s linear infinite}
+.x-pp{height:100%;aspect-ratio:1;animation:bob 1s ease-in-out infinite}.x-pp:nth-child(odd){animation-delay:-.5s}.x-pp svg{height:100%;width:100%;display:block}
+@media (orientation:landscape) and (max-height:520px){.x-fcenter{width:min(36vmin,200px)}.x-parade{display:none}}
 </style>
 </head>
 <body>
@@ -5075,6 +5357,895 @@ STORIES.harvest={ title:'The Harvest Festival', short:'🍂 Harvest',
 GAMES.harvest=H_WORLDS.flatMap((W,w)=>W.games.map(key=>({n:H_TITLES[key],e:H_EMO[key],go:()=>hLevel(w,key)})));
 STICKERS.harvest=[{n:'Patches',a:()=>scarecrowSVG()},{n:'Rosy Apple',a:()=>appleSVG()},{n:'Tom Turkey',a:()=>turkeySVG()},{n:'Nutmeg',a:nutmegSVG},{n:'Gusty',a:gustySVG},{n:'Autumn Lucia',a:luciaFallSVG}];
 TUNES.harvest=[523,659,784,659,587,523,0,440,523,587,659,587,523,0,659,784];
+
+
+/* =================== Story 8: The Twelve Days of Christmas =================== */
+/* Christmas Eve at Noni-Gumpa's house. Grumpa's old snow-globe music box used to play the whole
+   Twelve Days of Christmas song, but the twelve gifts wandered off into the snowy world inside the
+   globe. Lucia and Spence shrink into the globe and bring back one gift each day; after every day the
+   music box sings one more verse, and on the twelfth day the whole song plays and Christmas morning comes. */
+
+/* ---------- characters ---------- */
+// Lucia for Christmas: red velvet dress with a ballerina skirt and white fur trim, holly headband, white tights, red ballet flats.
+function luciaXmasSVG(){ const sk='#e9bf9b', hc='#4a2c18', rd='#dc2626', rdd='#991b1b';
+  return `<svg viewBox="0 -8 100 158">
+<path d="M44 104 L43 134 M56 104 L57 134" stroke="#fafaf9" stroke-width="6.5" stroke-linecap="round"/>
+<path d="M35 133 q8 -4 14 0 q1 6 -7 7 q-8 0 -7 -7z" fill="${rd}"/><path d="M51 133 q6 -4 14 0 q1 7 -7 7 q-8 -1 -7 -7z" fill="${rd}"/>
+<path d="M39 131 L47 138 M55 131 L62 138" stroke="${rdd}" stroke-width="1.2"/>
+<path d="M41 70 Q30 80 28 96" stroke="${rd}" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M59 70 Q70 80 72 96" stroke="${rd}" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M24 95 h8 M68 95 h8" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="28" cy="101" r="3.6" fill="${sk}"/><circle cx="72" cy="101" r="3.6" fill="${sk}"/>
+<path d="M50 84 Q30 86 20 104 Q34 110 50 108 Q66 110 80 104 Q70 86 50 84Z" fill="${rdd}"/>
+<path d="M50 84 Q32 88 24 102 Q36 106 50 104 Q64 106 76 102 Q68 88 50 84Z" fill="${rd}"/>
+${[24,33,42,51,60,69,77].map((x,i)=>`<circle cx="${x}" cy="${103+(i%2)}" r="4.6" fill="#fff"/>`).join('')}
+<path d="M39 64 Q50 59 61 64 L62 88 Q50 92 38 88Z" fill="${rd}"/><path d="M38 84 Q50 88 62 84 L62 89 Q50 93 38 89Z" fill="#15803d"/>
+<path d="M47 84 l3 4 l3 -4 l-3 -3z" fill="#facc15"/>
+<path d="M40 62 Q50 70 60 62 L60 66 Q50 74 40 66Z" fill="#fff"/>
+<rect x="46" y="53" width="8" height="10" fill="${sk}"/>
+<path d="M31 38 Q27 58 33 70 Q37 52 37 40Z M69 38 Q73 58 67 70 Q63 52 63 40Z" fill="${hc}"/>
+<circle cx="50" cy="40" r="18" fill="${sk}"/>
+<path d="M31 40 Q28 20 50 19 Q72 20 69 40 Q66 28 56 26 Q50 32 40 28 Q34 31 31 40Z" fill="${hc}"/>
+<path d="M33 27 Q50 15 67 27" stroke="#15803d" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M54 20 q6 -8 12 -2 q-6 2 -6 8z M46 20 q-6 -8 -12 -2 q6 2 6 8z" fill="#16a34a"/>
+<circle cx="50" cy="19" r="2.8" fill="#dc2626"/><circle cx="46.5" cy="21" r="2.4" fill="#ef4444"/><circle cx="53.5" cy="21" r="2.4" fill="#ef4444"/>
+<circle cx="43" cy="42" r="2.7" fill="#3a2a3a"/><circle cx="57" cy="42" r="2.7" fill="#3a2a3a"/><circle cx="44" cy="41" r=".9" fill="#fff"/><circle cx="58" cy="41" r=".9" fill="#fff"/>
+<circle cx="38.5" cy="48" r="3.2" fill="#ffadc8" opacity=".85"/><circle cx="61.5" cy="48" r="3.2" fill="#ffadc8" opacity=".85"/>
+<path d="M45 50 Q50 55 55 50" stroke="#c24a7a" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>`; }
+// Spence the yoga bear in a Santa hat.
+function spenceHatSVG(){ return spenceSVG().replace(/<\/svg>$/,xHat(60,24,1.05)+'</svg>'); }
+// Emmeline in a green Christmas dress.
+function emmeXmasSVG(){ return emmeGirlSVG().replace('fill="#fde047"','fill="#16a34a"'); }
+// Noni and Grumpa in Santa hats for Christmas.
+const xHat=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-20 0 Q-12 -26 10 -28 Q26 -28 30 -10 L22 -8 Q18 -18 10 -17 Q0 -15 20 0Z" fill="#dc2626"/><path d="M-20 0 Q0 -30 20 0" fill="#dc2626"/><ellipse cx="0" cy="0" rx="22" ry="5.5" fill="#fff"/><circle cx="30" cy="-10" r="5.5" fill="#fff"/></g>`;
+function noniXmasSVG(){ return noniNiceSVG().replace(/<\/svg>$/,xHat(50,20,0.95)+'</svg>'); }
+function grumpaXmasSVG(){ return grumpaTweedSVG().replace(/<\/svg>$/,xHat(55,22,1)+'</svg>'); }
+
+/* ---------- the twelve gifts ---------- */
+// A little bird, drawn from parts so the partridge, doves, hens, singing birds, geese and swans look like one family.
+function xBird(o){ o=Object.assign({body:'#a8a29e',wing:'#78716c',head:null,belly:null,beak:'#f59e0b',neck:0,tail:'short',legs:1,leg:'#f59e0b',eye:'#1c1917'},o||{});
+  const hd=o.head||o.body, nk=o.neck;
+  const hx=nk===2?70:nk===1?70:68, hy=nk===2?14:nk===1?26:38;
+  let s='';
+  if(o.tail==='fan') s+=`<path d="M30 58 Q4 30 10 18 Q20 30 26 40 Q14 22 24 14 Q30 34 34 46Z" fill="${o.wing}"/>`;
+  else if(o.tail==='long') s+=`<path d="M30 60 L4 50 L8 60 L2 70 Z" fill="${o.wing}"/>`;
+  else if(o.tail==='up') s+=`<path d="M30 60 Q12 54 8 34 Q24 44 34 52Z" fill="${o.wing}"/>`;
+  else s+=`<path d="M28 62 L10 58 L14 66 L10 72 Z" fill="${o.wing}"/>`;
+  if(o.legs) s+=`<path d="M44 76 L42 90 M56 76 L58 90 M38 90 h8 M54 90 h8" stroke="${o.leg}" stroke-width="3" stroke-linecap="round" fill="none"/>`;
+  s+=`<ellipse cx="48" cy="62" rx="24" ry="17" fill="${o.body}"/>`;
+  if(o.belly) s+=`<ellipse cx="54" cy="68" rx="15" ry="9" fill="${o.belly}"/>`;
+  if(nk) s+=`<path d="M58 54 Q${nk===2?'78 44 64 30 Q60 22 66 16':'74 48 66 34'} L76 18 Q${nk===2?'74 34 80 46':'80 34 78 50'} Q76 64 64 66Z" fill="${hd}"/>`;
+  s+=`<circle cx="${hx}" cy="${hy}" r="11" fill="${hd}"/>`;
+  if(o.comb) s+=`<path d="M${hx-6} ${hy-8} q2 -8 6 -3 q3 -7 6 -1 q4 -4 4 3z" fill="#dc2626"/><path d="M${hx+5} ${hy+6} q3 7 -1 9 q-3 -4 -1 -9z" fill="#dc2626"/>`;
+  if(o.beret) s+=`<ellipse cx="${hx-1}" cy="${hy-9}" rx="11" ry="4.5" fill="${o.beret}" transform="rotate(-12 ${hx} ${hy-9})"/><circle cx="${hx-2}" cy="${hy-14}" r="1.8" fill="${o.beret}"/>`;
+  if(o.crown) s+=`<path d="M${hx-7} ${hy-8} l2 -9 l3 5 l2 -7 l2 7 l3 -5 l2 9z" fill="#facc15" stroke="#ca8a04" stroke-width=".8"/>`;
+  if(o.crest) s+=`<path d="M${hx-4} ${hy-10} q-2 -9 6 -10 q-1 5 2 7z" fill="${o.crest}"/>`;
+  s+=`<path d="M${hx+9} ${hy-2} l${o.long?14:9} 3 l-${o.long?14:9} 4z" fill="${o.beak}"/>`;
+  if(o.open) s+=`<path d="M${hx+9} ${hy+2} l9 5 l-10 -1z" fill="${o.beak}"/>`;
+  s+=`<circle cx="${hx+3}" cy="${hy-2}" r="2.4" fill="${o.eye}"/><circle cx="${hx+3.8}" cy="${hy-2.8}" r=".8" fill="#fff"/>`;
+  s+=`<path d="M30 58 Q48 46 64 60 Q50 74 30 58Z" fill="${o.wing}"/>`;
+  if(o.extra) s+=o.extra;
+  return `<svg viewBox="0 0 100 100">${o.flip?`<g transform="translate(100 0) scale(-1 1)">${s}</g>`:s}</svg>`;
+}
+// Music-box figurines: the maids, ladies, lords, pipers and drummers are little painted wooden toys.
+function xToy(o){ o=Object.assign({coat:'#dc2626',trim:'#facc15',skin:'#f6d7c3',hair:'#5b3a24',legs:'#1e3a8a',hat:null,pose:'stand',prop:null,skirt:0,arms:'down'},o||{});
+  const leap=o.pose==='leap'; let s='';
+  // legs
+  if(o.skirt) s+=`<path d="M43 98 V124 M57 98 V124" stroke="${o.skin}" stroke-width="5" stroke-linecap="round"/><ellipse cx="42" cy="126" rx="5" ry="3" fill="${o.trim}"/><ellipse cx="58" cy="126" rx="5" ry="3" fill="${o.trim}"/>`;
+  else if(leap) s+=`<path d="M45 96 L28 112 L22 126 M55 96 L72 104 L86 100" stroke="${o.legs}" stroke-width="8" stroke-linecap="round" fill="none"/><circle cx="21" cy="127" r="4.5" fill="#111"/><circle cx="87" cy="100" r="4.5" fill="#111"/>`;
+  else s+=`<rect x="39" y="94" width="9" height="30" rx="3" fill="${o.legs}"/><rect x="52" y="94" width="9" height="30" rx="3" fill="${o.legs}"/><rect x="37" y="121" width="12" height="6" rx="3" fill="#111"/><rect x="51" y="121" width="12" height="6" rx="3" fill="#111"/>`;
+  // arms
+  const arm=(x1,y1,x2,y2)=>`<path d="M${x1} ${y1} L${x2} ${y2}" stroke="${o.coat}" stroke-width="7" stroke-linecap="round"/><circle cx="${x2}" cy="${y2}" r="4" fill="${o.skin}"/>`;
+  const A={down:[[36,62,28,88],[64,62,72,88]],up:[[36,60,24,30],[64,60,76,30]],out:[[36,62,12,56],[64,62,88,56]],hip:[[36,62,26,76],[64,62,74,76]],round:[[36,60,30,36],[64,60,70,36]],leap:[[36,60,16,40],[64,60,88,48]],pipe:[[36,62,46,48],[64,62,58,50]],drum:[[36,62,30,78],[64,62,70,78]],milk:[[36,62,36,90],[64,62,62,92]]};
+  const ar=A[leap?'leap':o.arms]||A.down;
+  // body
+  if(o.skirt) s+=`<path d="M50 70 Q26 80 18 98 Q34 104 50 102 Q66 104 82 98 Q74 80 50 70Z" fill="${o.trim}" opacity=".9"/><path d="M50 72 Q30 82 24 96 Q38 100 50 98 Q62 100 76 96 Q70 82 50 72Z" fill="${o.coat}"/>`;
+  s+=`<rect x="36" y="56" width="28" height="${o.skirt?22:42}" rx="8" fill="${o.coat}"/>`;
+  if(!o.skirt) s+=`<path d="M50 58 V96" stroke="${o.trim}" stroke-width="3"/><circle cx="50" cy="66" r="2" fill="${o.trim}"/><circle cx="50" cy="76" r="2" fill="${o.trim}"/><circle cx="50" cy="86" r="2" fill="${o.trim}"/><rect x="36" y="84" width="28" height="5" fill="#111" opacity=".7"/>`;
+  if(o.apron) s+=`<path d="M40 70 H60 L62 96 H38Z" fill="#fff"/>`;
+  s+=ar.map(a=>arm(...a)).join('');
+  s+=`<rect x="45" y="48" width="10" height="9" fill="${o.skin}"/>`;
+  // head
+  s+=`<circle cx="50" cy="38" r="15" fill="${o.skin}"/>`;
+  if(o.long) s+=`<path d="M35 36 Q34 58 40 62 L42 38Z M65 36 Q66 58 60 62 L58 38Z" fill="${o.hair}"/>`;
+  s+=`<path d="M35 36 Q36 22 50 22 Q64 22 65 36 Q58 28 50 30 Q42 28 35 36Z" fill="${o.hair}"/>`;
+  if(o.bun) s+=`<circle cx="50" cy="20" r="7" fill="${o.hair}"/>`;
+  if(o.mous) s+=`<path d="M42 46 Q46 43 50 46 Q54 43 58 46 Q54 48 50 47 Q46 48 42 46Z" fill="${o.hair}"/>`;
+  s+=`<circle cx="44.5" cy="38" r="2" fill="#1c1917"/><circle cx="55.5" cy="38" r="2" fill="#1c1917"/><circle cx="41" cy="44" r="3" fill="#f87171" opacity=".55"/><circle cx="59" cy="44" r="3" fill="#f87171" opacity=".55"/><path d="M46 46 Q50 49 54 46" stroke="#7f1d1d" stroke-width="1.5" fill="none" stroke-linecap="round"/>`;
+  // hats
+  if(o.hat==='busby') s+=`<rect x="36" y="2" width="28" height="28" rx="8" fill="#111"/><path d="M36 26 H64" stroke="${o.trim}" stroke-width="3"/><path d="M60 4 q8 -2 6 10" stroke="#ef4444" stroke-width="3" fill="none"/>`;
+  if(o.hat==='crown') s+=`<path d="M38 26 L38 12 L44 18 L50 8 L56 18 L62 12 L62 26Z" fill="#facc15" stroke="#ca8a04" stroke-width="1.2"/><circle cx="50" cy="20" r="2.2" fill="#ef4444"/>`;
+  if(o.hat==='tiara') s+=`<path d="M40 24 L44 16 L50 21 L56 16 L60 24Z" fill="#f5d0fe" stroke="#e879f9" stroke-width="1"/>`;
+  if(o.hat==='kerchief') s+=`<path d="M34 34 Q36 18 50 18 Q64 18 66 34 Q50 26 34 34Z" fill="${o.trim}"/><circle cx="40" cy="26" r="1.6" fill="#fff"/><circle cx="52" cy="22" r="1.6" fill="#fff"/><circle cx="60" cy="28" r="1.6" fill="#fff"/>`;
+  if(o.hat==='feather') s+=`<path d="M34 28 Q50 10 66 28Z" fill="${o.trim}"/><path d="M60 20 Q76 4 72 22" stroke="#22c55e" stroke-width="4" fill="none" stroke-linecap="round"/>`;
+  // props
+  if(o.prop==='pipe') s+=`<path d="M46 47 L80 34" stroke="#d6a548" stroke-width="5" stroke-linecap="round"/>${[58,64,70].map(x=>`<circle cx="${x}" cy="${46-(x-46)*0.38}" r="1.2" fill="#7c4a12"/>`).join('')}`;
+  if(o.prop==='drum') s+=`<ellipse cx="50" cy="90" rx="20" ry="6" fill="#fef3c7"/><path d="M30 90 V108 Q50 116 70 108 V90" fill="${o.trim}"/><path d="M30 92 L40 108 L50 92 L60 108 L70 92" stroke="#fff" stroke-width="2" fill="none"/><ellipse cx="50" cy="90" rx="20" ry="6" fill="none" stroke="#fff" stroke-width="2"/><path d="M30 78 L44 86 M70 78 L56 86" stroke="#7c2d12" stroke-width="3" stroke-linecap="round"/>`;
+  if(o.prop==='pail') s+=`<path d="M52 98 h22 l-3 22 h-16z" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/><ellipse cx="63" cy="98" rx="11" ry="3" fill="#fff"/><path d="M53 98 Q63 84 73 98" stroke="#64748b" stroke-width="1.6" fill="none"/>`;
+  return `<svg viewBox="0 0 100 130">${s}</svg>`;
+}
+const XMAID=o=>xToy(Object.assign({coat:'#2563eb',trim:'#fde68a',hat:'kerchief',apron:1,skirt:1,long:1,hair:'#a16207',arms:'milk',prop:'pail'},o||{}));
+const XLADY=o=>xToy(Object.assign({coat:'#ec4899',trim:'#fbcfe8',hat:'tiara',skirt:1,bun:1,hair:'#3f2a1d',arms:'up'},o||{}));
+const XLORD=o=>xToy(Object.assign({coat:'#7c3aed',trim:'#facc15',hat:'crown',pose:'leap',mous:1,hair:'#6b4423',legs:'#fff'},o||{}));
+const XPIPER=o=>xToy(Object.assign({coat:'#15803d',trim:'#fde68a',hat:'feather',arms:'pipe',prop:'pipe',legs:'#14532d'},o||{}));
+const XDRUM=o=>xToy(Object.assign({coat:'#dc2626',trim:'#2563eb',hat:'busby',arms:'drum',prop:'drum',legs:'#1e3a8a'},o||{}));
+
+function pearTreeSVG(bird){ return `<svg viewBox="0 0 100 100"><path d="M50 96 V58 M50 70 L36 56 M50 64 L66 50" stroke="#7c4a24" stroke-width="7" stroke-linecap="round"/>
+<g fill="#16a34a"><circle cx="50" cy="36" r="26"/><circle cx="30" cy="48" r="16"/><circle cx="70" cy="46" r="17"/></g><g fill="#22c55e" opacity=".7"><circle cx="42" cy="28" r="12"/><circle cx="62" cy="34" r="10"/></g>
+${[[34,40],[64,28],[72,52],[28,56],[52,52]].map(([x,y])=>`<path d="M${x} ${y-7} q-6 6 -5 11 q1 6 5 6 q4 0 5 -6 q1 -5 -5 -11z" fill="#d9f99d" stroke="#a3a028" stroke-width="1"/><path d="M${x} ${y-7} v-4" stroke="#7c4a24" stroke-width="1.5"/>`).join('')}
+${bird?`<g transform="translate(36 6) scale(.36)"><ellipse cx="48" cy="62" rx="24" ry="17" fill="#a16207"/><ellipse cx="54" cy="68" rx="15" ry="9" fill="#fde68a"/><circle cx="68" cy="40" r="12" fill="#b45309"/><path d="M77 36 l9 3 l-9 4z" fill="#f59e0b"/><circle cx="71" cy="37" r="2.6" fill="#111"/><path d="M30 58 Q48 46 64 60 Q50 74 30 58Z" fill="#78350f"/><path d="M60 34 q8 -6 14 2" stroke="#dc2626" stroke-width="3" fill="none"/></g>`:''}</svg>`; }
+function ringSVG(g){ const id='xr'+(uid++); return `<svg viewBox="0 0 100 100"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff7c2"/><stop offset=".35" stop-color="#facc15"/><stop offset=".7" stop-color="#ca8a04"/><stop offset="1" stop-color="#fde68a"/></linearGradient></defs>
+<ellipse cx="50" cy="60" rx="34" ry="30" fill="none" stroke="url(#${id})" stroke-width="11"/><ellipse cx="50" cy="60" rx="34" ry="30" fill="none" stroke="#fff" stroke-width="2" opacity=".5" stroke-dasharray="20 160"/>
+${g===false?'':`<path d="M50 18 L62 30 L50 42 L38 30Z" fill="#e0f2fe" stroke="#fff" stroke-width="2"/><path d="M50 18 L56 30 L50 42" fill="#7dd3fc"/>`}<path d="M74 22 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 l6 -2z" fill="#fff"/></svg>`; }
+function pailSVG(){ return `<svg viewBox="0 0 100 100"><path d="M24 34 Q50 4 76 34" stroke="#64748b" stroke-width="4" fill="none"/><path d="M22 36 H78 L70 92 H30Z" fill="#cbd5e1" stroke="#64748b" stroke-width="3"/><path d="M24 50 H76" stroke="#94a3b8" stroke-width="3"/><ellipse cx="50" cy="36" rx="28" ry="7" fill="#fff"/><path d="M38 32 q6 -14 12 0 q6 -12 12 0" fill="#fff"/></svg>`; }
+function drumSVG(){ return `<svg viewBox="0 0 100 100"><path d="M18 40 V74 Q50 92 82 74 V40" fill="#dc2626"/><path d="M18 42 L34 76 L50 46 L66 78 L82 42" stroke="#facc15" stroke-width="3" fill="none"/><ellipse cx="50" cy="40" rx="32" ry="11" fill="#fef3c7" stroke="#fff" stroke-width="3"/><path d="M18 74 Q50 92 82 74" stroke="#1e3a8a" stroke-width="5" fill="none"/><path d="M22 10 L46 34 M80 10 L56 34" stroke="#92400e" stroke-width="5" stroke-linecap="round"/><circle cx="22" cy="10" r="5" fill="#fef3c7"/><circle cx="80" cy="10" r="5" fill="#fef3c7"/></svg>`; }
+function pipeSVG(){ return `<svg viewBox="0 0 100 100"><path d="M14 80 L82 22" stroke="#d6a548" stroke-width="12" stroke-linecap="round"/><path d="M14 80 L82 22" stroke="#fde68a" stroke-width="3" stroke-linecap="round" opacity=".7"/>${[40,52,64].map(x=>`<circle cx="${x}" cy="${80-(x-14)*0.853}" r="3" fill="#7c4a12"/>`).join('')}<path d="M70 70 q4 -12 12 -8 M78 56 v14 a4 3 0 1 1 -2 -2" stroke="#7c3aed" stroke-width="3" fill="none"/><path d="M26 30 v12 a4 3 0 1 1 -2 -2" stroke="#ec4899" stroke-width="3" fill="none"/></svg>`; }
+const XGIFTS=[
+  {n:'A partridge in a pear tree',sh:'a partridge in a pear tree',line:'A partridge in a pear tree!',a:()=>pearTreeSVG(true)},
+  {n:'Two turtle doves',sh:'two turtle doves',line:'Two turtle doves',a:()=>xBird({body:'#e7e5e4',wing:'#a8a29e',head:'#d6d3d1',belly:'#f5d0c5',beak:'#57534e',tail:'long',legs:0,extra:'<path d="M60 52 q-2 6 4 6" stroke="#f472b6" stroke-width="2.5" fill="none"/>'})},
+  {n:'Three French hens',sh:'three French hens',line:'Three French hens',a:()=>xBird({body:'#fef3c7',wing:'#fcd34d',belly:'#fff',comb:1,beret:'#1d4ed8',tail:'up',beak:'#f59e0b'})},
+  {n:'Four calling birds',sh:'four calling birds',line:'Four calling birds',a:()=>xBird({body:'#3b82f6',wing:'#1d4ed8',belly:'#fde68a',crest:'#1d4ed8',open:1,legs:0,extra:'<path d="M88 20 v14 a4 3 0 1 1 -2 -2 M94 10 v10 a3 2.5 0 1 1 -2 -1.5" stroke="#fde047" stroke-width="2.5" fill="none"/>'})},
+  {n:'Five golden rings',sh:'five golden rings',line:'Five golden rings!',a:()=>ringSVG()},
+  {n:'Six geese a-laying',sh:'six geese a-laying',line:'Six geese a-laying',a:()=>xBird({body:'#fafaf9',wing:'#d6d3d1',neck:1,beak:'#f97316',leg:'#f97316',extra:'<ellipse cx="80" cy="86" rx="9" ry="11" fill="#fde047" stroke="#ca8a04" stroke-width="1.5"/>'})},
+  {n:'Seven swans a-swimming',sh:'seven swans a-swimming',line:'Seven swans a-swimming',a:()=>xBird({body:'#fff',wing:'#e0f2fe',neck:2,beak:'#f97316',legs:0,crown:1,extra:'<path d="M10 82 Q30 74 50 82 Q70 90 92 80" stroke="#38bdf8" stroke-width="5" fill="none"/>'})},
+  {n:'Eight maids a-milking',sh:'eight maids a-milking',line:'Eight maids a-milking',a:()=>pailSVG()},
+  {n:'Nine ladies dancing',sh:'nine ladies dancing',line:'Nine ladies dancing',a:()=>XLADY()},
+  {n:'Ten lords a-leaping',sh:'ten lords a-leaping',line:'Ten lords a-leaping',a:()=>XLORD()},
+  {n:'Eleven pipers piping',sh:'eleven pipers piping',line:'Eleven pipers piping',a:()=>XPIPER()},
+  {n:'Twelve drummers drumming',sh:'twelve drummers drumming',line:'Twelve drummers drumming',a:()=>XDRUM()}
+];
+const XORD=['first','second','third','fourth','fifth','sixth','seventh','eighth','ninth','tenth','eleventh','twelfth'];
+const XNUM=['one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve'];
+
+// The snow-globe music box.
+function musicBoxSVG2(lit){ const id='xmb'+(uid++); return `<svg viewBox="0 0 120 130"><defs><radialGradient id="${id}g" cx=".4" cy=".35"><stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset=".6" stop-color="#bae6fd" stop-opacity=".35"/><stop offset="1" stop-color="#7dd3fc" stop-opacity=".55"/></radialGradient>
+<linearGradient id="${id}w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b45309"/><stop offset="1" stop-color="#78350f"/></linearGradient></defs>
+${lit?`<circle cx="60" cy="50" r="58" fill="#fde68a" opacity=".35"/>`:''}
+<path d="M16 92 H104 L98 124 H22Z" fill="url(#${id}w)"/><rect x="12" y="86" width="96" height="10" rx="4" fill="#92400e"/><path d="M28 104 H92 M32 114 H88" stroke="#facc15" stroke-width="2" opacity=".8"/><circle cx="104" cy="108" r="5" fill="#facc15"/><path d="M104 108 h10" stroke="#facc15" stroke-width="3"/>
+<circle cx="60" cy="50" r="40" fill="#1e3a8a" opacity=".55"/>
+<path d="M60 22 L76 62 H44Z" fill="#15803d"/><path d="M60 14 L70 40 H50Z" fill="#16a34a"/><path d="M60 8 l2 4 l4 1 l-3 3 l1 4 l-4 -2 l-4 2 l1 -4 l-3 -3 l4 -1z" fill="#fde047"/>
+<path d="M22 70 Q60 60 98 70 Q90 86 60 88 Q30 86 22 70Z" fill="#f8fafc"/>
+${[[34,30],[84,36],[44,56],[78,62],[30,52],[90,52]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="2" fill="#fff"/>`).join('')}
+<circle cx="60" cy="50" r="40" fill="url(#${id}g)" stroke="#e0f2fe" stroke-width="3"/><path d="M34 26 Q44 16 58 14" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round" opacity=".8"/></svg>`; }
+
+/* ---------- letters: spoken as plain capitals, the same way the other stories say them ---------- */
+const xL=c=>c;
+const xSpell=w=>w.split('').map(xL).join(', ');
+
+/* ---------- music: the Twelve Days melody (Frederic Austin's 1909 tune, public domain) ---------- */
+const XM={ intro:[[67,.5],[67,.5],[67,1],[72,.5],[72,.5],[72,1],[71,.5],[72,.5],[74,.5],[76,.5],[77,.5],[74,.5],[76,1.5]],
+  part1:[[77,.5],[79,.5],[81,.5],[77,.5],[76,.5],[72,.5],[74,1],[72,2]],
+  anda:[[76,.5],[77,.5]],
+  late:[[79,1],[74,.5],[76,.5],[77,.5],[74,.5]],
+  early:[[79,1],[74,.5],[76,.5],[77,1]],
+  five:[[79,1.5],[81,.5],[77,2],[79,4]],
+  four:[[79,1],[77,.5],[76,.5],[74,.5],[72,1.5]],
+  three:[[77,1],[69,1],[72,1]],
+  two:[[74,1],[72,.5],[71,.5],[69,.5],[67,.5]] };
+const xHz=m=>440*Math.pow(2,(m-69)/12);
+// one bell-like note: a sine with a soft triangle shimmer, plus a quiet note an octave down
+function xBell(m,when,dur,vol){ const a=ac(); if(!a) return; vol=vol||0.15; const t=a.currentTime+when;
+  [[1,'sine',vol],[2,'triangle',vol*0.18],[0.5,'sine',vol*0.35]].forEach(([mul,type,v])=>{ try{ const o=a.createOscillator(), g=a.createGain(); o.type=type; o.frequency.value=xHz(m)*mul;
+    g.gain.setValueAtTime(0.0001,t); g.gain.linearRampToValueAtTime(v,t+0.015); g.gain.exponentialRampToValueAtTime(0.0001,t+Math.max(0.35,dur*1.25));
+    o.connect(g); g.connect(a.destination); o.start(t); o.stop(t+dur*1.3+0.1); XOSC.push(o); o.onended=()=>{ const k=XOSC.indexOf(o); if(k>=0) XOSC.splice(k,1); }; }catch(e){} }); }
+function xJingle(when,vol){ const a=ac(); if(!a) return; try{ const len=Math.floor(a.sampleRate*0.12), b=a.createBuffer(1,len,a.sampleRate), d=b.getChannelData(0); for(let i=0;i<len;i++) d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3);
+  const s=a.createBufferSource(); s.buffer=b; const f=a.createBiquadFilter(); f.type='highpass'; f.frequency.value=6500; const g=a.createGain(); g.gain.value=vol||0.05; s.connect(f); f.connect(g); g.connect(a.destination); s.start(a.currentTime+when); }catch(e){} }
+let xSongId=0; const XOSC=[];
+function xStopSong(){ xSongId++; XOSC.splice(0).forEach(o=>{ try{ o.stop(); }catch(e){} }); }
+// Play a list of [midi,beats] notes. onNote(i,t) fires as each note starts; returns total seconds.
+function xPlay(notes,beat,opts){ opts=opts||{}; const id=xSongId; let t=opts.delay||0;
+  notes.forEach((n,i)=>{ const [m,b]=n; const at=t; if(m) xBell(m,at,b*beat,opts.vol); if(opts.jingle&&i%2===0) xJingle(at,0.035);
+    if(opts.onNote){ const ms=at*1000; setTimeout(()=>{ if(id===xSongId) opts.onNote(i,n); },ms); } t+=b*beat; });
+  return t; }
+// The phrases of verse n, in order: [{k:'intro'|'gift',g:index,notes}]
+function xVerse(n){ const out=[{k:'intro',notes:XM.intro}];
+  for(let g=n-1;g>=1;g--){ let nt;
+    if(g>=5) nt=XM.late; else if(g===4) nt=XM.five; else if(n<5) nt=XM.early; else nt=[XM.two,XM.three,XM.four][g-1];
+    out.push({k:'gift',g,notes:nt}); }
+  out.push({k:'gift',g:0,notes:n>1?XM.anda.concat(XM.part1):XM.part1});
+  return out; }
+
+/* ---------- falling snow (one canvas per screen, three depths) ---------- */
+function xSnow(cv,opt){ if(!cv) return; opt=opt||{}; const ctx=cv.getContext('2d'); let W=0,H=0,dpr=Math.min(2,window.devicePixelRatio||1), fl=[], last=performance.now(), wind=0, wt=0;
+  const sprite=document.createElement('canvas'); sprite.width=sprite.height=32; { const g=sprite.getContext('2d'), gr=g.createRadialGradient(16,16,0,16,16,16); gr.addColorStop(0,'rgba(255,255,255,1)'); gr.addColorStop(.45,'rgba(255,255,255,.85)'); gr.addColorStop(1,'rgba(255,255,255,0)'); g.fillStyle=gr; g.fillRect(0,0,32,32); }
+  function size(){ const r=cv.getBoundingClientRect(); W=r.width; H=r.height; cv.width=Math.max(1,Math.round(W*dpr)); cv.height=Math.max(1,Math.round(H*dpr));
+    const n=Math.round(Math.min(140,Math.max(50,W*H/9000))*(opt.density||1)); while(fl.length<n) fl.push(mk(true)); fl.length=n; }
+  function mk(any){ const z=Math.random(); return {x:Math.random(),y:any?Math.random():-0.05,z,r:1.2+z*z*5.5,v:0.035+z*0.11,ph:Math.random()*6.28,sw:0.4+Math.random()}; }
+  size(); const ro=()=>size(); window.addEventListener('resize',ro);
+  function frame(t){ if(!cv.isConnected){ window.removeEventListener('resize',ro); return; } const dt=Math.min(0.05,(t-last)/1000); last=t; wt+=dt; wind=Math.sin(wt*0.25)*0.02+Math.sin(wt*0.07)*0.015;
+    ctx.setTransform(dpr,0,0,dpr,0,0); ctx.clearRect(0,0,W,H);
+    for(const f of fl){ f.y+=f.v*dt; f.ph+=dt*f.sw; f.x+=(wind*(0.5+f.z)+Math.sin(f.ph)*0.004)*dt*6;
+      if(f.y>1.05){ Object.assign(f,mk(false)); } if(f.x<-0.05) f.x+=1.1; if(f.x>1.05) f.x-=1.1;
+      const s=f.r*2; ctx.globalAlpha=0.35+f.z*0.6; ctx.drawImage(sprite,f.x*W-s/2,f.y*H-s/2,s,s); }
+    requestAnimationFrame(frame); }
+  requestAnimationFrame(frame);
+}
+const xSnowLayer=d=>`<canvas class="x-snow" ${d?`data-d="${d}"`:''}></canvas>`;
+function xStartSnow(root){ (root||document).querySelectorAll('canvas.x-snow').forEach(c=>{ if(!c._on){ c._on=1; xSnow(c,{density:+(c.dataset.d||1)}); } }); }
+
+/* ---------- sparkles ---------- */
+function xBurst(el,n,cols){ if(!el||!el.getBoundingClientRect) return; const r=el.getBoundingClientRect(), cx=r.left+r.width/2, cy=r.top+r.height/2; cols=cols||['#fde047','#fff','#f9a8d4','#a5f3fc','#86efac'];
+  for(let i=0;i<(n||18);i++){ const a=Math.random()*Math.PI*2, d=40+Math.random()*110, s=h(`<i class="x-spk" style="left:${cx}px;top:${cy}px;--dx:${(Math.cos(a)*d).toFixed(0)}px;--dy:${(Math.sin(a)*d).toFixed(0)}px;--c:${cols[i%cols.length]};animation-delay:${(Math.random()*0.12).toFixed(2)}s"></i>`); document.body.appendChild(s); setTimeout(()=>s.remove(),1300); } }
+function xGoldRain(n){ for(let i=0;i<(n||40);i++){ const s=h(`<i class="x-gold" style="left:${(Math.random()*100).toFixed(1)}vw;animation-duration:${(2.2+Math.random()*2).toFixed(2)}s;animation-delay:${(Math.random()*0.8).toFixed(2)}s">${['✦','❄','★','✧'][i%4]}</i>`); document.body.appendChild(s); setTimeout(()=>s.remove(),5200); } }
+const xdots=(n,r)=>`<div class="prog">${[...Array(n)].map((_,i)=>`<span class="pdot ${i<r?'on':''}"></span>`).join('')}</div>`;
+const xNums=(vals)=>`<div class="answers x-ans">${vals.map(v=>`<button class="num" data-v="${v}"><b>${v}</b></button>`).join('')}</div>`;
+function xChoices(c,lo,hi,n){ const s=new Set([c]); let k=0; while(s.size<(n||4)&&k++<200){ const d=c+(rnd(2)?1:-1)*randInt(1,3); if(d>=lo&&d<=hi) s.add(d); } return [...s].sort((a,b)=>a-b); }
+
+/* ---------- painted winter scenes (1600x1000, the middle stays calm for the games) ---------- */
+const XWBG=body=>`<svg class="w-bg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice">${body}</svg>`;
+function xSkyDefs(id,stops){ return `<linearGradient id="${id}s" x1="0" y1="0" x2="0" y2="1">${stops.map(([o,c])=>`<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>${wMoonDef(id)}${wGlow(id+'b',10)}${wGlow(id+'B',34)}
+<linearGradient id="${id}sn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c7d2fe"/></linearGradient>
+<linearGradient id="${id}sf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0e7ff"/><stop offset="1" stop-color="#a5b4fc"/></linearGradient>`; }
+// soft ribbons of northern lights
+function xAurora(id,cols,y){ y=y||170; return cols.map((c,i)=>`<path class="x-aur" style="animation-delay:-${i*2.2}s" d="M-100 ${y+i*50} C 300 ${y-120+i*40} 600 ${y+120+i*30} 900 ${y+i*20} S 1400 ${y-140+i*30} 1700 ${y+40+i*40}" stroke="${c}" stroke-width="${90-i*20}" fill="none" opacity=".33" filter="url(#${id}B)"/>`).join(''); }
+function xPine(x,y,s,c,snow){ c=c||'#14532d'; return `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-8" y="-10" width="16" height="22" fill="#3f2a1d"/><path d="M0 -150 L44 -70 L26 -72 L60 -10 L-60 -10 L-26 -72 L-44 -70Z" fill="${c}"/>${snow?`<path d="M0 -150 L18 -118 Q0 -110 -18 -118Z M-30 -66 Q0 -58 30 -66 L36 -56 Q0 -48 -36 -56Z M-48 -20 Q0 -10 48 -20 L56 -10 L-56 -10Z" fill="#fff" opacity=".92"/>`:''}</g>`; }
+function xPines(seed,n,y0,y1,s0,s1,c,snow){ const r=wRng(seed); let s=''; for(let i=0;i<n;i++){ const x=r()*1600, y=y0+r()*(y1-y0), sc=s0+r()*(s1-s0); s+=xPine(x.toFixed(0),y.toFixed(0),sc.toFixed(2),c,snow); } return s; }
+function xHills(id,far,near){ return `<path d="M0 560 Q200 500 420 540 Q700 590 980 530 Q1260 470 1600 540 V1000 H0Z" fill="${far||'url(#'+id+'sf)'}"/>
+<path d="M0 720 Q300 650 640 700 Q980 750 1260 690 Q1440 660 1600 690 V1000 H0Z" fill="${near||'url(#'+id+'sn)'}"/>`; }
+function xVillage(x,y,s,id){ return `<g transform="translate(${x} ${y}) scale(${s})">${[[-120,60,70],[-40,80,90],[60,70,74],[140,50,60]].map(([dx,w,hh],i)=>`<rect x="${dx}" y="${-hh}" width="${w}" height="${hh}" fill="${['#7c2d12','#1e3a8a','#14532d','#6b21a8'][i]}"/><path d="M${dx-10} ${-hh} L${dx+w/2} ${-hh-44} L${dx+w+10} ${-hh}Z" fill="#fff"/><rect x="${dx+w/2-9}" y="${-hh+16}" width="18" height="20" fill="#fde68a"/><rect x="${dx+w/2-20}" y="${-hh+6}" width="40" height="40" fill="#fde68a" opacity=".3" filter="url(#${id}b)"/>`).join('')}</g>`; }
+function xLights(id,x0,y0,x1,y1,sag,n){ const c=wCurve(x0,y0,x1,y1,sag,n); return `<g class="x-lights">${wBulbs(c.d,c.pts,['#ef4444','#facc15','#22c55e','#38bdf8','#f472b6'],id+'b')}</g>`; }
+function xGlowDot(x,y,r,c,id){ return `<circle cx="${x}" cy="${y}" r="${r*3}" fill="${c}" opacity=".35" filter="url(#${id}b)"/><circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`; }
+function xSnowman(x,y,s){ return `<g transform="translate(${x} ${y}) scale(${s})"><circle cx="0" cy="-40" r="44" fill="#fff"/><circle cx="0" cy="-110" r="32" fill="#fff"/><circle cx="0" cy="-160" r="24" fill="#fff"/><path d="M0 -160 l26 5 l-26 4z" fill="#f97316"/><circle cx="-8" cy="-168" r="3.5" fill="#111"/><circle cx="8" cy="-168" r="3.5" fill="#111"/><path d="M-24 -140 Q0 -128 24 -140 L22 -130 Q0 -120 -22 -130Z" fill="#dc2626"/><path d="M14 -134 l8 30 l10 -4z" fill="#dc2626"/><rect x="-22" y="-192" width="44" height="10" fill="#111"/><rect x="-14" y="-224" width="28" height="34" fill="#111"/><path d="M-30 -110 L-70 -140 M30 -110 L70 -140" stroke="#7c4a24" stroke-width="5"/>${[-120,-100,-80].map(yy=>`<circle cx="0" cy="${yy}" r="3.5" fill="#111"/>`).join('')}</g>`; }
+
+/* 1. Pear orchard at sunset */
+function xScene1(){ const id='x1';
+  const body=`<defs>${xSkyDefs(id,[[0,'#3b0764'],[.4,'#9d174d'],[.7,'#f97316'],[1,'#fde68a']])}</defs><rect width="1600" height="1000" fill="url(#${id}s)"/>
+${wStars(101,30,260)}<circle cx="800" cy="520" r="260" fill="#fde68a" opacity=".35" filter="url(#${id}B)"/><circle cx="800" cy="540" r="90" fill="#fff7d6" opacity=".85"/>
+${xHills(id,'#c4b5fd','url(#'+id+'sn)')}${xPines(7,10,520,600,0.5,0.8,'#4c1d95',1)}
+${[[330,760,1.4],[1270,770,1.5],[560,700,.8],[1060,700,.85]].map(([x,y,s])=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 0 V-120 M0 -80 L-40 -130 M0 -96 L46 -150" stroke="#5b3a1e" stroke-width="16" stroke-linecap="round"/><g fill="#166534"><circle cx="0" cy="-170" r="90"/><circle cx="-70" cy="-130" r="56"/><circle cx="72" cy="-130" r="60"/></g><path d="M-80 -200 Q0 -260 80 -200" stroke="#fff" stroke-width="20" fill="none" stroke-linecap="round" opacity=".9"/>${[[-50,-140],[30,-190],[60,-120],[-10,-110],[-70,-180]].map(([px,py])=>`<path d="M${px} ${py-16} q-14 14 -11 26 q2 12 11 12 q9 0 11 -12 q3 -12 -11 -26z" fill="#d9f99d"/>`).join('')}</g>`).join('')}
+${xLights(id,0,120,1600,120,80,26)}`;
+  return XWBG(body); }
+/* 2. Dovecote hill under northern lights */
+function xScene2(){ const id='x2';
+  const body=`<defs>${xSkyDefs(id,[[0,'#020617'],[.5,'#0f2a4a'],[1,'#1e3a5f']])}</defs><rect width="1600" height="1000" fill="url(#${id}s)"/>${wStars(202,90,520)}${xAurora(id,['#34d399','#22d3ee','#a78bfa'],150)}${wMoon(1340,150,46,id)}
+${xHills(id)}${xPines(9,14,540,640,0.6,1,'#0f3b2e',1)}
+<g transform="translate(330 740)"><rect x="-60" y="-260" width="120" height="260" fill="#f5f5f4"/><path d="M-80 -260 L0 -340 L80 -260Z" fill="#b91c1c"/><path d="M-80 -260 L0 -340 L80 -260" stroke="#fff" stroke-width="12" fill="none"/>${[-210,-150,-90].map(yy=>[-30,10].map(xx=>`<rect x="${xx}" y="${yy}" width="20" height="26" rx="10" fill="#1e293b"/><rect x="${xx-4}" y="${yy+24}" width="28" height="6" fill="#a8a29e"/>`).join('')).join('')}</g>
+<g transform="translate(1270 720)"><rect x="-50" y="-200" width="100" height="200" fill="#e7e5e4"/><path d="M-66 -200 L0 -270 L66 -200Z" fill="#1d4ed8"/>${[-150,-90].map(yy=>`<rect x="-10" y="${yy}" width="20" height="26" rx="10" fill="#1e293b"/>`).join('')}</g>
+${[[620,330],[700,300],[930,280],[1010,320]].map(([x,y],i)=>`<g transform="translate(${x} ${y})"><g class="x-flap" style="animation-delay:-${i*0.4}s"><path d="M0 0 q-30 -30 -60 -10 q30 0 60 10 q30 -30 60 -10 q-30 0 -60 10" fill="#f8fafc"/></g></g>`).join('')}`;
+  return XWBG(body); }
+/* 3. French farm: a hen house and a little Eiffel Tower far away */
+function xScene3(){ const id='x3';
+  const body=`<defs>${xSkyDefs(id,[[0,'#1e1b4b'],[.45,'#be185d'],[.8,'#fb7185'],[1,'#fed7aa']])}</defs><rect width="1600" height="1000" fill="url(#${id}s)"/>${wStars(303,40,300)}
+<g transform="translate(1180 560)" fill="#4c1d95" opacity=".8"><path d="M-60 0 L-16 -260 L-8 -340 L8 -340 L16 -260 L60 0 L36 0 Q0 -80 -36 0Z"/><rect x="-40" y="-130" width="80" height="12"/><rect x="-26" y="-230" width="52" height="10"/><circle cx="0" cy="-350" r="6" fill="#fde68a"/></g>
+${xHills(id,'#fbcfe8','url(#'+id+'sn)')}
+<g transform="translate(300 760)"><rect x="-150" y="-180" width="300" height="180" fill="#b91c1c"/><path d="M-180 -180 L0 -300 L180 -180Z" fill="#fff"/><rect x="-40" y="-110" width="80" height="110" fill="#7f1d1d"/><path d="M-40 -110 L40 0 M40 -110 L-40 0" stroke="#fff" stroke-width="8"/><rect x="-120" y="-150" width="50" height="40" fill="#fde68a"/><rect x="70" y="-150" width="50" height="40" fill="#fde68a"/><path d="M-60 -60 h120" stroke="#fff" stroke-width="6"/></g>
+<g transform="translate(1320 780)">${hFence(-200,220,0,'#fff7ed')}</g>${xLights(id,0,110,1600,140,60,24)}
+<g fill="#fde68a">${[[640,860],[690,880],[960,870],[1010,890],[740,900]].map(([x,y])=>`<ellipse cx="${x}" cy="${y}" rx="14" ry="18"/>`).join('')}</g>`;
+  return XWBG(body); }
+/* 4. Birch forest at blue hour with singing birds */
+function xScene4(){ const id='x4';
+  const body=`<defs>${xSkyDefs(id,[[0,'#0c1445'],[.55,'#1d4ed8'],[1,'#93c5fd']])}</defs><rect width="1600" height="1000" fill="url(#${id}s)"/>${wStars(404,70,420)}${wMoon(250,170,40,id)}
+${xHills(id)}${xPines(11,8,560,620,0.5,0.8,'#1e3a8a',1)}
+${[120,260,420,1180,1340,1480].map((x,i)=>`<g><rect x="${x}" y="0" width="${36+(i%3)*8}" height="1000" fill="#f8fafc"/>${[...Array(9)].map((_,k)=>`<rect x="${x+(k%2?10:2)}" y="${80+k*100+(i*13)%40}" width="${16+(k%3)*6}" height="6" rx="3" fill="#1f2937"/>`).join('')}</g>`).join('')}
+<path d="M0 300 Q400 260 800 320 T1600 290" stroke="#e2e8f0" stroke-width="10" fill="none"/>
+${[[300,280,'#ef4444'],[560,300,'#facc15'],[1040,310,'#22c55e'],[1300,290,'#3b82f6']].map(([x,y,c],i)=>`<g transform="translate(${x-30} ${y-60}) scale(.6)"><g class="x-hopb" style="animation-delay:-${i*0.7}s">${xBird({body:c,wing:'#0f172a',belly:'#fef3c7',legs:0,open:i%2}).replace(/^<svg viewBox="0 0 100 100">/,'').replace(/<\/svg>$/,'')}</g></g>`).join('')}
+${[...Array(10)].map((_,i)=>`<text x="${(i*167+80)%1600}" y="${220+(i*61)%200}" font-size="46" fill="#fde047" opacity=".75" class="x-note" style="animation-delay:-${i*0.9}s">${i%2?'♪':'♫'}</text>`).join('')}`;
+  return XWBG(body); }
+/* 5. The golden skating pond */
+function xScene5(){ const id='x5';
+  const body=`<defs>${xSkyDefs(id,[[0,'#1c1003'],[.5,'#713f12'],[1,'#a16207']])}<radialGradient id="${id}ice" cx=".5" cy=".4"><stop offset="0" stop-color="#e0f2fe"/><stop offset="1" stop-color="#60a5fa"/></radialGradient></defs><rect width="1600" height="1000" fill="url(#${id}s)"/>${wStars(505,80,420)}${xAurora(id,['#fde047','#f59e0b','#fb7185'],190)}
+${xHills(id,'#fef3c7','url(#'+id+'sn)')}${xPines(13,12,560,640,0.6,1,'#365314',1)}
+<ellipse cx="800" cy="880" rx="760" ry="150" fill="url(#${id}ice)"/><ellipse cx="800" cy="880" rx="760" ry="150" fill="none" stroke="#fff" stroke-width="10"/>
+${[[200,860],[420,930],[1180,930],[1400,860]].map(([x,y],i)=>`<g class="x-spinr" style="animation-delay:-${i*0.6}s;transform-origin:${x}px ${y}px"><ellipse cx="${x}" cy="${y}" rx="46" ry="20" fill="none" stroke="#facc15" stroke-width="12"/><ellipse cx="${x}" cy="${y}" rx="70" ry="34" fill="#fde047" opacity=".25" filter="url(#${id}b)"/></g>`).join('')}
+${[[260,120],[1340,120]].map(([x,y])=>`<path d="M${x} ${y} L${x-160} 1000 L${x+160} 1000Z" fill="#fef9c3" opacity=".12"/>`).join('')}${xLights(id,0,100,1600,100,90,28)}`;
+  return XWBG(body); }
+/* 6. Goose pond farm at dawn */
+function xScene6(){ const id='x6';
+  const body=`<defs>${xSkyDefs(id,[[0,'#7dd3fc'],[.5,'#fbcfe8'],[1,'#fde68a']])}</defs><rect width="1600" height="1000" fill="url(#${id}s)"/>
+<circle cx="800" cy="560" r="120" fill="#fff7d6" opacity=".9"/><circle cx="800" cy="560" r="300" fill="#fde68a" opacity=".35" filter="url(#${id}B)"/>
+${sCloud(180,200,1.2,'#fff',0.85)}${sCloud(1250,160,1,'#fff',0.8)}
+${xHills(id,'#f5f3ff','url(#'+id+'sn)')}${xPines(17,9,540,620,0.5,0.8,'#166534',1)}
+<g transform="translate(1300 760)"><rect x="-140" y="-170" width="280" height="170" fill="#fef3c7"/><path d="M-170 -170 L0 -290 L170 -170Z" fill="#fff"/><path d="M-170 -170 L0 -290 L170 -170" stroke="#b45309" stroke-width="10" fill="none"/><rect x="-100" y="-130" width="50" height="50" fill="#fde68a" stroke="#92400e" stroke-width="5"/><rect x="40" y="-100" width="50" height="100" fill="#92400e"/><rect x="60" y="-320" width="28" height="70" fill="#78350f"/><path d="M74 -330 q20 -30 -6 -60 q30 -10 10 -50" stroke="#fff" stroke-width="14" fill="none" opacity=".7" class="w-smoke"/></g>
+<ellipse cx="380" cy="880" rx="300" ry="70" fill="#7dd3fc"/><ellipse cx="380" cy="880" rx="300" ry="70" fill="none" stroke="#fff" stroke-width="8"/>
+${[[260,860],[440,880],[560,850]].map(([x,y],i)=>`<g transform="translate(${x-35} ${y-70}) scale(.7)"><g class="x-bob" style="animation-delay:-${i}s">${xBird({body:'#fafaf9',wing:'#d6d3d1',neck:1,beak:'#f97316',legs:0}).replace(/^<svg viewBox="0 0 100 100">/,'').replace(/<\/svg>$/,'')}</g></g>`).join('')}`;
+  return XWBG(body); }
+/* 7. Swan Lake by moonlight with an ice castle */
+function xScene7(){ const id='x7';
+  const body=`<defs>${xSkyDefs(id,[[0,'#0b0628'],[.5,'#3b0764'],[1,'#6d28d9']])}<linearGradient id="${id}w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c1d95"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient></defs>
+<rect width="1600" height="1000" fill="url(#${id}s)"/>${wStars(707,100,560)}${wMoon(800,200,60,id)}
+<g transform="translate(800 640)" fill="#c4b5fd" opacity=".85">${[[-200,90,50],[-130,150,60],[-40,220,80],[60,180,60],[150,120,50]].map(([x,hh,w])=>`<rect x="${x}" y="${-hh}" width="${w}" height="${hh}"/><path d="M${x-6} ${-hh} L${x+w/2} ${-hh-60} L${x+w+6} ${-hh}Z"/>`).join('')}${[[-180,-60],[-110,-110],[-10,-170],[80,-120]].map(([x,y])=>`<rect x="${x}" y="${y}" width="14" height="20" rx="7" fill="#fde68a"/>`).join('')}</g>
+<rect x="0" y="640" width="1600" height="360" fill="url(#${id}w)"/><path d="M780 650 h40 l40 330 h-120z" fill="#fef9c3" opacity=".18"/>
+${[...Array(14)].map((_,i)=>`<path d="M${(i*131)%1600} ${670+(i*37)%300} h${60+(i%4)*30}" stroke="#c4b5fd" stroke-width="4" opacity=".5" stroke-linecap="round"/>`).join('')}
+${xPines(19,8,640,660,0.6,0.9,'#2e1065',1)}
+${[[220,790],[420,860],[1180,860],[1380,790]].map(([x,y],i)=>`<g transform="translate(${x-50} ${y-90})"><g class="x-glide" style="animation-delay:-${i*1.3}s">${xBird({body:'#fff',wing:'#e0e7ff',neck:2,beak:'#f97316',legs:0,flip:i>1}).replace(/^<svg viewBox="0 0 100 100">/,'').replace(/<\/svg>$/,'')}</g></g>`).join('')}`;
+  return XWBG(body); }
+/* 8. The dairy barn on a snowy morning */
+function xScene8(){ const id='x8';
+  const body=`<defs>${xSkyDefs(id,[[0,'#38bdf8'],[.6,'#bae6fd'],[1,'#f0f9ff']])}</defs><rect width="1600" height="1000" fill="url(#${id}s)"/>${sCloud(300,180,1.3,'#fff',0.9)}${sCloud(1150,240,1.1,'#fff',0.9)}
+${xHills(id,'#e0f2fe','url(#'+id+'sn)')}${xPines(23,10,540,620,0.5,0.9,'#166534',1)}${typeof hSilo==='function'?hSilo(1460,760,1):''}
+<g transform="translate(1180 770)">${typeof hBarn==='function'?hBarn(0,0,1.3):''}<path d="M-150 -160 L0 -262 L150 -160" stroke="#fff" stroke-width="18" fill="none"/></g>
+<g transform="translate(320 800)"><ellipse cx="0" cy="0" rx="120" ry="70" fill="#fff"/><path d="M-60 -40 q30 -20 50 10 q-20 30 -50 -10z M30 10 q40 -10 50 30 q-40 10 -50 -30z" fill="#1c1917"/><rect x="-90" y="40" width="22" height="70" fill="#fff"/><rect x="60" y="40" width="22" height="70" fill="#fff"/><ellipse cx="-150" cy="-40" rx="56" ry="46" fill="#fff"/><ellipse cx="-180" cy="-20" rx="30" ry="22" fill="#fbcfe8"/><circle cx="-140" cy="-60" r="7" fill="#1c1917"/><path d="M-130 -90 l20 -20 M-170 -90 l-14 -24" stroke="#d6d3d1" stroke-width="10" stroke-linecap="round"/><circle cx="-150" cy="10" r="12" fill="#facc15"/><path d="M110 -20 q40 20 30 60" stroke="#fff" stroke-width="10" fill="none"/></g>
+${[...Array(6)].map((_,i)=>`<g transform="translate(${560+i*80} 900)"><rect x="-14" y="-50" width="28" height="50" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="3"/><rect x="-8" y="-64" width="16" height="16" fill="#3b82f6"/></g>`).join('')}`;
+  return XWBG(body); }
+/* 9. The Nutcracker theater */
+function xScene9(){ const id='x9';
+  const body=`<defs>${xSkyDefs(id,[[0,'#1a0610'],[.6,'#4a0e23'],[1,'#7f1d1d']])}<linearGradient id="${id}c" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7f1d1d"/><stop offset=".5" stop-color="#dc2626"/><stop offset="1" stop-color="#7f1d1d"/></linearGradient><radialGradient id="${id}sp" cx=".5" cy="1"><stop offset="0" stop-color="#fef9c3" stop-opacity=".55"/><stop offset="1" stop-color="#fef9c3" stop-opacity="0"/></radialGradient></defs>
+<rect width="1600" height="1000" fill="url(#${id}s)"/>
+<rect x="200" y="140" width="1200" height="640" fill="#1e1b4b"/>${wStars(909,50,560).replace(/cx="(\d+)"/g,(m,x)=>`cx="${220+(+x)%1160}"`).replace(/cy="(\d+)"/g,(m,y)=>`cy="${160+(+y)}"`)}
+<path d="M200 640 Q500 560 800 620 Q1100 680 1400 600 V780 H200Z" fill="#c7d2fe"/>${xPine(520,700,1.2,'#14532d',1)}${xPine(1080,700,1.3,'#14532d',1)}
+<path d="M200 780 H1400 L1600 1000 H0Z" fill="#78350f"/><path d="M200 780 H1400" stroke="#fde68a" stroke-width="10"/>
+${[...Array(12)].map((_,i)=>`<circle cx="${260+i*98}" cy="800" r="10" fill="#fde68a"/><circle cx="${260+i*98}" cy="800" r="30" fill="#fde68a" opacity=".35" filter="url(#${id}b)"/>`).join('')}
+<path d="M0 0 H330 Q300 300 360 520 Q250 640 300 1000 H0Z" fill="url(#${id}c)"/><path d="M1600 0 H1270 Q1300 300 1240 520 Q1350 640 1300 1000 H1600Z" fill="url(#${id}c)"/>
+<path d="M0 0 H1600 V110 Q1400 170 1200 110 Q1000 170 800 110 Q600 170 400 110 Q200 170 0 110Z" fill="#b91c1c"/><path d="M0 110 Q200 170 400 110 Q600 170 800 110 Q1000 170 1200 110 Q1400 170 1600 110" stroke="#facc15" stroke-width="10" fill="none"/>
+<ellipse cx="800" cy="980" rx="380" ry="420" fill="url(#${id}sp)"/>
+<g transform="translate(800 40)"><path d="M0 0 V60" stroke="#facc15" stroke-width="4"/>${[-90,-45,0,45,90].map(x=>`<path d="M0 60 Q${x} 70 ${x} 100" stroke="#facc15" stroke-width="4" fill="none"/>${xGlowDot(x,104,7,'#fef3c7',id)}`).join('')}</g>`;
+  return XWBG(body); }
+/* 10. The frozen river below the lords' castle */
+function xScene10(){ const id='x10';
+  const body=`<defs>${xSkyDefs(id,[[0,'#020617'],[.5,'#172554'],[1,'#1e40af']])}<linearGradient id="${id}r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#0c4a6e"/></linearGradient></defs>
+<rect width="1600" height="1000" fill="url(#${id}s)"/>${wStars(1010,100,500)}${xAurora(id,['#a78bfa','#22d3ee'],140)}
+<g transform="translate(1250 560)" fill="#312e81">${[[-160,120,60],[-90,200,70],[-10,260,90],[90,180,60]].map(([x,hh,w])=>`<rect x="${x}" y="${-hh}" width="${w}" height="${hh}"/>${[0,1,2,3].map(k=>`<rect x="${x+k*w/4}" y="${-hh-14}" width="${w/8}" height="14"/>`).join('')}`).join('')}${[[-140,-80],[-60,-150],[30,-200],[110,-120]].map(([x,y])=>`<rect x="${x}" y="${y}" width="14" height="20" rx="6" fill="#fde68a"/>`).join('')}<path d="M35 -274 V-330 l40 14 l-40 14" stroke="#c4b5fd" stroke-width="4" fill="#facc15"/></g>
+${xHills(id)}<path d="M0 760 Q400 720 800 760 T1600 740 V1000 H0Z" fill="url(#${id}r)"/>
+${[[120,800,140],[420,850,180],[760,800,150],[1100,860,170],[1400,810,140]].map(([x,y,w],i)=>`<g class="x-floatice" style="animation-delay:-${i*1.7}s"><ellipse cx="${x}" cy="${y}" rx="${w}" ry="26" fill="#e0f2fe"/><ellipse cx="${x}" cy="${y-6}" rx="${w-20}" ry="16" fill="#fff"/></g>`).join('')}${xPines(29,10,560,650,0.6,1,'#0f2a44',1)}`;
+  return XWBG(body); }
+/* 11. The village square with a clock tower */
+function xScene11(){ const id='x11';
+  const body=`<defs>${xSkyDefs(id,[[0,'#0f172a'],[.6,'#312e81'],[1,'#6d28d9']])}</defs><rect width="1600" height="1000" fill="url(#${id}s)"/>${wStars(1111,80,460)}${wMoon(1380,150,44,id)}
+<g transform="translate(800 640)"><rect x="-70" y="-420" width="140" height="420" fill="#44403c"/><path d="M-90 -420 L0 -520 L90 -420Z" fill="#7f1d1d"/><circle cx="0" cy="-340" r="50" fill="#fef3c7"/><circle cx="0" cy="-340" r="50" fill="none" stroke="#1c1917" stroke-width="6"/><path d="M0 -340 V-376 M0 -340 L24 -330" stroke="#1c1917" stroke-width="6" stroke-linecap="round"/><circle cx="0" cy="-340" r="110" fill="#fef3c7" opacity=".18" filter="url(#${id}B)"/></g>
+${[[-560,90,170,'#b91c1c'],[-420,120,150,'#1d4ed8'],[-260,100,190,'#15803d'],[260,110,180,'#7e22ce'],[420,90,150,'#c2410c'],[560,120,170,'#0e7490']].map(([dx,w,hh,c])=>`<g transform="translate(${800+dx} 700)"><rect x="${-w/2}" y="${-hh}" width="${w}" height="${hh}" fill="${c}"/><path d="M${-w/2-12} ${-hh} L0 ${-hh-60} L${w/2+12} ${-hh}Z" fill="#fff"/><rect x="-16" y="${-hh+30}" width="32" height="36" fill="#fde68a"/><rect x="-30" y="${-hh+20}" width="60" height="60" fill="#fde68a" opacity=".3" filter="url(#${id}b)"/></g>`).join('')}
+${xHills(id,'#c7d2fe','url(#'+id+'sn)')}${[300,1300].map(x=>wLamp(x,900,240,id+'b')).join('')}${xLights(id,240,300,1360,300,120,30)}${xPine(800,960,1.8,'#14532d',1)}${[[770,780,'#ef4444'],[830,820,'#facc15'],[780,880,'#38bdf8'],[840,900,'#f472b6']].map(([x,y,c])=>xGlowDot(x,y,8,c,id)).join('')}`;
+  return XWBG(body); }
+/* 12. The toy-castle parade with fireworks */
+function xScene12(){ const id='x12';
+  const fw=(x,y,c,i)=>`<g class="x-fw" style="animation-delay:-${i*0.9}s;transform-origin:${x}px ${y}px">${[...Array(12)].map((_,k)=>{ const a=k*30*Math.PI/180; return `<path d="M${x} ${y} L${(x+Math.cos(a)*90).toFixed(0)} ${(y+Math.sin(a)*90).toFixed(0)}" stroke="${c}" stroke-width="6" stroke-linecap="round"/>`; }).join('')}<circle cx="${x}" cy="${y}" r="12" fill="#fff"/></g>`;
+  const body=`<defs>${xSkyDefs(id,[[0,'#020617'],[.6,'#1e1b4b'],[1,'#4c1d95']])}</defs><rect width="1600" height="1000" fill="url(#${id}s)"/>${wStars(1212,80,480)}
+${fw(300,200,'#f472b6',0)}${fw(1300,180,'#fde047',1)}${fw(620,120,'#38bdf8',2)}${fw(1000,140,'#86efac',3)}
+<g transform="translate(800 700)">${[[-330,280,120,'#dc2626'],[-200,360,110,'#2563eb'],[-90,420,180,'#f8fafc'],[90,360,110,'#2563eb'],[210,280,120,'#dc2626']].map(([x,hh,w,c])=>`<rect x="${x}" y="${-hh}" width="${w}" height="${hh}" fill="${c}" stroke="#fde68a" stroke-width="6"/><path d="M${x-10} ${-hh} L${x+w/2} ${-hh-90} L${x+w+10} ${-hh}Z" fill="#facc15"/><path d="M${x+w/2} ${-hh-90} v-40 l34 12 l-34 12" stroke="#fde68a" stroke-width="4" fill="#f472b6"/>`).join('')}<path d="M-60 0 V-120 Q0 -190 60 -120 V0Z" fill="#78350f"/></g>
+${xHills(id,'#c7d2fe','url(#'+id+'sn)')}${xLights(id,0,330,1600,330,120,32)}`;
+  return XWBG(body); }
+/* Map: a starry night over the snow-globe village */
+function xSceneMap(){ const id='xm';
+  const body=`<defs>${xSkyDefs(id,[[0,'#020617'],[.45,'#1e1b4b'],[.8,'#4c1d95'],[1,'#6d28d9']])}</defs><rect width="1600" height="1000" fill="url(#${id}s)"/>${wStars(1313,140,640)}${xAurora(id,['#34d399','#a78bfa','#f472b6'],130)}${wMoon(1380,130,40,id)}
+${xHills(id)}${xVillage(260,700,1,id)}${xVillage(1340,690,0.9,id)}${xPines(31,16,560,700,0.5,1,'#14532d',1)}${xSnowman(1460,900,0.9)}`;
+  return XWBG(body); }
+/* Noni-Gumpa's living room on Christmas Eve (lit = Christmas morning) */
+function xSceneRoom(lit){ const id='xh'+(lit?'l':'');
+  const body=`<defs>${xSkyDefs(id,lit?[[0,'#7dd3fc'],[1,'#e0f2fe']]:[[0,'#0b1033'],[1,'#3b1d6b']])}<linearGradient id="${id}wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${lit?'#7f1d1d':'#4c0519'}"/><stop offset="1" stop-color="${lit?'#991b1b':'#6b1022'}"/></linearGradient><radialGradient id="${id}fire" cx=".5" cy="1"><stop offset="0" stop-color="#fde047"/><stop offset=".5" stop-color="#f97316"/><stop offset="1" stop-color="#dc2626" stop-opacity="0"/></radialGradient></defs>
+<rect width="1600" height="1000" fill="url(#${id}wall)"/>${[...Array(30)].map((_,i)=>`<path d="M${(i*137)%1600} ${(i*71)%700} l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 l12 -5z" fill="#fecaca" opacity=".12"/>`).join('')}
+<rect x="560" y="110" width="480" height="380" rx="14" fill="#f5e6d3"/><rect x="584" y="134" width="432" height="332" fill="url(#${id}s)"/>${lit?sCloud(700,240,0.7,'#fff',0.9):wStars(1414,40,300).replace(/cx="(\d+)"/g,(m,x)=>`cx="${584+(+x)%432}"`).replace(/cy="(\d+)"/g,(m,y)=>`cy="${134+(+y)%300}"`)}<path d="M584 420 Q700 380 800 410 Q900 380 1016 410 V466 H584Z" fill="#fff"/><path d="M800 134 V466 M584 300 H1016" stroke="#f5e6d3" stroke-width="12"/>
+<path d="M530 100 H1070" stroke="#166534" stroke-width="28" stroke-linecap="round"/>${[...Array(8)].map((_,i)=>xGlowDot(560+i*70,108,7,['#ef4444','#facc15','#38bdf8','#f472b6'][i%4],id)).join('')}
+<rect x="0" y="790" width="1600" height="210" fill="#78350f"/><rect x="0" y="780" width="1600" height="16" fill="#451a03"/>
+<g transform="translate(300 790)"><rect x="-200" y="-330" width="400" height="330" fill="#a8a29e"/><rect x="-230" y="-360" width="460" height="40" fill="#57534e"/><rect x="-110" y="-230" width="220" height="230" fill="#1c1917"/><ellipse cx="0" cy="-40" rx="90" ry="120" fill="url(#${id}fire)" class="x-flame"/>${[[-150,-360],[-60,-360],[30,-360],[120,-360]].map(([x,y],i)=>`<path d="M${x} ${y} v40 h-8 q-14 30 14 36 h20 v-76z" fill="${['#dc2626','#16a34a','#dc2626','#16a34a'][i]}"/><rect x="${x-10}" y="${y}" width="32" height="12" fill="#fff"/>`).join('')}</g>
+<g transform="translate(1300 790)">${xPine(0,0,3.2,'#166534',0)}${[...Array(16)].map((_,i)=>{ const yy=-60-((i*37)%380), xx=((i*53)%(220-yy*0.2))-110+yy*0.12; return xGlowDot(xx.toFixed(0),yy,9,['#ef4444','#facc15','#38bdf8','#f472b6','#a78bfa'][i%5],id); }).join('')}<path d="M0 -490 l14 28 l30 4 l-22 20 l6 30 l-28 -14 l-28 14 l6 -30 l-22 -20 l30 -4z" fill="#fde047"/>${xGlowDot(0,-460,14,'#fef08a',id)}
+${lit?[[-140,0,'#dc2626'],[-40,0,'#2563eb'],[80,0,'#16a34a'],[170,0,'#a855f7']].map(([x,y,c])=>`<rect x="${x}" y="${y-70}" width="90" height="70" fill="${c}"/><path d="M${x+45} ${y-70} V${y} M${x} ${y-40} H${x+90}" stroke="#fde047" stroke-width="10"/><path d="M${x+45} ${y-70} q-26 -24 -30 0 M${x+45} ${y-70} q26 -24 30 0" stroke="#fde047" stroke-width="8" fill="none"/>`).join(''):''}</g>`;
+  return XWBG(body); }
+const X_SCENES=[xScene1,xScene2,xScene3,xScene4,xScene5,xScene6,xScene7,xScene8,xScene9,xScene10,xScene11,xScene12];
+const xSceneHTML=(svg,d)=>`<div class="scene">${svg}${xSnowLayer(d)}</div>`;
+
+/* =================== The twelve games =================== */
+
+/* ---------- Day 1. Find the partridge: listen to the clues and find the right pear ---------- */
+const XPC=[{k:'green',c:'#84cc16',d:'#4d7c0f'},{k:'yellow',c:'#facc15',d:'#a16207'},{k:'red',c:'#ef4444',d:'#991b1b'}];
+const XROWN=['top','middle','bottom'];
+function xPearSVG(col,big){ const s=big?1:0.72; return `<svg viewBox="0 0 60 72"><g transform="translate(30 40) scale(${s})"><path d="M0 -26 v-8" stroke="#5b3a1e" stroke-width="4" stroke-linecap="round"/><path d="M4 -32 q10 -6 14 2 q-8 4 -14 -2z" fill="#16a34a"/><path d="M0 -26 q-12 12 -10 24 q-14 8 -10 22 q6 14 20 14 q14 0 20 -14 q4 -14 -10 -22 q2 -12 -10 -24z" fill="${col.c}" stroke="${col.d}" stroke-width="2.5"/><ellipse cx="-7" cy="6" rx="4" ry="8" fill="#fff" opacity=".45"/></g></svg>`; }
+function xg1(area,done){
+  const L=lvl('x1'); let miss=0, r=0; const N=3;
+  function makeBoard(){ for(let tries=0;tries<400;tries++){
+    const cells=[...Array(12).keys()].map(i=>({i,row:Math.floor(i/4),col:i%4,c:rnd(3),big:rnd(2)===1}));
+    const t=cells[rnd(12)];
+    const clues=[
+      {t:'color',ok:x=>x.c===t.c,s:`It's behind a ${XPC[t.c].k} pear.`,ic:`<span class="x-sw" style="background:${XPC[t.c].c}"></span>`},
+      {t:'size',ok:x=>x.big===t.big,s:`It's a ${t.big?'big':'little'} pear.`,ic:t.big?'⬛':'▪️'},
+      {t:'row',ok:x=>x.row===t.row,s:`It's in the ${XROWN[t.row]} row.`,ic:['⬆️','➡️','⬇️'][t.row]},
+      {t:'side',ok:x=>(x.col<2)===(t.col<2),s:`It's on the ${t.col<2?'left':'right'} side of the tree.`,ic:t.col<2?'⬅️':'➡️'}];
+    if(L>=3){ const others=[0,1,2].filter(c=>c!==t.c); const nc=others[rnd(2)]; clues.push({t:'not',ok:x=>x.c!==nc,s:`It is NOT behind a ${XPC[nc].k} pear.`,ic:`<span class="x-sw x-no" style="background:${XPC[nc].c}"></span>`}); }
+    const maxC=L===1?2:3, minC=L===1?1:L===2?2:3;
+    for(const set of shuffle(clues.map((c,i)=>i)).map(()=>shuffle(clues).slice(0,maxC))){
+      let use=[]; for(const cl of set){ use.push(cl); const cand=cells.filter(x=>use.every(u=>u.ok(x))); if(cand.length===1) break; }
+      const cand=cells.filter(x=>use.every(u=>u.ok(x)));
+      if(cand.length===1&&use.length>=minC&&use.length<=maxC&&(L<3||use.some(u=>u.t==='not'))) return {cells,t,use};
+    } }
+    return null; }
+  function round(){
+    const B=makeBoard(); if(!B){ T(round,10); return; }
+    const {cells,t,use}=B; let fin=false;
+    area.innerHTML=`${xdots(N,r)}<div class="x-clues">${use.map(u=>`<div class="x-clue"><span class="x-cic">${u.ic}</span><span>${u.s}</span></div>`).join('')}</div>
+<div class="x-ptree"><div class="x-crown"></div><div class="x-trunk"></div><div class="x-pgrid">${cells.map(x=>`<button class="x-pear" data-i="${x.i}">${xPearSVG(XPC[x.c],x.big)}</button>`).join('')}</div></div>`;
+    const btns=[...area.querySelectorAll('.x-pear')];
+    btns.forEach(b=>b.onclick=()=>{ if(fin) return; const x=cells[+b.dataset.i];
+      if(x===t){ fin=true; b.classList.add('found'); b.insertAdjacentHTML('beforeend',`<div class="x-partr">${xBird({body:'#a16207',wing:'#78350f',belly:'#fde68a',head:'#b45309',legs:0})}</div>`); xBurst(b,22); sfx.chime(); tone(1320,0.12,0.1,'triangle',0.08); tone(1568,0.16,0.2,'triangle',0.08); r++;
+        say(r<N?['Tweet tweet! You found me!','Peekaboo! There I am!','Chirp! You are a great listener!'][r-1]:'Chirp chirp! You found the partridge every time!',()=>T(r<N?round:()=>{ adapt('x1',miss); done(); },500)); }
+      else { miss++; sfx.oops(); wiggle(b); const bad=use.find(u=>!u.ok(x)); say(bad?`Not that one. Remember: ${bad.s}`:'Not that one!'); } });
+    instruct((r===0?`The partridge is hiding behind one of the pears! Listen to the clues. `:'')+use.map(u=>u.s).join(' ')+' Which pear is it?');
+    currentHint=()=>{ const ok=btns.filter(b=>{ const x=cells[+b.dataset.i]; return use[0].ok(x); }); ok.forEach(b=>b.classList.add('glow')); T(()=>ok.forEach(b=>b.classList.remove('glow')),1600); say(`These pears all match the first clue: ${use[0].s} Now check the other clue.`); };
+  }
+  round();
+}
+
+/* ---------- Day 2. Dove pairs: a matching game with the twelve gifts ---------- */
+function xg2(area,done){
+  const L=lvl('x2'), np=L===1?6:L===2?8:10; let mm=0;
+  const pick=shuffle([...Array(12).keys()]).slice(0,np);
+  const back=`<span class="x-cardback">${xBird({body:'#f5f5f4',wing:'#a8a29e',head:'#e7e5e4',beak:'#78716c',tail:'long',legs:0})}</span>`;
+  memoryGame(area,pick.map(i=>XGIFTS[i].a),pick.map(i=>capi(XGIFTS[i].sh)),
+    `Two turtle doves always stay together, in pairs! Flip two cards at a time and find all ${np} pairs.`,
+    ()=>{ adapt('x2',Math.max(0,Math.floor((mm-np)/2))); T(done,600); },back,'x-cards n'+np*2,()=>{ mm++; });
+  area.querySelectorAll('.card').forEach(c=>c.addEventListener('click',()=>{ if(c.classList.contains('matched')) xBurst(c,8); T(()=>{ if(c.classList.contains('matched')&&!c._b){ c._b=1; xBurst(c,10); } },50); }));
+}
+
+/* ---------- Day 3. French hens: egg math (adding, taking away, and missing numbers) ---------- */
+const XHENS=[['Fifi','#1d4ed8'],['Colette','#dc2626'],['Margot','#7c3aed']];
+const xEgg=(gold)=>`<svg viewBox="0 0 40 50"><ellipse cx="20" cy="27" rx="15" ry="20" fill="${gold?'#fde047':'#fff7ed'}" stroke="${gold?'#ca8a04':'#d6c5b0'}" stroke-width="2"/><ellipse cx="14" cy="20" rx="4" ry="7" fill="#fff" opacity=".7"/></svg>`;
+function xg3(area,done){
+  const L=lvl('x3'); let miss=0, r=0; const N=4;
+  const kinds=L===1?['add','add','take','add']:L===2?['add3','take','add','miss']:['miss','take2','add3','miss'];
+  const qs=shuffle(kinds).map(k=>{ const M=L===1?10:L===2?15:20;
+    if(k==='add'){ const a=randInt(2,L===1?6:8), b=randInt(1,Math.min(M-a,L===1?5:8)); return {k,nests:[a,b],ans:a+b,q:`${XHENS[0][0]} laid ${a} eggs and ${XHENS[1][0]} laid ${b}. How many eggs is that altogether?`}; }
+    if(k==='add3'){ const a=randInt(1,5),b=randInt(1,5),c=randInt(1,Math.min(5,M-a-b)); return {k,nests:[a,b,c],ans:a+b+c,q:`All three hens laid eggs: ${a}, ${b}, and ${c}. How many eggs altogether?`}; }
+    if(k==='take'||k==='take2'){ const a=randInt(L===1?4:6,L===1?8:12), t=randInt(1,Math.min(a-1,L===1?3:6)); return {k,nests:[a],hatch:t,ans:a-t,q:`${XHENS[2][0]} has ${a} eggs. Crack! ${t} ${t===1?'egg hatches':'eggs hatch'} into baby chicks! How many eggs are left?`}; }
+    const a=randInt(2,7), b=randInt(2,L===2?6:9); return {k:'miss',nests:[a,null],tot:a+b,ans:b,q:`${XHENS[0][0]} and ${XHENS[1][0]} laid ${a+b} eggs together. ${XHENS[0][0]} laid ${a}. How many did ${XHENS[1][0]} lay?`}; });
+  function round(){
+    const Q=qs[r]; let fin=false;
+    area.innerHTML=`${xdots(N,r)}<div class="x-coop">${Q.nests.map((n,i)=>`<div class="x-nestbox"><div class="x-hen">${xBird({body:'#fef3c7',wing:'#fcd34d',belly:'#fff',comb:1,beret:XHENS[Q.k==='take'||Q.k==='take2'?2:i][1],tail:'up',legs:0})}</div><b>${XHENS[Q.k==='take'||Q.k==='take2'?2:i][0]}</b><div class="x-nest">${n===null?'<span class="x-qm">?</span>':[...Array(n)].map((_,k)=>`<span class="x-egg obj" style="animation-delay:${(k*0.12).toFixed(2)}s">${xEgg(false)}</span>`).join('')}</div></div>`).join('')}${Q.k==='miss'?`<div class="x-total"><span>${Q.tot}</span><small>eggs in all</small></div>`:''}</div>
+${xNums(xChoices(Q.ans,0,20,L===1?3:4))}`;
+    const eggs=[...area.querySelectorAll('.x-egg')]; let cnt=0;
+    eggs.forEach(e=>e.onclick=()=>{ if(e.classList.contains('counted')||e.classList.contains('hatched')) return; cnt++; e.dataset.n=cnt; e.classList.add('counted'); sfx.note(cnt); });
+    if(Q.hatch) T(()=>{ eggs.slice(-Q.hatch).forEach((e,k)=>T(()=>{ e.classList.add('hatched'); e.innerHTML=`<span class="x-chick">${chickSVG()}</span>`; tone(1200+k*80,0.08,0,'square',0.04); },k*350)); },2200);
+    area.querySelectorAll('.x-ans .num').forEach(b=>b.onclick=()=>{ if(fin) return; const v=+b.dataset.v;
+      if(v===Q.ans){ fin=true; b.classList.add('right'); xBurst(b,16); sfx.chime(); r++; say(`${v}! ${['Très bien!','Bravo!','Magnifique!','Ooh la la!'][r%4]} Cluck cluck!`.replace('Très bien','Tray bee-en'),()=>T(r<N?round:()=>{ sfx.yay(); adapt('x3',miss); done(); },400)); }
+      else { miss++; sfx.oops(); wiggle(b); say(Q.k==='miss'?`Not ${v}. ${Q.tot-Q.ans} plus ${v} is ${Q.tot-Q.ans+v}. We need ${Q.tot}.`:`Not ${v}. Tap the eggs to count them!`); } });
+    instruct((r===0?'Bonjour! These are the three French hens. They lay lots of eggs! ':'')+Q.q);
+    currentHint=()=>say(Q.k==='miss'?`Start at ${Q.tot-Q.ans} and count up until you get to ${Q.tot}. How many did you count?`:Q.hatch?`Count only the eggs that did not hatch. Tap them to count.`:`Tap each egg to count them. Start at one!`);
+  }
+  round();
+}
+
+/* ---------- Day 4. Four calling birds: listen to their song and sing it back ---------- */
+const XBIRDS=[{c:'#ef4444',m:72,n:'red'},{c:'#facc15',m:76,n:'yellow'},{c:'#22c55e',m:79,n:'green'},{c:'#3b82f6',m:84,n:'blue'}];
+function xg4(area,done){
+  const L=lvl('x4'), goal=L===1?5:L===2?6:7, gap=L===1?700:L===2?620:540; let miss=0, seq=[], pos=0, busy=true;
+  area.innerHTML=`<div class="x-songlen"></div><div class="x-branch"><div class="x-twig"></div>${XBIRDS.map((b,i)=>`<button class="x-sbird" data-i="${i}"><span class="x-bd">${xBird({body:b.c,wing:'#1e293b',belly:'#fef3c7',legs:1,leg:'#78350f'})}</span><span class="x-bdo">${xBird({body:b.c,wing:'#1e293b',belly:'#fef3c7',legs:1,leg:'#78350f',open:1})}</span></button>`).join('')}</div>`;
+  const birds=[...area.querySelectorAll('.x-sbird')], len=area.querySelector('.x-songlen');
+  const sing=i=>{ const b=birds[i]; b.classList.add('sing'); xBell(XBIRDS[i].m,0,0.35,0.2); tone(xHz(XBIRDS[i].m)*2,0.12,0.05,'sine',0.04); const nt=h(`<i class="x-fnote">${i%2?'♪':'♫'}</i>`); b.appendChild(nt); T(()=>nt.remove(),1100); T(()=>b.classList.remove('sing'),330); };
+  const showLen=()=>{ len.innerHTML=[...Array(goal)].map((_,k)=>`<i class="${k<seq.length?'on':''}">♪</i>`).join(''); };
+  function play(){ busy=true; pos=0; showLen(); seq.forEach((s,k)=>T(()=>sing(s),400+k*gap)); T(()=>{ busy=false; say('Your turn!'); },400+seq.length*gap); }
+  function grow(){ seq.push(rnd(4)); play(); }
+  birds.forEach((b,i)=>b.onclick=()=>{ if(busy) return; sing(i);
+    if(i===seq[pos]){ pos++; if(pos===seq.length){ busy=true; if(seq.length>=goal){ xBurst(area.querySelector('.x-branch'),30); sfx.yay(); say(`You sang the whole song, ${goal} notes long! The four calling birds love you!`,()=>T(()=>{ adapt('x4',miss); done(); },500)); }
+      else { birds.forEach(x=>xBurst(x,4)); say(['Beautiful!','Lovely singing!','Tweet tweet! One more note!','Wonderful!'][seq.length%4],()=>T(grow,500)); } } }
+    else { miss++; busy=true; sfx.oops(); say('Oops! Listen again.',()=>T(play,300)); } });
+  seq=[rnd(4),rnd(4)];
+  instruct(`These are the four calling birds. Each one sings a different note. Listen to their song, then tap the birds to sing it back. The song gets longer each time!`,()=>T(grow,300));
+  currentHint=()=>{ if(busy) return; const b=birds[seq[pos]]; b.classList.add('glow'); T(()=>b.classList.remove('glow'),1000); say(`The next note is the ${XBIRDS[seq[pos]].n} bird.`); };
+}
+
+/* ---------- Day 5. Five golden rings: toss rings onto the candy canes to make the number ---------- */
+function xg5(area,done){
+  const L=lvl('x5'); let miss=0, r=0, N=3;
+  const pegV=L===1?[1,2,3,4,5]:L===2?[2,3,4,5,6]:[3,4,5,6,7];
+  const targets=L===1?[randInt(4,6),randInt(5,7),randInt(6,8)]:L===2?[randInt(7,9),randInt(8,11),randInt(9,12)]:[randInt(10,13),randInt(11,15),randInt(12,16)];
+  const PEG=[[0.18,0.30],[0.82,0.30],[0.5,0.62],[0.26,0.86],[0.74,0.86]]; // x, depth (0 near, 1 far)
+  let score=0, rings=0, busy=false;
+  area.innerHTML=`${xdots(N,r)}<div class="x-rtop"><div class="x-target"><small>Make</small><b>?</b></div><div class="x-score"><small>You have</small><b>0</b></div></div><div class="x-field"><div class="x-lawn"></div></div><div class="x-rhint">Flick a ring, or tap a candy cane</div>`;
+  const field=area.querySelector('.x-field'), tg=area.querySelector('.x-target b'), sc=area.querySelector('.x-score b');
+  let W=1,H=1; const proj=(x,z)=>({X:W*(0.5+(x-0.5)*(1-0.4*z)),Y:H*(0.9-0.72*z),S:1-0.45*z});
+  const pegEls=pegV.map((v,i)=>{ const e=h(`<button class="x-peg" data-i="${i}"><svg viewBox="0 0 30 90"><path d="M15 88 V24 Q15 6 27 10" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M15 88 V24 Q15 6 27 10" stroke="#ef4444" stroke-width="9" fill="none" stroke-linecap="round" stroke-dasharray="6 6"/></svg><b>${v}</b><span class="x-stack"></span></button>`); field.appendChild(e); return e; });
+  const ring=h(`<div class="x-ring">${ringSVG(false)}</div>`); field.appendChild(ring);
+  function layout(){ const rc=field.getBoundingClientRect(); W=rc.width||1; H=rc.height||1; pegEls.forEach((e,i)=>{ const p=proj(...PEG[i]); e.style.left=p.X+'px'; e.style.top=p.Y+'px'; e.style.setProperty('--s',p.S); e.style.zIndex=10-Math.round(PEG[i][1]*5); }); if(!busy) home(); }
+  function home(){ ring.style.transition='none'; ring.style.transform=`translate(${W*0.5}px,${H*1.02}px) translate(-50%,-50%) scale(1) rotateX(60deg)`; }
+  T(layout,30); window.onresize=layout;
+  function land(i){ const v=pegV[i]; score+=v; rings++; sc.textContent=score; const st=pegEls[i].querySelector('.x-stack'); st.insertAdjacentHTML('beforeend','<i></i>'); xBurst(pegEls[i],12); xJingle(0,0.08); xBell(72+v,0,0.3,0.15);
+    const tgt=targets[r];
+    if(score===tgt){ busy=true; sfx.yay(); r++; xGoldRain(24); say(`${score}! You made exactly ${tgt}!`,()=>T(r<N?round:()=>{ adapt('x5',miss); done(); },500)); return false; }
+    if(score>tgt){ miss++; busy=true; sfx.oops(); say(`Oh! That makes ${score}. That's more than ${tgt}! The rings jingle off. Let's try again.`,()=>{ score=0; rings=0; sc.textContent=0; area.querySelectorAll('.x-stack').forEach(s=>s.innerHTML=''); busy=false; }); return false; }
+    say(`${score}! ${tgt-score} more to make ${tgt}.`); return true; }
+  function toss(tx,tz,exact){ if(busy) return; busy=true; let best=-1, bd=9;
+    const tp=proj(tx,tz); PEG.forEach((p,i)=>{ const q=proj(...p); const d=Math.hypot(q.X-tp.X,q.Y-tp.Y)/W; if(d<bd){ bd=d; best=i; } });
+    const hit=exact!=null?exact:(bd<0.13?best:-1); const end=hit>=0?proj(...PEG[hit]):tp;
+    const ey=hit>=0?end.Y-H*0.06*end.S:end.Y;
+    ring.style.transition='transform .75s cubic-bezier(.3,.7,.4,1)'; ring.style.transform=`translate(${end.X}px,${ey}px) translate(-50%,-50%) scale(${end.S*0.8}) rotateX(70deg) rotateZ(540deg)`;
+    whoosh();
+    T(()=>{ let cont=true; if(hit>=0) cont=land(hit); else { sfx.pop(); say('Plop! Into the snow. Try again!'); }
+      T(()=>{ home(); if(cont) busy=false; },350); },780); }
+  // flick to throw
+  let sx=0, sy=0, st0=0, drag=false;
+  field.addEventListener('pointerdown',e=>{ if(busy) return; const rc=field.getBoundingClientRect(); sx=e.clientX; sy=e.clientY; st0=performance.now(); drag=e.target.closest('.x-ring')||(e.clientY-rc.top)>H*0.8; if(drag){ e.preventDefault(); try{ field.setPointerCapture(e.pointerId); }catch(_){} } });
+  field.addEventListener('pointerup',e=>{ if(!drag||busy) return; drag=false; const dx=e.clientX-sx, dy=e.clientY-sy; if(dy>-25) return;
+    const tz=Math.max(0.05,Math.min(1.15,(-dy)/(H*0.75))), tx=0.5+dx/(W*0.9); toss(tx,tz,null); });
+  pegEls.forEach((e,i)=>e.addEventListener('click',ev=>{ ev.stopPropagation(); if(drag) return; toss(...PEG[i],i); }));
+  function round(){ score=0; rings=0; busy=false; sc.textContent=0; area.querySelectorAll('.x-stack').forEach(s=>s.innerHTML=''); tg.textContent=targets[r]; area.querySelector('.prog').outerHTML=xdots(N,r); home();
+    instruct((r===0?'Five golden rings! Toss the rings onto the candy canes. Each candy cane has a number. ':'')+`Make exactly ${targets[r]}! Flick a ring up, or tap a candy cane.`); }
+  currentHint=()=>{ const need=targets[r]-score; const i=pegV.indexOf(need); if(i>=0){ pegEls[i].classList.add('glow'); T(()=>pegEls[i].classList.remove('glow'),1400); say(`You need ${need} more. Try the ${need}!`); } else { const k=pegV.filter(v=>v<need).pop(); const j=pegV.indexOf(k); if(j>=0){ pegEls[j].classList.add('glow'); T(()=>pegEls[j].classList.remove('glow'),1400); } say(`You need ${need} more. What two numbers make ${need}?`); } };
+  round();
+}
+
+/* ---------- Day 6. Six geese a-laying: tap the golden eggs to spell the word ---------- */
+const XWORDS={1:[['ELF','🧝'],['TOY','🧸'],['BOX','📦'],['HAT','🎩'],['BOW','🎀'],['PIE','🥧'],['ICE','🧊'],['SKI','🎿'],['JAM','🍓'],['CUP','☕']],
+  2:[['STAR','⭐'],['SNOW','❄️'],['SLED','🛷'],['GIFT','🎁'],['BELL','🔔'],['TREE','🎄'],['SOCK','🧦'],['DRUM','🥁'],['MOON','🌙'],['CAKE','🎂']],
+  3:[['CANDY','🍬'],['ANGEL','👼'],['SANTA','🎅'],['TRAIN','🚂'],['SKATE','⛸️'],['SCARF','🧣'],['STAMP','💌'],['PLANT','🪴']]};
+function xg6(area,done){
+  const L=lvl('x6'); let miss=0, wi=0; const words=shuffle(XWORDS[L]).slice(0,3), ne=L===1?6:L===2?7:8;
+  function setWord(){ const [Wd,pic]=words[wi]; let k=0, fin=false;
+    const extra=shuffle('ABCDEFGHIKLMNOPRSTUWY'.split('').filter(c=>!Wd.includes(c))).slice(0,ne-Wd.length);
+    const eggs=shuffle(Wd.split('').concat(extra));
+    area.innerHTML=`${xdots(words.length,wi)}<div class="x-word"><span class="x-wpic">${pic}</span><span class="x-wslots">${Wd.split('').map((c,i)=>`<i class="${L===1||(L===2&&i===0)?'hint':''}">${c}</i>`).join('')}</span></div>
+<div class="x-geese">${[...Array(6)].map((_,i)=>`<span class="x-goose" style="animation-delay:-${i*0.37}s">${xBird({body:'#fafaf9',wing:'#d6d3d1',neck:1,beak:'#f97316',leg:'#f97316',flip:i%2})}</span>`).join('')}</div>
+<div class="x-eggs">${eggs.map((c,i)=>`<button class="x-gegg" data-c="${c}" style="animation-delay:${(i*0.08).toFixed(2)}s">${xEgg(true)}<b>${c}</b></button>`).join('')}</div>`;
+    const sl=[...area.querySelectorAll('.x-wslots i')];
+    area.querySelectorAll('.x-gegg').forEach(b=>b.onclick=()=>{ if(fin||b.classList.contains('used')) return; const c=b.dataset.c;
+      if(c===Wd[k]){ b.classList.add('used'); sl[k].classList.add('on'); xBurst(sl[k],8); xBell(72+k*2,0,0.3,0.15); k++;
+        if(k===Wd.length){ fin=true; sfx.yay(); wi++; say(`${xSpell(Wd)}. ${capi(Wd.toLowerCase())}! Honk honk!`,()=>T(wi<words.length?setWord:()=>{ adapt('x6',Math.floor(miss/2)); done(); },500)); }
+        else say(xL(c)+'!'); }
+      else { miss++; sfx.oops(); wiggle(b); tone(220,0.14,0,'square',0.05); tone(196,0.18,0.12,'square',0.05); say(`Honk! That's ${xL(c)}. We need ${L===3&&k===0?'the first letter':xL(Wd[k])}.`); } });
+    instruct((wi===0?'The six geese are laying golden eggs, and each egg has a letter! ':'')+(L===1?`Spell ${Wd.toLowerCase()}: ${xSpell(Wd)}.`:`Spell ${Wd.toLowerCase()}! Tap the eggs in order.`));
+    currentHint=()=>{ const need=Wd[k]; area.querySelectorAll('.x-gegg').forEach(b=>{ if(!b.classList.contains('used')&&b.dataset.c===need){ b.classList.add('glow'); T(()=>b.classList.remove('glow'),1400); } }); say(`${capi(Wd.toLowerCase())}. The next letter is ${xL(need)}. It's glowing!`); };
+  }
+  setWord();
+}
+
+/* ---------- Day 7. Seven swans a-swimming: slide across the ice to the nest ---------- */
+const XDIR={up:[0,-1,'⬆️'],down:[0,1,'⬇️'],left:[-1,0,'⬅️'],right:[1,0,'➡️']};
+function xSlideStop(C,R,rock,p,d){ let [x,y]=p; const [dx,dy]=XDIR[d]; while(true){ const nx=x+dx, ny=y+dy; if(nx<0||ny<0||nx>=C||ny>=R||rock[ny*C+nx]) break; x=nx; y=ny; } return [x,y]; }
+function xSlideBFS(C,R,rock,s){ const key=p=>p[1]*C+p[0], dist={[key(s)]:0}, q=[s];
+  while(q.length){ const p=q.shift(); for(const d in XDIR){ const n=xSlideStop(C,R,rock,p,d), k=key(n); if(!(k in dist)){ dist[k]=dist[key(p)]+1; q.push(n); } } } return dist; }
+function xSlideMap(L){ const C=L===1?5:6, R=L===1?5:L===2?6:7, lo=L===1?2:L===2?3:4, hi=L===1?3:L===2?4:6;
+  for(let t=0;t<600;t++){ const rock=[...Array(C*R)].map(()=>Math.random()<(L===1?0.16:0.2)?1:0); const free=[...Array(C*R).keys()].filter(i=>!rock[i]); if(free.length<6) continue;
+    const si=free[rnd(free.length)], s=[si%C,Math.floor(si/C)], dist=xSlideBFS(C,R,rock,s);
+    const ok=Object.keys(dist).filter(k=>dist[k]>=lo&&dist[k]<=hi); if(!ok.length) continue;
+    const best=Math.max(...ok.map(k=>dist[k])), gk=+shuffle(ok.filter(k=>dist[k]===best))[0];
+    return {C,R,rock,s,g:[gk%C,Math.floor(gk/C)],best}; } return null; }
+function xg7(area,done){
+  const L=lvl('x7'); let miss=0, r=0; const N=3;
+  function round(){ const M=xSlideMap(L); if(!M){ T(round,10); return; } const {C,R,rock,s,g,best}=M; let p=s.slice(), moves=0, busy=false;
+    area.innerHTML=`${xdots(N,r)}<div class="x-slidewrap"><div class="x-lake" style="--c:${C};--r:${R}">${rock.map((v,i)=>`<div class="x-ice ${v?'rock':''}">${v?'<span class="x-mound"></span>':''}</div>`).join('')}
+<div class="x-nest2" style="--x:${g[0]};--y:${g[1]}"><svg viewBox="0 0 60 40"><ellipse cx="30" cy="26" rx="26" ry="12" fill="#a16207"/><ellipse cx="30" cy="22" rx="20" ry="8" fill="#78350f"/><path d="M8 24 q22 -10 44 0" stroke="#d6a548" stroke-width="3" fill="none"/></svg></div>
+<div class="x-swan" style="--x:${p[0]};--y:${p[1]}">${xBird({body:'#fff',wing:'#e0e7ff',neck:2,beak:'#f97316',legs:0,crown:1})}</div></div>
+<div class="x-slidectl"><div class="x-moves">Moves: <b>0</b></div><div class="w-arrows x-arrows">${['up','left','right','down'].map(d=>`<button class="w-arr" data-d="${d}">${XDIR[d][2]}</button>`).join('')}</div><button class="pill x-reset">↺ Start over</button></div></div>`;
+    const sw=area.querySelector('.x-swan'), mv=area.querySelector('.x-moves b'), lake=area.querySelector('.x-lake');
+    const go=d=>{ if(busy) return; const n=xSlideStop(C,R,rock,p,d); if(n[0]===p[0]&&n[1]===p[1]){ sfx.tap(); wiggle(sw); return; }
+      const dist=Math.abs(n[0]-p[0])+Math.abs(n[1]-p[1]); busy=true; moves++; mv.textContent=moves; sw.style.transitionDuration=(0.16*dist+0.12)+'s'; sw.classList.toggle('face-l',d==='left'?true:d==='right'?false:sw.classList.contains('face-l'));
+      p=n; sw.style.setProperty('--x',p[0]); sw.style.setProperty('--y',p[1]); whoosh();
+      T(()=>{ busy=false; if(p[0]===g[0]&&p[1]===g[1]){ busy=true; sw.classList.add('home'); xBurst(sw,24); sfx.yay(); miss+=Math.max(0,Math.floor((moves-best-1)/2)); r++;
+        say(moves<=best?`Perfect! Only ${moves} moves! That's the fastest way!`:`The swan is home! ${moves} moves. Could you do it in ${best}?`,()=>T(r<N?round:()=>{ adapt('x7',miss); done(); },500)); } },(0.16*dist+0.12)*1000+30); };
+    area.querySelectorAll('.w-arr').forEach(b=>b.onclick=()=>go(b.dataset.d));
+    area.querySelector('.x-reset').onclick=()=>{ if(busy) return; sfx.tap(); miss++; p=s.slice(); moves=0; mv.textContent=0; sw.style.transitionDuration='.3s'; sw.style.setProperty('--x',p[0]); sw.style.setProperty('--y',p[1]); };
+    let sx=0,sy=0; lake.addEventListener('pointerdown',e=>{ sx=e.clientX; sy=e.clientY; });
+    lake.addEventListener('pointerup',e=>{ const dx=e.clientX-sx, dy=e.clientY-sy; if(Math.max(Math.abs(dx),Math.abs(dy))<24) return; go(Math.abs(dx)>Math.abs(dy)?(dx>0?'right':'left'):(dy>0?'down':'up')); });
+    instruct((r===0?'The ice is so slippery! When the swan swims, she slides all the way until she bumps into a snow pile. ':'')+`Help the swan slide to her nest. Can you do it in ${best} moves?`);
+    currentHint=()=>{ const dist=xSlideBFS(C,R,rock,g); // from nest back is not symmetric, so search forward
+      let bestD=null, bd=99; for(const d in XDIR){ const n=xSlideStop(C,R,rock,p,d); if(n[0]===p[0]&&n[1]===p[1]) continue; const dd=xSlideBFS(C,R,rock,n)[g[1]*C+g[0]]; if(dd!=null&&dd<bd){ bd=dd; bestD=d; } }
+      if(bestD){ const b=area.querySelector(`.w-arr[data-d="${bestD}"]`); b.classList.add('glow'); T(()=>b.classList.remove('glow'),1400); say(`Try sliding ${bestD}.`); } else say('Tap Start over and try a new way.'); };
+  }
+  round();
+}
+
+/* ---------- Day 8. Eight maids a-milking: milk bottles in crates of ten ---------- */
+const xBottle=()=>`<svg viewBox="0 0 20 40"><rect x="5" y="2" width="10" height="7" rx="2" fill="#3b82f6"/><path d="M5 9 h10 v4 q4 3 4 8 v15 q0 3 -3 3 h-12 q-3 0 -3 -3 v-15 q0 -5 4 -8z" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/></svg>`;
+const xCrate=()=>`<div class="x-crate">${[...Array(10)].map(()=>`<span>${xBottle()}</span>`).join('')}</div>`;
+function xg8(area,done){
+  const L=lvl('x8'); let miss=0, r=0;
+  const max=L===1?39:L===2?69:99;
+  const R=L===1?['count','build','count','build']:L===2?['count','build','build','count']:['count','more','build','less'];
+  function round(){ const kind=R[r]; let n=randInt(L===1?12:21,max), fin=false;
+    if(kind==='more') n=randInt(11,max-10); if(kind==='less') n=randInt(21,max);
+    const target=kind==='more'?n+10:kind==='less'?n-10:n;
+    const maids=`<div class="x-maids">${[0,1,2,3,4,5,6,7].map(i=>`<span class="x-maid" style="animation-delay:-${i*0.3}s">${XMAID({coat:['#2563eb','#db2777','#16a34a','#7c3aed'][i%4]})}</span>`).join('')}</div>`;
+    if(kind==='count'){
+      const tens=Math.floor(n/10), ones=n%10;
+      let ch=xChoices(n,1,max,L===1?3:4); const sw=(n%10)*10+Math.floor(n/10); if(L>1&&n%10&&sw!==n&&sw<=max&&!ch.includes(sw)){ const k=ch.findIndex(v=>v!==n); ch[k]=sw; ch.sort((a,b)=>a-b); }
+      area.innerHTML=`${xdots(R.length,r)}${maids}<div class="x-milk">${[...Array(tens)].map(()=>xCrate()).join('')}<div class="x-loose">${[...Array(ones)].map(()=>`<span>${xBottle()}</span>`).join('')}</div></div>${xNums(ch)}`;
+      let cnt=0; area.querySelectorAll('.x-crate').forEach(c=>c.onclick=()=>{ if(c.classList.contains('counted')) return; cnt+=10; c.classList.add('counted'); c.dataset.n=cnt; sfx.note(cnt/10); say(String(cnt)); });
+      area.querySelectorAll('.x-loose span').forEach(c=>c.onclick=()=>{ if(c.classList.contains('counted')) return; cnt+=1; c.classList.add('counted'); c.dataset.n=cnt; sfx.note(cnt); say(String(cnt)); });
+      area.querySelectorAll('.x-ans .num').forEach(b=>b.onclick=()=>{ if(fin) return; const v=+b.dataset.v;
+        if(v===n){ fin=true; b.classList.add('right'); xBurst(b,16); sfx.chime(); r++; say(`${n}! ${tens} crates of ten is ${tens*10}, and ${ones} more makes ${n}!`,()=>T(r<R.length?round:()=>{ sfx.yay(); adapt('x8',miss); done(); },400)); }
+        else { miss++; sfx.oops(); wiggle(b); say(`Not ${v}. Each crate has ten bottles. Count the crates by tens: 10, 20, 30. Then count the extra bottles.`); } });
+      instruct((r===0?'The eight maids are milking! They put the bottles in crates, and every crate holds ten bottles. ':'')+'How many bottles of milk are there?');
+      currentHint=()=>say(`Tap the crates to count by tens, then tap the extra bottles. There are ${tens} crates.`);
+      return; }
+    // build: make the number with crates and bottles
+    const start=kind==='build'?0:n; let t=Math.floor(start/10), o=start%10;
+    area.innerHTML=`${xdots(R.length,r)}${maids}<div class="x-goal">${kind==='build'?`Make <b>${target}</b>`:kind==='more'?`<b>${n}</b> and 10 more is <b>?</b>`:`<b>${n}</b> take away 10 is <b>?</b>`}</div>
+<div class="x-milk x-build"></div><div class="x-bctl"><button class="pill" data-a="t-">− crate</button><button class="pill" data-a="t+">+ crate</button><button class="pill" data-a="o-">− bottle</button><button class="pill" data-a="o+">+ bottle</button><button class="w-go x-done">Done</button></div><div class="x-have">You have <b>${start}</b></div>`;
+    const box=area.querySelector('.x-build'), hv=area.querySelector('.x-have b');
+    const draw=()=>{ box.innerHTML=[...Array(t)].map(()=>xCrate()).join('')+`<div class="x-loose">${[...Array(o)].map(()=>`<span>${xBottle()}</span>`).join('')}</div>`; hv.textContent=t*10+o; };
+    draw();
+    area.querySelectorAll('.x-bctl .pill').forEach(b=>b.onclick=()=>{ if(fin) return; const a=b.dataset.a;
+      if(a==='t+'&&t<9){ t++; xBell(67,0,0.2,0.1); } else if(a==='t-'&&t>0){ t--; sfx.pop(); } else if(a==='o+'){ if(o<9){ o++; xBell(79,0,0.15,0.08); } else { say('Ten bottles fill a crate! Tap plus crate instead.'); sfx.oops(); } } else if(a==='o-'&&o>0){ o--; sfx.pop(); } draw(); });
+    area.querySelector('.x-done').onclick=()=>{ if(fin) return; const v=t*10+o;
+      if(v===target){ fin=true; xBurst(box,24); sfx.chime(); r++; say(`${target}! That's ${t} crates and ${o} bottles. Wonderful milking!`,()=>T(r<R.length?round:()=>{ sfx.yay(); adapt('x8',miss); done(); },400)); }
+      else { miss++; sfx.oops(); say(v<target?`You have ${v}. That's not enough yet. We need ${target}.`:`You have ${v}. That's too many. We need ${target}.`); } };
+    instruct(kind==='build'?`Make ${target} bottles of milk! Use crates of ten and single bottles, then tap Done.`:kind==='more'?`There are ${n} bottles. The maids milk ten more! Add one crate, then tap Done. How many now?`:`There are ${n} bottles. Santa's reindeer drink ten! Take away one crate, then tap Done.`);
+    currentHint=()=>say(`${target} is ${Math.floor(target/10)} tens and ${target%10} ones. So you need ${Math.floor(target/10)} crates and ${target%10} bottles.`);
+  }
+  round();
+}
+
+/* ---------- Day 9. Nine ladies dancing: finish the dance pattern ---------- */
+const XPOSE=['up','out','hip','round'], XPOSEN={up:'arms up',out:'arms out',hip:'hands on hips',round:'arms in a circle'};
+const XTUTU=[['pink','#ec4899','#fbcfe8'],['purple','#8b5cf6','#ddd6fe'],['blue','#0ea5e9','#bae6fd']];
+const xLady=(p,c)=>XLADY({arms:p,coat:XTUTU[c][1],trim:XTUTU[c][2]});
+function xg9(area,done){
+  const L=lvl('x9'); let miss=0, r=0; const N=L===3?3:4;
+  const UNITS=L===1?['AB','ABC','AAB','ABB']:L===2?['AABB','ABCB','ABBC','AABC']:['AB','ABC','ABB'];
+  function round(){ const unit=shuffle(UNITS)[0], poses=shuffle(XPOSE).slice(0,3), idx=unit.split('').map(c=>c.charCodeAt(0)-65);
+    const cunit=L===3?shuffle([[0,1,2],[0,1],[0,0,1],[0,1,1]].filter(u=>u.length!==idx.length))[0]:[0];
+    const len=L===1?7:8, blanks=L===1?1:2, seq=[...Array(len)].map((_,i)=>({p:poses[idx[i%idx.length]],c:cunit[i%cunit.length]}));
+    let k=len-blanks, fin=false;
+    const opts=L===3?shuffle(poses.slice(0,Math.max(...idx)+1).flatMap(p=>[...new Set(cunit)].map(c=>({p,c})))).slice(0,6):poses.slice(0,Math.max(...idx)+1).map(p=>({p,c:0}));
+    if(L===3){ seq.slice(len-blanks).forEach(x=>{ if(!opts.some(o=>o.p===x.p&&o.c===x.c)) opts[rnd(opts.length)]={...x}; }); }
+    area.innerHTML=`${xdots(N,r)}<div class="x-stage2">${seq.map((x,i)=>`<div class="x-dslot ${i>=k?'blank':''}">${i<k?xLady(x.p,x.c):'<span>?</span>'}</div>`).join('')}</div><div class="x-dopts">${opts.map((o,i)=>`<button class="x-dopt" data-i="${i}">${xLady(o.p,o.c)}</button>`).join('')}</div>`;
+    const slots=[...area.querySelectorAll('.x-dslot')];
+    area.querySelectorAll('.x-dopt').forEach(b=>b.onclick=()=>{ if(fin) return; const o=opts[+b.dataset.i], need=seq[k];
+      if(o.p===need.p&&o.c===need.c){ slots[k].classList.remove('blank'); slots[k].innerHTML=xLady(o.p,o.c); slots[k].classList.add('twirl'); xBurst(slots[k],10); xBell(72+k,0,0.3,0.14); k++;
+        if(k===len){ fin=true; r++; slots.forEach((s,i)=>T(()=>{ s.classList.remove('twirl'); void s.offsetWidth; s.classList.add('twirl'); xBell([72,76,79,84,79,76,72,67][i%8],0,0.25,0.12); },200+i*160));
+          T(()=>say(['Beautiful dancing!','What a lovely pattern!','The ladies are twirling!','Bravo, ballerina!'][r%4],()=>T(r<N?round:()=>{ sfx.yay(); adapt('x9',miss); done(); },300)),300+len*160); } }
+      else { miss++; sfx.oops(); wiggle(b); say(L===3&&o.p===need.p?`The pose is right, but look at the color of the dress!`:L===3&&o.c===need.c?`The color is right, but look at the arms!`:`Not that one. Look at the dancers again. What repeats?`); } });
+    instruct((r===0?'Nine ladies dancing! The ballerinas are dancing in a pattern. ':'')+(blanks===1?'Which dancer comes next?':'Which two dancers come next?')+(L===3?' Look at their arms and their dresses!':''));
+    currentHint=()=>{ const need=seq[k]; say(`The pattern repeats every ${idx.length} dancers. Look back ${idx.length} dancers, and copy that one.${L===3?` The dresses repeat every ${cunit.length}.`:''}`); const back=slots[k-idx.length]; if(back&&L<3){ back.classList.add('glow'); T(()=>back.classList.remove('glow'),1500); } };
+  }
+  round();
+}
+
+/* ---------- Day 10. Ten lords a-leaping: leap across the floating ice ---------- */
+function xg10(area,done){
+  const L=lvl('x10'); let miss=0, got=0; const need=3, lanesN=L===1?3:L===2?4:5, fw=L===1?0.3:L===2?0.26:0.22;
+  area.innerHTML=`<div class="x-lcount"></div><div class="x-river"><div class="x-bank top"><span class="x-flag">🏁</span></div>${[...Array(lanesN)].map((_,i)=>`<div class="x-lane" data-i="${i}"></div>`).join('')}<div class="x-bank bot"></div><div class="x-lord">${XLORD()}</div></div><button class="w-go x-leap">Leap!</button>`;
+  const river=area.querySelector('.x-river'), lord=area.querySelector('.x-lord'), lanes=[...area.querySelectorAll('.x-lane')], cnt=area.querySelector('.x-lcount');
+  const showCnt=()=>{ cnt.innerHTML=[...Array(need)].map((_,i)=>`<span class="${i<got?'on':''}">👑</span>`).join(''); };
+  const F=lanes.map((ln,i)=>{ const n=lanesN>3&&i%2?2:3, sp=(0.08+0.03*i+(L-1)*0.025)*(i%2?-1:1); return [...Array(n)].map((_,k)=>{ const el=h(`<div class="x-floe"></div>`); el.style.width=(fw*100)+'%'; ln.appendChild(el); return {el,x:k/n+Math.random()*0.1,sp}; }); });
+  let lane=-1, lx=0.5, state='ready', jt=0, fin=false, last=performance.now();
+  const laneY=i=>{ if(i<0) return (lanesN+1.5)/(lanesN+2); if(i>=lanesN) return 0.5/(lanesN+2); return (lanesN-i+0.5)/(lanesN+2); };
+  // lanes are listed top to bottom in the DOM; lane 0 is the one nearest the bottom bank
+  lanes.reverse();
+  function floeAt(i,x){ return F[lanesN-1-i] ? F[lanesN-1-i].find(f=>{ let d=((x-f.x)%1+1.5)%1-0.5; return Math.abs(d)<fw/2-0.02; }) : null; }
+  function leap(){ if(state!=='ready'||fin) return; state='jump'; jt=0; tone(520,0.08,0,'triangle',0.08); tone(780,0.1,0.06,'triangle',0.08); }
+  area.querySelector('.x-leap').onclick=leap; river.addEventListener('pointerdown',e=>{ e.preventDefault(); leap(); });
+  function splash(why){ miss++; state='splash'; lord.classList.add('splash'); boom(0.06); sfx.oops(); say(why||'Splash! Brr, cold water! Try again.'); T(()=>{ lord.classList.remove('splash'); lane=-1; lx=0.5; state='ready'; },1300); }
+  function frame(t){ if(!river.isConnected) return; const dt=Math.min(0.05,(t-last)/1000); last=t;
+    F.forEach((ln,ii)=>ln.forEach(f=>{ f.x=((f.x+f.sp*dt)%1+1)%1; f.el.style.left=((f.x-fw/2)*100).toFixed(2)+'%'; }));
+    let y=laneY(lane), ride=null;
+    if(state==='jump'){ jt+=dt/0.42; const y0=laneY(lane), y1=laneY(lane+1); y=y0+(y1-y0)*Math.min(1,jt); lord.style.setProperty('--hop',Math.sin(Math.min(1,jt)*Math.PI).toFixed(3));
+      if(jt>=1){ lane++; lord.style.setProperty('--hop',0); if(lane>=lanesN){ state='won'; got++; showCnt(); xBurst(lord,26); sfx.yay(); xJingle(0,0.08);
+          if(got>=need){ fin=true; say(`All the lords leaped across! Hooray!`,()=>T(()=>{ adapt('x10',miss); done(); },500)); }
+          else say(['One lord is across! Here comes the next one.','Two lords across! One more!'][got-1]||'Great leaping!',()=>T(()=>{ lane=-1; lx=0.5; state='ready'; },300)); }
+        else { const f=floeAt(lane,lx); if(f){ state='ready'; xJingle(0,0.03); } else splash(); } } }
+    if(state==='ready'&&lane>=0&&lane<lanesN){ const f=floeAt(lane,lx); if(f){ lx+=f.sp*dt; if(lx<0.04||lx>0.96) splash('Whoa! The ice floated away! Splash!'); } else splash(); }
+    lord.style.left=(lx*100).toFixed(2)+'%'; lord.style.top=(y*100).toFixed(2)+'%';
+    requestAnimationFrame(frame); }
+  showCnt(); requestAnimationFrame(frame);
+  instruct(`Ten lords a-leaping! The river has floating ice. Tap Leap to jump onto the ice when it floats in front of you. Don't fall in the water! Get ${need} lords across.`);
+  currentHint=()=>say('Wait until a piece of ice is right above the lord. Then tap Leap!');
+}
+
+/* ---------- Day 11. Eleven pipers piping: turn the pipes so the music can flow ---------- */
+const XPB={N:1,E:2,S:4,W:8}, XOPP={1:4,2:8,4:1,8:2}, XDXY={1:[0,-1],2:[1,0],4:[0,1],8:[-1,0]};
+const xRot=m=>((m<<1)|(m>>3))&15;
+function xPipeSVG(m){ const seg={1:'M50 50 V0',2:'M50 50 H100',4:'M50 50 V100',8:'M50 50 H0'}; const d=[1,2,4,8].filter(b=>m&b).map(b=>seg[b]).join(' ');
+  return `<svg viewBox="0 0 100 100"><path d="${d}" stroke="#78350f" stroke-width="30" stroke-linecap="round" fill="none"/><path d="${d}" class="x-pfill" stroke="#d6a548" stroke-width="20" stroke-linecap="round" fill="none"/><path d="${d}" class="x-pshine" stroke="#fef3c7" stroke-width="5" stroke-linecap="round" fill="none" opacity=".6"/><circle cx="50" cy="50" r="13" fill="#b45309"/></svg>`; }
+function xPipeMake(C,R){
+  for(let t=0;t<500;t++){ const sr=rnd(R), kr=rnd(R), seen=new Set(), path=[];
+    const dfs=(x,y)=>{ seen.add(y*C+x); path.push([x,y]); if(x===C-1&&y===kr) return path.length>=C+1; const nb=shuffle([[1,0],[0,1],[0,-1],[-1,0],[1,0]]);
+      for(const [dx,dy] of nb){ const nx=x+dx, ny=y+dy; if(nx<0||ny<0||nx>=C||ny>=R||seen.has(ny*C+nx)) continue; if(dfs(nx,ny)) return true; } path.pop(); return false; };
+    if(!dfs(0,sr)) continue; if(path.length>C*R*0.8) continue;
+    const m=Array(C*R).fill(0), onp=new Set();
+    path.forEach(([x,y],i)=>{ const dirTo=(a,b)=>b[0]>a[0]?2:b[0]<a[0]?8:b[1]>a[1]?4:1; const inn=i===0?8:XOPP[dirTo(path[i-1],[x,y])], out=i===path.length-1?2:dirTo([x,y],path[i+1]); m[y*C+x]=inn|out; onp.add(y*C+x); });
+    for(let i=0;i<C*R;i++) if(!onp.has(i)) m[i]=[5,3,3,7,10,6][rnd(6)];
+    const rot=m.map(v=>{ let k=rnd(4), x=v; for(let j=0;j<k;j++) x=xRot(x); return {m:x,turns:0}; });
+    let wrong=0; path.forEach(([x,y])=>{ if(rot[y*C+x].m!==m[y*C+x]) wrong++; });
+    if(wrong<Math.ceil(path.length/2)) continue;
+    return {C,R,sr,kr,tiles:rot,plen:path.length}; } return null; }
+function xPipeFlow(P){ const {C,R,sr,kr,tiles}=P, lit=new Set(); if(!(tiles[sr*C].m&8)) return {lit,ok:false};
+  const q=[[0,sr]]; lit.add(sr*C); let ok=false;
+  while(q.length){ const [x,y]=q.shift(), m=tiles[y*C+x].m; if(x===C-1&&y===kr&&(m&2)) ok=true;
+    for(const b of [1,2,4,8]){ if(!(m&b)) continue; const [dx,dy]=XDXY[b], nx=x+dx, ny=y+dy; if(nx<0||ny<0||nx>=C||ny>=R) continue; const k=ny*C+nx; if(lit.has(k)) continue; if(tiles[k].m&XOPP[b]){ lit.add(k); q.push([nx,ny]); } } }
+  return {lit,ok}; }
+function xg11(area,done){
+  const L=lvl('x11'); let miss=0, r=0, taps=0; const N=2; const C=L===1?4:5, R=L===1?3:L===2?4:5;
+  function round(){ const P=xPipeMake(C,R); if(!P){ T(round,10); return; } let fin=false; taps=0;
+    area.innerHTML=`${xdots(N,r)}<div class="x-pipes"><div class="x-piper" style="--row:${P.sr};--rows:${R}">${XPIPER()}</div><div class="x-pgrid2" style="--c:${C};--r:${R}">${P.tiles.map((t,i)=>`<button class="x-tile" data-i="${i}"><span class="x-tin" style="transform:rotate(0deg)">${xPipeSVG(t.m)}</span></button>`).join('')}</div><div class="x-sink" style="--row:${P.kr};--rows:${R}">${musicBoxSVG2(false)}</div></div>`;
+    const tiles=[...area.querySelectorAll('.x-tile')];
+    const refresh=()=>{ const f=xPipeFlow(P); tiles.forEach((b,i)=>b.classList.toggle('lit',f.lit.has(i))); return f.ok; };
+    // draw each tile at its starting shape (no rotation), keep a running angle for smooth turns
+    tiles.forEach((b,i)=>{ b._a=0; b._m0=P.tiles[i].m; });
+    refresh();
+    tiles.forEach((b,i)=>b.onclick=()=>{ if(fin) return; taps++; P.tiles[i].m=xRot(P.tiles[i].m); b._a+=90; b.querySelector('.x-tin').style.transform=`rotate(${b._a}deg)`; tone(600+rnd(5)*60,0.05,0,'triangle',0.05);
+      if(refresh()){ fin=true; r++; miss+=Math.max(0,Math.floor((taps-P.plen*2)/6)); xPlay(XM.late.concat(XM.anda,XM.part1),0.26,{vol:0.13});
+        tiles.filter(t=>t.classList.contains('lit')).forEach((t,k)=>T(()=>{ t.classList.add('flow'); xBurst(t,5,['#fde047','#fff']); },k*110));
+        T(()=>say(r<N?'The music is flowing! Listen to the pipers play!':'The pipers are piping! What beautiful music!',()=>T(r<N?round:()=>{ adapt('x11',miss); done(); },400)),900); } });
+    instruct((r===0?'Eleven pipers piping! The piper wants to play music for the music box, but the pipes are all mixed up. ':'')+'Tap the pipes to turn them, and connect the piper to the music box. The pipes glow gold when the music can get through.');
+    currentHint=()=>say('Start next to the piper. Follow the gold pipes, and turn the next pipe until it lights up too.');
+  }
+  round();
+}
+
+/* ---------- Day 12. Twelve drummers drumming: listen to the drum, then play it back ---------- */
+function xDrum(vol){ const a=ac(); if(!a) return; vol=vol||0.35; try{ const t=a.currentTime, o=a.createOscillator(), g=a.createGain(); o.type='sine'; o.frequency.setValueAtTime(170,t); o.frequency.exponentialRampToValueAtTime(48,t+0.25); g.gain.setValueAtTime(vol,t); g.gain.exponentialRampToValueAtTime(0.0001,t+0.35); o.connect(g); g.connect(a.destination); o.start(t); o.stop(t+0.4);
+  const len=Math.floor(a.sampleRate*0.1), b=a.createBuffer(1,len,a.sampleRate), d=b.getChannelData(0); for(let i=0;i<len;i++) d[i]=(Math.random()*2-1)*Math.pow(1-i/len,2); const s=a.createBufferSource(); s.buffer=b; const f=a.createBiquadFilter(); f.type='bandpass'; f.frequency.value=1800; const g2=a.createGain(); g2.gain.value=vol*0.35; s.connect(f); f.connect(g2); g2.connect(a.destination); s.start(t); }catch(e){} }
+const XRHY={1:[[0,1,2,3],[0,1,2,2.5,3],[0,0.5,1,2,3],[0,1,1.5,2,3],[0,1,2,3,3.5]],2:[[0,1,3],[0,0.5,1,3],[0,2,2.5,3],[0,1,1.5,3],[0,0.5,2,3]],3:[[0,0.5,1,1.5,2,3],[0,1.5,2,3],[0,0.5,1.5,2,3],[0,1,1.5,2.5,3],[0,0.5,1,2,2.5,3,3.5]]};
+function xNoteSVG(kind){ const head=(x)=>`<ellipse cx="${x}" cy="44" rx="7" ry="5.5" fill="#fff" transform="rotate(-20 ${x} 44)"/><path d="M${x+6} 42 V12" stroke="#fff" stroke-width="3"/>`;
+  if(kind==='ta') return `<svg viewBox="0 0 40 56">${head(16)}</svg>`;
+  if(kind==='titi') return `<svg viewBox="0 0 40 56">${head(8)}${head(28)}<path d="M14 12 H34" stroke="#fff" stroke-width="5"/></svg>`;
+  if(kind==='sti') return `<svg viewBox="0 0 40 56"><path d="M8 18 l6 6 l-6 6 l6 6" stroke="#fff" stroke-width="2.5" fill="none" opacity=".7"/>${head(26)}<path d="M32 12 q8 6 4 14" stroke="#fff" stroke-width="3" fill="none"/></svg>`;
+  return `<svg viewBox="0 0 40 56"><path d="M16 12 l9 10 l-8 8 l9 10 q-10 -4 -6 6" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" opacity=".8"/></svg>`; }
+function xRhyBeats(p){ return [0,1,2,3].map(b=>{ const on=p.includes(b), and=p.includes(b+0.5); return on&&and?'titi':on?'ta':and?'sti':'rest'; }); }
+function xg12(area,done){
+  const L=lvl('x12'); let miss=0, r=0; const N=4, beat=L===1?0.62:L===2?0.56:0.5, tol=L===1?0.45:L===2?0.4:0.34;
+  const pats=shuffle(XRHY[L]).slice(0,N);
+  function round(){ const p=pats[r], bt=xRhyBeats(p); let taps=[], mode='listen', tries=0, idle=null;
+    area.innerHTML=`${xdots(N,r)}<div class="x-band">${[...Array(12)].map((_,i)=>`<span class="x-dr" style="animation-delay:-${(i*0.13).toFixed(2)}s">${XDRUM({coat:i%2?'#dc2626':'#1d4ed8',trim:i%2?'#2563eb':'#dc2626'})}</span>`).join('')}</div>
+<div class="x-rhy">${bt.map(k=>`<div class="x-beat"><div class="x-nt">${xNoteSVG(k)}</div><small>${{ta:'ta',titi:'ti-ti',sti:'(rest) ti',rest:'rest'}[k]}</small></div>`).join('')}</div>
+<div class="x-taps"></div><button class="x-bigdrum">${drumSVG()}</button>`;
+    const drum=area.querySelector('.x-bigdrum'), beats=[...area.querySelectorAll('.x-beat')], tp=area.querySelector('.x-taps'), band=area.querySelector('.x-band');
+    const hit=()=>{ xDrum(); drum.classList.remove('hit'); void drum.offsetWidth; drum.classList.add('hit'); band.classList.remove('bang'); void band.offsetWidth; band.classList.add('bang'); };
+    function demo(){ mode='listen'; taps=[]; tp.innerHTML='';
+      // count-in clicks, then the rhythm
+      [0,1,2,3].forEach(k=>T(()=>tone(1500,0.03,0,'square',0.03),k*beat*1000));
+      p.forEach(o=>T(()=>{ hit(); const bi=Math.floor(o); beats[bi].classList.add('on'); T(()=>beats[bi].classList.remove('on'),beat*900); },(4+o)*beat*1000));
+      T(()=>{ mode='play'; say('Your turn! Tap the drum.'); },(8.4)*beat*1000); }
+    function judge(){ clearTimeout(idle); mode='judge'; let ok=taps.length===p.length;
+      if(ok) for(let i=1;i<p.length;i++){ const ex=(p[i]-p[i-1])*beat, ac2=taps[i]-taps[i-1]; if(Math.abs(ac2-ex)>Math.max(0.15,tol*ex)){ ok=false; break; } }
+      if(ok||tries>=2){ r++; if(ok){ xBurst(drum,24); band.classList.add('cheer'); sfx.yay(); } else sfx.chime();
+        say(ok?['Boom boom! Perfect!','You are a real drummer!','Rat-a-tat! Just right!','Great rhythm!'][r%4]:'Good try! Let\'s play the next one.',()=>T(r<N?round:()=>{ adapt('x12',miss); done(); },400)); }
+      else { tries++; miss++; sfx.oops(); say(taps.length<p.length?`That was ${taps.length} beats. The drummer played ${p.length}. Listen again!`:taps.length>p.length?`That was ${taps.length} beats. The drummer played only ${p.length}. Listen again!`:'Almost! The timing was a little different. Listen again.',()=>T(demo,300)); } }
+    drum.addEventListener('pointerdown',e=>{ e.preventDefault(); hit(); if(mode!=='play') return; const now=performance.now()/1000; taps.push(now); tp.insertAdjacentHTML('beforeend','<i></i>'); clearTimeout(idle);
+      if(taps.length>=p.length) idle=setTimeout(judge,Math.max(350,beat*700)); else idle=setTimeout(judge,beat*2600+600); });
+    instruct((r===0?'Twelve drummers drumming! The drummer plays a rhythm. Ta is one long beat, and ti-ti is two quick beats. ':'')+'Listen, then play it back on the big drum.',()=>T(demo,300));
+    currentHint=()=>say(`Say it with me: ${bt.map(k=>({ta:'ta',titi:'ti ti',sti:'rest, ti',rest:'rest'}[k])).join(', ')}. Tap on each ta and ti.`);
+  }
+  round();
+}
+
+/* ---------- The star on top: sing the whole song by tapping the gifts in order ---------- */
+function xg13(area,done){
+  const L=lvl('x13'); let miss=0, r=0; const V=L===1?[4,8]:L===2?[6,12]:[9,12];
+  function round(){ const n=V[r], ph=xVerse(n); let step=1, wrong=0, busy=true;
+    const order=shuffle([...Array(12).keys()]);
+    area.innerHTML=`${xdots(V.length,r)}<div class="x-lyric">On the <b>${XORD[n-1]}</b> day of Christmas, my true love gave to me…</div><div class="x-gifts">${order.map(g=>`<button class="x-gift" data-g="${g}">${XGIFTS[g].a()}${L===1?`<em>${g+1}</em>`:''}</button>`).join('')}</div>`;
+    const tiles=[...area.querySelectorAll('.x-gift')], lyr=area.querySelector('.x-lyric');
+    const dur=xPlay(ph[0].notes,0.34,{jingle:1});
+    T(()=>{ busy=false; },dur*1000);
+    instruct((r===0?`The music box is singing! You sing the gifts. Tap them in the right order, starting with day ${n}, and count down to the partridge. `:'')+`On the ${XORD[n-1]} day of Christmas, my true love gave to me...`);
+    tiles.forEach(b=>b.onclick=()=>{ if(busy) return; const g=+b.dataset.g, want=ph[step].g;
+      if(g===want){ busy=true; b.classList.add('sung'); xBurst(b,10); lyr.innerHTML=XGIFTS[g].line; const d=xPlay(ph[step].notes,0.34,{jingle:1}); step++; wrong=0;
+        T(()=>{ if(step>=ph.length){ r++; xGoldRain(30); sfx.yay(); say(n===12?'You sang the whole song!':'You sang that whole verse!',()=>T(r<V.length?round:()=>{ adapt('x13',miss); done(); },500)); } else busy=false; },d*1000); }
+      else { miss++; wrong++; sfx.oops(); wiggle(b); say(`Not that one. What came on day ${want+1}?`);
+        if(wrong>=2){ const t=tiles.find(x=>+x.dataset.g===want); t.classList.add('glow'); T(()=>t.classList.remove('glow'),1500); } } });
+    currentHint=()=>{ const want=ph[step]&&ph[step].g; if(want==null) return; const t=tiles.find(x=>+x.dataset.g===want); t.classList.add('glow'); T(()=>t.classList.remove('glow'),1500); say(`Day ${want+1}: ${XGIFTS[want].sh}.`); };
+  }
+  round();
+}
+
+/* =================== Story wiring: days, map, verses, intro and finale =================== */
+const X_DAYS=[
+  {name:'The Pear Tree',key:'x1',g:xg1,t:'Find the Partridge',e:'🍐',intro:"On the first day of Christmas, Lucia and Spence land in a snowy orchard. A little partridge is playing hide and seek in the pear tree!"},
+  {name:'Dove Hill',key:'x2',g:xg2,t:'Dove Pairs',e:'🕊️',intro:"Day two! Up on Dove Hill, two turtle doves are cooing. Turtle doves always stay in pairs. Let's find all the pairs!"},
+  {name:'The Hen House',key:'x3',g:xg3,t:'Egg Math',e:'🥚',intro:"Day three is at the hen house. Bonjour! Three French hens in little berets are laying eggs."},
+  {name:'Birch Wood',key:'x4',g:xg4,t:'Bird Song',e:'🐦',intro:"Day four, in the birch wood. Four calling birds are singing, and they want you to sing along."},
+  {name:'The Golden Pond',key:'x5',g:xg5,t:'Ring Toss',e:'💍',intro:"Day five! Five golden rings are shining on the frozen pond. It's time for ring toss!"},
+  {name:'Goose Farm',key:'x6',g:xg6,t:'Golden Egg Spelling',e:'🔤',intro:"Day six, at the goose farm. Six geese are laying golden eggs, and every egg has a letter on it!"},
+  {name:'Swan Lake',key:'x7',g:xg7,t:'Swan Glide',e:'🦢',intro:"Day seven, at Swan Lake. The lake is frozen, so the seven swans have to slide home across the ice."},
+  {name:'The Dairy Barn',key:'x8',g:xg8,t:'Milk Crates',e:'🥛',intro:"Day eight, in the dairy barn. Moo! Eight maids are milking, and the milk bottles go into crates."},
+  {name:'The Nutcracker Theater',key:'x9',g:xg9,t:'Dance Patterns',e:'💃',intro:"Day nine, at the Nutcracker Theater! The curtain is opening, and nine ladies are dancing. Lucia loves ballet!"},
+  {name:'The Frozen River',key:'x10',g:xg10,t:'Leap the Ice',e:'👑',intro:"Day ten, at the frozen river. Ten lords want to leap across the floating ice to get to their castle."},
+  {name:'Piper Square',key:'x11',g:xg11,t:'Piper Pipes',e:'🎶',intro:"Day eleven, in the village square. Eleven pipers are ready to play, but the music pipes are all mixed up."},
+  {name:'The Toy Castle',key:'x12',g:xg12,t:'Drum Echo',e:'🥁',intro:"Day twelve, at the Toy Castle! Twelve drummers are getting ready for the big Christmas parade."},
+  {name:'The Star on Top',key:'x13',g:xg13,t:'Sing the Whole Song',e:'⭐',intro:"All twelve gifts are back! Now climb to the star at the top of the tree, and sing the whole song with the music box."}
+];
+function xLevel(d,only){
+  const W=X_DAYS[d], last=d===12;
+  const el=shell(`x-d${d+1} wsc xsc`,only?W.t:(last?W.name:`Day ${d+1}: ${W.name}`)); const st=el.querySelector('.stage');
+  st.innerHTML=`<div class="area x-${W.key}-area"></div>`; el.insertAdjacentHTML('afterbegin',xSceneHTML(last?xSceneMap():X_SCENES[d](),d===8?0.35:1));
+  show(el); xStartSnow(el);
+  const area=st.querySelector('.area');
+  const run=()=>W.g(area,()=>T(()=>{ if(FREE||last) complete(d); else xWin(d); },300));
+  if(!only&&!FREE) say(W.intro,()=>T(run,200)); else run();
+}
+// After each day: the gift goes into the music box, and the music box sings one more verse.
+function xWin(d){ const stk=award(d), p=P(); p.items[d]=true; save(); xVerseShow(d+1,stk); }
+function xVerseShow(n,stk,opts){ opts=opts||{};
+  const ph=xVerse(n), beat=0.34;
+  const ov=h(`<div class="overlay x-verse"><div class="x-vcard"><div class="x-vbox">${musicBoxSVG2(true)}</div><div class="x-vhead">On the <b>${XORD[n-1]}</b> day of Christmas,<br>my true love gave to me:</div>
+<div class="x-vlist n${n}">${ph.slice(1).map(x=>`<div class="x-vg" data-g="${x.g}"><span class="x-vi">${XGIFTS[x.g].a()}</span><small>${XGIFTS[x.g].sh}</small></div>`).join('')}</div>
+<div class="x-vline">&nbsp;</div>${stickerRow(stk)}<div class="x-vbtns"><button class="pill x-skip">Skip the song</button><button class="big x-go" style="display:none">${opts.btn||'Back to the tree'}</button></div></div></div>`);
+  app.appendChild(ov); xStartSnow(ov);
+  const items=[...ov.querySelectorAll('.x-vg')], line=ov.querySelector('.x-vline'), go=ov.querySelector('.x-go'), skip=ov.querySelector('.x-skip');
+  const fin=()=>{ skip.style.display='none'; go.style.display=''; items.forEach(x=>x.classList.add('on')); };
+  xStopSong(); let t=0.4;
+  line.textContent=`On the ${XORD[n-1]} day of Christmas...`;
+  ph.forEach((x,i)=>{ const at=t; t=xPlay(x.notes,beat,{delay:at,jingle:1});
+    if(i>0) T(()=>{ const el=items[i-1]; el.classList.add('on','pop'); xBurst(el.querySelector('.x-vi'),8); line.textContent=(i===ph.length-1&&n>1?'and ':'')+XGIFTS[x.g].line; },at*1000); });
+  T(()=>{ fin(); sfx.chime(); say((n===1?'You found the partridge! ':`You found ${XGIFTS[n-1].sh}! `)+(stk?`And a new sticker: ${stk.n}! `:'')+(n<12?`The music box can sing ${n} ${n===1?'verse':'verses'} now.`:'The music box is ready for the whole song!')); },(t+0.3)*1000);
+  skip.onclick=()=>{ sfx.tap(); xStopSong(); fin(); };
+  go.onclick=()=>{ sfx.tap(); xStopSong(); if(opts.onEnd) opts.onEnd(); else showMap(); };
+}
+
+/* ---------- the map: a giant Christmas tree with an ornament for each day ---------- */
+const XPOS=[[18,88],[39,88],[61,88],[82,88],[72,71],[50,71],[28,71],[37,55],[63,55],[62,40],[38,40],[50,26]];
+function xTreeSVG(){ const id='xt'+(uid++); return `<svg class="x-tree" viewBox="0 0 100 100" preserveAspectRatio="none"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#14532d"/><stop offset=".5" stop-color="#16a34a"/><stop offset="1" stop-color="#14532d"/></linearGradient></defs>
+<rect x="45" y="93" width="10" height="7" fill="#78350f"/>
+${[[32,15,4],[48,23,12],[64,31,26],[80,39,42],[96,47,58]].map(([bot,hw,top])=>`<path d="M50 ${top} L${50+hw} ${bot} Q${50+hw*0.5} ${bot+3} 50 ${bot} Q${50-hw*0.5} ${bot+3} ${50-hw} ${bot}Z" fill="url(#${id})"/><path d="M${50-hw} ${bot} Q${50-hw*0.5} ${bot+3} 50 ${bot} Q${50+hw*0.5} ${bot+3} ${50+hw} ${bot} L${50+hw-3} ${bot-2} Q${50+hw*0.5} ${bot+0.5} 50 ${bot-1.5} Q${50-hw*0.5} ${bot+0.5} ${50-hw+3} ${bot-2}Z" fill="#fff" opacity=".85"/>`).join('')}
+<polyline points="${XPOS.map(p=>p.join(',')).join(' ')} 50,8" fill="none" stroke="#fde047" stroke-width=".8" stroke-dasharray="1.4 1.6" opacity=".9"/>
+${[...Array(26)].map((_,i)=>{ const y=10+((i*37)%84), hw=Math.max(2,(y-4)*0.46-3), x=50+(((i*53)%100)/100*2-1)*hw; return `<circle class="x-twk" style="animation-delay:-${(i*0.37).toFixed(2)}s" cx="${x.toFixed(1)}" cy="${y}" r=".9" fill="${['#fde047','#f472b6','#38bdf8','#fff','#4ade80'][i%5]}"/>`; }).join('')}</svg>`; }
+const xStarSVG=()=>`<svg viewBox="0 0 60 60"><path d="M30 3 L37 21 L57 22 L41 34 L47 54 L30 43 L13 54 L19 34 L3 22 L23 21Z" fill="#fde047" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/><path d="M30 12 L34 24 L46 25 L36 32 L40 44 L30 37Z" fill="#fff" opacity=".45"/></svg>`;
+const xSleighSVG=()=>`<svg viewBox="0 0 200 90"><path d="M20 70 Q100 86 180 66" stroke="#facc15" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M40 66 V54 M150 62 V50" stroke="#facc15" stroke-width="4"/><path d="M30 54 Q30 22 60 22 H150 Q170 22 168 52 Z" fill="#dc2626"/><path d="M34 50 Q36 30 60 30 H146" stroke="#fde047" stroke-width="3" fill="none"/>
+<g transform="translate(62 -12) scale(.42)">${luciaXmasSVG().replace(/^<svg[^>]*>/,'').replace(/<\/svg>$/,'')}</g><g transform="translate(104 0) scale(.42)">${spenceHatSVG().replace(/^<svg[^>]*>/,'').replace(/<\/svg>$/,'')}</g></svg>`;
+function xMap(){
+  if(bedtimeDue()){ goodnight(); return; }
+  FREE=false;
+  const st=ST(), p=P(), W=st.worlds, last=W.length-1;
+  const isOpen=i=>i===0||(i<last?p.items[i-1]:p.items.every(Boolean));
+  const isDone=i=>i<last?p.items[i]:p.won;
+  let next=W.findIndex((w,i)=>isOpen(i)&&!isDone(i)); if(next<0) next=last;
+  const orbs=XPOS.map((ps,i)=>`<button class="x-orb ${isOpen(i)?'':'locked'} ${isDone(i)?'done':''} ${i===next&&!p.won?'next':''}" data-i="${i}" style="left:${ps[0]}%;top:${ps[1]}%" aria-label="Day ${i+1}"><span class="x-ob" style="--h:${(i*30)%360}deg"></span>${isDone(i)?`<span class="x-oi">${XGIFTS[i].a()}</span><em>${i+1}</em>`:`<b>${i+1}</b>`}</button>`).join('');
+  const el=h(`<div class="screen map x-map wsc"><div class="topbar"><button class="ib home" aria-label="Stories">📚</button><div class="ttl">${st.mapTitle}</div><button class="ib groom" aria-label="Game Room">🎮</button><button class="ib again" aria-label="Hear again">🔊</button></div>
+<div class="mapwrap x-mapwrap"><div class="x-sleigh">${xSleighSVG()}</div><div class="x-treebox">${xTreeSVG()}${orbs}<button class="x-star ${isOpen(last)?'':'locked'} ${next===last&&!p.won?'next':''} ${p.won?'done':''}" data-i="${last}" style="left:50%;top:7%" aria-label="The star on top">${xStarSVG()}</button></div>
+<div class="x-giftbar"><div class="x-gbox">${musicBoxSVG2(p.items.some(Boolean))}</div><div class="x-gslots">${p.items.map((g,i)=>`<div class="x-gslot ${g?'on':''}">${g?XGIFTS[i].a():`<b>${i+1}</b>`}</div>`).join('')}</div></div></div></div>`);
+  el.insertAdjacentHTML('afterbegin',xSceneHTML(xSceneMap(),0.8));
+  show(el); xStartSnow(el);
+  const wrap=el.querySelector('.x-mapwrap'), tb=el.querySelector('.x-treebox'), bar=el.querySelector('.x-giftbar');
+  const fit=()=>{ const r=wrap.getBoundingClientRect(), port=r.height>=r.width*0.9; el.classList.toggle('x-port',port); el.classList.toggle('x-land',!port);
+    const br=bar.getBoundingClientRect(); const aw=port?r.width:r.width-br.width-16, ah=port?r.height-br.height-10:r.height;
+    let th=ah, tw=th*0.8; if(tw>aw){ tw=aw; th=tw/0.8; } tb.style.width=tw+'px'; tb.style.height=th+'px'; tb.style.setProperty('--ts',(tw/100).toFixed(2)+'px'); };
+  fit(); T(fit,60); window.onresize=fit;
+  el.querySelector('.home').onclick=()=>{ sfx.tap(); showTitle(); };
+  el.querySelector('.again').onclick=()=>say(instr);
+  el.querySelector('.groom').onclick=()=>{ sfx.tap(); showGameRoom(CUR); };
+  el.querySelectorAll('.x-orb,.x-star').forEach(b=>b.onclick=()=>{
+    const i=+b.dataset.i;
+    if(p.won){ sfx.tap(); say('You finished this story! Go back to the bookshelf to play it again, or tap the Game Room to play any game.'); return; }
+    if(isDone(i)){ sfx.chime(); xBurst(b,10); say(`Day ${i+1}: ${XGIFTS[i].sh}! Keep going to day ${next+1}.`); return; }
+    if(!isOpen(i)){ sfx.oops(); wiggle(b); say(i===last?st.lockedLast:`That ornament is still sleeping. Tap the glowing one, day ${next+1}!`); return; }
+    sfx.sparkle(); xBurst(b,14); W[i].go(); });
+  instruct(st.mapMsg(p,next,W));
+}
+const _showMapBase=showMap;
+showMap=function(){ if(CUR==='xmas'){ xMap(); return; } _showMapBase(); };
+const _xShowBase=show;
+show=function(el){ xStopSong(); _xShowBase(el); };
+
+/* ---------- intro: Christmas Eve at Noni-Gumpa's house ---------- */
+function xIntro(){
+  const el=h(`<div class="screen intro x-intro wsc"><div class="scene">${xSceneRoom(false)}</div><div class="stage">
+<div class="x-icast"><div class="xi-gr">${grumpaXmasSVG()}</div><div class="xi-lu">${luciaXmasSVG()}</div><button class="xi-mb" aria-label="Shake the snow globe">${musicBoxSVG2(false)}</button><div class="xi-sp">${spenceHatSVG()}</div><div class="xi-em">${emmeXmasSVG()}</div><div class="xi-no">${noniXmasSVG()}</div></div>
+<div class="introtxt">Grumpa's magic music box has lost its song!</div><button class="big go" style="display:none">Shake the snow globe!</button></div><div class="x-flash"></div></div>`);
+  FREE=false; show(el);
+  const go=el.querySelector('.go'), mb=el.querySelector('.xi-mb');
+  const ready=()=>{ go.style.display=''; mb.classList.add('ready'); };
+  say("It's Christmas Eve at Noni-Gumpa's house! The fire is crackling, and snow is falling outside.",
+    ()=>say("Grumpa brings out his old music box, with a snow globe on top. He says: When I was a little boy, this music box played the whole Twelve Days of Christmas song. But the music stopped, and the twelve gifts from the song wandered away, into the snowy world inside the globe.",
+    ()=>say("Noni says: If someone brings all twelve gifts back, the music box will sing again! Lucia and Spence the yoga bear want to help. Shake the snow globe!",ready)));
+  T(ready,26000);
+  const shake=()=>{ if(el.classList.contains('shaking')) return; sfx.tap(); el.classList.add('shaking'); xJingle(0,0.1); xJingle(0.15,0.1); xJingle(0.3,0.1); whoosh();
+    T(()=>{ el.classList.add('flashing'); sfx.sparkle(); xBurst(mb,40); },900);
+    T(()=>{ say('Whoosh! Lucia and Spence are tiny now, inside the snow globe! Look at that giant Christmas tree!'); },1500);
+    T(()=>{ P().seenIntro=true; save(); showMap(); },5200); };
+  go.onclick=shake; mb.onclick=()=>{ if(go.style.display!=='none') shake(); };
+}
+
+/* ---------- finale: Christmas morning, and the whole song ---------- */
+function xFinale(){
+  const extra=award(13);
+  const center=`<div class="x-fcenter"><div class="x-fmb">${musicBoxSVG2(true)}</div><div class="x-orbit">${XGIFTS.map((g,i)=>`<span style="--i:${i}">${g.a()}</span>`).join('')}</div></div>`;
+  finaleScreen('xfin wsc',center,[[luciaXmasSVG()],[emmeXmasSVG()],[spenceHatSVG()],[noniXmasSVG()],[grumpaXmasSVG(),'wide'],[tazSVG(),'wide'],[kidSVG('jame')],[purrSVG(),'wide']],
+    "Merry Christmas! It's Christmas morning at Noni-Gumpa's house, and the music box is singing again! All twelve gifts are home. You brought back the magic of Christmas, Lucia!"+(extra?' And Spence gave you a sticker too!':''),'xmas');
+  const sc=document.querySelector('.screen.finale'); if(!sc) return;
+  sc.insertAdjacentHTML('afterbegin',xSceneHTML(xSceneRoom(true),0.5));
+  xStartSnow(sc);
+  const row=XGIFTS.map(g=>`<div class="x-pp">${g.a()}</div>`).join('');
+  sc.insertAdjacentHTML('beforeend',`<div class="x-parade"><div class="x-ptrack">${row}${row}</div></div>`);
+  const btns=sc.querySelector('.btns'); const sing=h(`<button class="pill x-singall">🎶 Sing the whole song</button>`); btns.insertBefore(sing,btns.children[1]);
+  const song=()=>{ xStopSong(); let t=0.3; const ph=xVerse(12); ph.forEach((x,i)=>{ const at=t; t=xPlay(x.notes,0.32,{delay:at,jingle:1}); T(()=>{ showCaption(i===0?'On the twelfth day of Christmas, my true love gave to me...':(i===ph.length-1?'and ':'')+XGIFTS[x.g].line); const o=sc.querySelectorAll('.x-orbit span')[x.g]; if(o){ o.classList.remove('sing'); void o.offsetWidth; o.classList.add('sing'); } },at*1000); }); T(()=>{ confetti(); xGoldRain(50); },t*1000); };
+  sing.onclick=()=>{ sfx.tap(); song(); };
+  T(()=>{ xGoldRain(40); },600);
+  T(song,14000);
+}
+
+/* ---------- register the story ---------- */
+STORIES.xmas={ title:'The Twelve Days of Christmas', short:'🎄 Christmas',
+  coverArt:()=>`<div class="x-cvlu">${luciaXmasSVG()}</div><div class="x-cvmb">${musicBoxSVG2(true)}</div>`,
+  intro:xIntro, finale:xFinale, helperSVG:spenceHatSVG, helperName:'Spence', bagSVG:()=>musicBoxSVG2(true),
+  flyer:()=>'', mapCls:'x-map', mapTitle:'Inside the Snow Globe', mapDecor:'',
+  worlds:X_DAYS.map((W,i)=>({name:W.name,icon:'',pos:[50,50],go:()=>xLevel(i)})),
+  items:XGIFTS.map((g,i)=>({n:g.n,e:g.a(),say:''})),
+  allSay:'', doneBadge:()=>'⭐',
+  lockedLast:'The star lights up when all twelve gifts are back in the music box!',
+  mapMsg:(p,next,W)=>p.won?'Merry Christmas! You brought all twelve gifts home!'
+    :p.items.every(Boolean)?'All twelve gifts are back! Tap the star on top of the tree to sing the whole song!'
+    :p.items.some(Boolean)?`Great job! Now tap ornament number ${next+1} for day ${next+1}.`
+    :"This is the giant Christmas tree inside the snow globe! Each ornament is one day of Christmas. Tap ornament number 1 to start the first day!" };
+GAMES.xmas=X_DAYS.map((W,d)=>({n:W.t,e:W.e,go:()=>xLevel(d,W.key)}));
+STICKERS.xmas=XGIFTS.map(g=>({n:g.n,a:g.a})).concat([{n:'Christmas Lucia',a:luciaXmasSVG},{n:'Santa Spence',a:spenceHatSVG}]);
+TUNES.xmas=[392,392,392,523,523,523,494,523,587,659,698,587,659,0,698,784,880,698,659,523,587,523];
+STORY_IDS.push('xmas');
 
 
 /* =================== Secret story: The Secret Witch School — characters =================== */
