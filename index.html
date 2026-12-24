@@ -1520,6 +1520,45 @@ svg{display:block}
 .x-ptrack{display:flex;gap:3vmin;height:100%;width:max-content;animation:s-march 40s linear infinite}
 .x-pp{height:100%;aspect-ratio:1;animation:bob 1s ease-in-out infinite}.x-pp:nth-child(odd){animation-delay:-.5s}.x-pp svg{height:100%;width:100%;display:block}
 @media (orientation:landscape) and (max-height:520px){.x-fcenter{width:min(36vmin,200px)}.x-parade{display:none}}
+
+/* xmas: sizing fixes after checking iPhone and iPad screens */
+@media (orientation:portrait){.x-onlyl{display:none!important}}
+@media (orientation:landscape){.x-onlyp{display:none!important}}
+.x-hen{width:min(22vmin,26vw,130px);margin-bottom:-2vmin}
+.x-nestbox{min-width:min(34vmin,40vw,220px)}
+.x-nest{width:100%;max-width:none}
+.x-sbird{width:min(21vw,24vmin,170px)}
+.x-peg{width:min(13vmin,80px)}.x-peg svg{width:78%}
+.x-ring{width:min(17vmin,100px)}
+.x-lord{width:min(14vmin,78px)}
+.x-dslot{width:min(19vw,13vh,84px)}
+.x-stage2{max-width:min(92vw,760px)}
+@media (orientation:portrait){.x-stage2{max-width:calc(4 * min(19vw,13vh,84px) + 6vmin)}}
+.xi-gr{width:min(20vw,22vh,190px)}.xi-lu{width:min(17vw,19vh,160px)}.xi-mb{width:min(22vw,24vh,200px)}.xi-sp{width:min(12vw,14vh,110px)}.xi-em{width:min(11vw,13vh,100px)}.xi-no{width:min(17vw,20vh,160px)}
+.x-icast{gap:.4vmin}
+.x-swan svg{width:130%;margin:-26% 0 0 -15%}
+@media (orientation:landscape) and (max-height:520px){
+  .xsc .area{padding:1vmin 2vmin;gap:1.4vmin}
+  .x-x1-area{display:grid;grid-template-columns:auto auto;column-gap:3vmin;align-items:center}
+  .x-x1-area .prog{grid-column:1/3;justify-self:center}
+  .x-x1-area .x-ptree{width:min(56vw,calc((100vh - 120px) * 1.25))}
+  .x-x1-area .x-clue{font-size:clamp(13px,3.6vh,18px)}
+  .x-lake{--cell:min(calc(52vw / var(--c)),calc((100vh - 140px) / var(--r)),60px)}
+  .x-pgrid2{--cell:min(calc(56vw / var(--c)),calc((100vh - 150px) / var(--r)),70px)}
+  .x-x12-area{display:grid;grid-template-columns:auto auto;column-gap:3vmin;align-items:center}
+  .x-x12-area .prog,.x-x12-area .x-band{grid-column:1/3;justify-self:center}
+  .x-x12-area .x-taps{grid-column:1}
+  .x-x12-area .x-bigdrum{grid-column:2;grid-row:3/5;width:min(28vh,150px)}
+  .x-field{height:min(44vh,260px)}
+  .x-vcard{padding:1vmin 2vmin}
+  .x-vlist{grid-template-columns:repeat(6,1fr)!important}
+  .x-vlist.n7,.x-vlist.n8{grid-template-columns:repeat(8,1fr)!important}
+  .x-vlist.n1,.x-vlist.n2,.x-vlist.n3,.x-vlist.n4,.x-vlist.n5{grid-template-columns:repeat(5,1fr)!important}
+  .x-vi,.x-vlist.n1 .x-vi,.x-vlist.n2 .x-vi,.x-vlist.n3 .x-vi{width:min(10vmin,52px)}
+  .x-vhead{font-size:clamp(14px,4.4vh,20px)}.x-vline{font-size:clamp(15px,4.6vh,22px)}
+  .xfin .pc2{width:min(9vmin,60px)}.xfin .pc2.wide{width:min(12vmin,80px)}
+  .xfin .btns{gap:1.4vmin}.xfin .btns .big{font-size:clamp(16px,4.4vh,22px)}.xfin .btns .pill{font-size:clamp(12px,3.4vh,16px)}
+}
 </style>
 </head>
 <body>
@@ -5435,7 +5474,7 @@ function xToy(o){ o=Object.assign({coat:'#dc2626',trim:'#facc15',skin:'#f6d7c3',
   else s+=`<rect x="39" y="94" width="9" height="30" rx="3" fill="${o.legs}"/><rect x="52" y="94" width="9" height="30" rx="3" fill="${o.legs}"/><rect x="37" y="121" width="12" height="6" rx="3" fill="#111"/><rect x="51" y="121" width="12" height="6" rx="3" fill="#111"/>`;
   // arms
   const arm=(x1,y1,x2,y2)=>`<path d="M${x1} ${y1} L${x2} ${y2}" stroke="${o.coat}" stroke-width="7" stroke-linecap="round"/><circle cx="${x2}" cy="${y2}" r="4" fill="${o.skin}"/>`;
-  const A={down:[[36,62,28,88],[64,62,72,88]],up:[[36,60,24,30],[64,60,76,30]],out:[[36,62,12,56],[64,62,88,56]],hip:[[36,62,26,76],[64,62,74,76]],round:[[36,60,30,36],[64,60,70,36]],leap:[[36,60,16,40],[64,60,88,48]],pipe:[[36,62,46,48],[64,62,58,50]],drum:[[36,62,30,78],[64,62,70,78]],milk:[[36,62,36,90],[64,62,62,92]]};
+  const A={down:[[36,62,28,88],[64,62,72,88]],up:[[36,60,24,30],[64,60,76,30]],out:[[36,62,12,56],[64,62,88,56]],hip:[[36,62,26,76],[64,62,74,76]],round:[[36,60,30,36],[64,60,70,36]],leap:[[36,60,16,40],[64,60,88,48]],pipe:[[36,62,46,48],[64,62,58,50]],drum:[[36,62,30,78],[64,62,70,78]],side:[[36,60,22,32],[64,62,90,58]],milk:[[36,62,36,90],[64,62,62,92]]};
   const ar=A[leap?'leap':o.arms]||A.down;
   // body
   if(o.skirt) s+=`<path d="M50 70 Q26 80 18 98 Q34 104 50 102 Q66 104 82 98 Q74 80 50 70Z" fill="${o.trim}" opacity=".9"/><path d="M50 72 Q30 82 24 96 Q38 100 50 98 Q62 100 76 96 Q70 82 50 72Z" fill="${o.coat}"/>`;
@@ -5689,7 +5728,7 @@ function xScene12(){ const id='x12';
   const fw=(x,y,c,i)=>`<g class="x-fw" style="animation-delay:-${i*0.9}s;transform-origin:${x}px ${y}px">${[...Array(12)].map((_,k)=>{ const a=k*30*Math.PI/180; return `<path d="M${x} ${y} L${(x+Math.cos(a)*90).toFixed(0)} ${(y+Math.sin(a)*90).toFixed(0)}" stroke="${c}" stroke-width="6" stroke-linecap="round"/>`; }).join('')}<circle cx="${x}" cy="${y}" r="12" fill="#fff"/></g>`;
   const body=`<defs>${xSkyDefs(id,[[0,'#020617'],[.6,'#1e1b4b'],[1,'#4c1d95']])}</defs><rect width="1600" height="1000" fill="url(#${id}s)"/>${wStars(1212,80,480)}
 ${fw(300,200,'#f472b6',0)}${fw(1300,180,'#fde047',1)}${fw(620,120,'#38bdf8',2)}${fw(1000,140,'#86efac',3)}
-<g transform="translate(800 700)">${[[-330,280,120,'#dc2626'],[-200,360,110,'#2563eb'],[-90,420,180,'#f8fafc'],[90,360,110,'#2563eb'],[210,280,120,'#dc2626']].map(([x,hh,w,c])=>`<rect x="${x}" y="${-hh}" width="${w}" height="${hh}" fill="${c}" stroke="#fde68a" stroke-width="6"/><path d="M${x-10} ${-hh} L${x+w/2} ${-hh-90} L${x+w+10} ${-hh}Z" fill="#facc15"/><path d="M${x+w/2} ${-hh-90} v-40 l34 12 l-34 12" stroke="#fde68a" stroke-width="4" fill="#f472b6"/>`).join('')}<path d="M-60 0 V-120 Q0 -190 60 -120 V0Z" fill="#78350f"/></g>
+<g transform="translate(800 700)">${[[-330,280,120,'#dc2626'],[-200,360,110,'#2563eb'],[-90,420,180,'#a78bfa'],[90,360,110,'#2563eb'],[210,280,120,'#dc2626']].map(([x,hh,w,c])=>`<rect x="${x}" y="${-hh}" width="${w}" height="${hh}" fill="${c}" stroke="#fde68a" stroke-width="6"/><path d="M${x-10} ${-hh} L${x+w/2} ${-hh-90} L${x+w+10} ${-hh}Z" fill="#facc15"/><path d="M${x+w/2} ${-hh-90} v-40 l34 12 l-34 12" stroke="#fde68a" stroke-width="4" fill="#f472b6"/>`).join('')}<path d="M-60 0 V-120 Q0 -190 60 -120 V0Z" fill="#78350f"/></g>
 ${xHills(id,'#c7d2fe','url(#'+id+'sn)')}${xLights(id,0,330,1600,330,120,32)}`;
   return XWBG(body); }
 /* Map: a starry night over the snow-globe village */
@@ -5698,16 +5737,19 @@ function xSceneMap(){ const id='xm';
 ${xHills(id)}${xVillage(260,700,1,id)}${xVillage(1340,690,0.9,id)}${xPines(31,16,560,700,0.5,1,'#14532d',1)}${xSnowman(1460,900,0.9)}`;
   return XWBG(body); }
 /* Noni-Gumpa's living room on Christmas Eve (lit = Christmas morning) */
-function xSceneRoom(lit){ const id='xh'+(lit?'l':'');
+function xSceneRoom(lit){ return xRoom(lit,0)+xRoom(lit,1); }
+function xRoom(lit,port){ const id='xh'+(lit?'l':'')+(port?'p':'');
+  const W=port?[600,150,400,300]:[560,110,480,380], F=port?[650,0.62]:[300,1], TR=port?[960,2.3]:[1300,3.2];
+  const [wx,wy,ww,wh]=W;
   const body=`<defs>${xSkyDefs(id,lit?[[0,'#7dd3fc'],[1,'#e0f2fe']]:[[0,'#0b1033'],[1,'#3b1d6b']])}<linearGradient id="${id}wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${lit?'#7f1d1d':'#4c0519'}"/><stop offset="1" stop-color="${lit?'#991b1b':'#6b1022'}"/></linearGradient><radialGradient id="${id}fire" cx=".5" cy="1"><stop offset="0" stop-color="#fde047"/><stop offset=".5" stop-color="#f97316"/><stop offset="1" stop-color="#dc2626" stop-opacity="0"/></radialGradient></defs>
 <rect width="1600" height="1000" fill="url(#${id}wall)"/>${[...Array(30)].map((_,i)=>`<path d="M${(i*137)%1600} ${(i*71)%700} l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 l12 -5z" fill="#fecaca" opacity=".12"/>`).join('')}
-<rect x="560" y="110" width="480" height="380" rx="14" fill="#f5e6d3"/><rect x="584" y="134" width="432" height="332" fill="url(#${id}s)"/>${lit?sCloud(700,240,0.7,'#fff',0.9):wStars(1414,40,300).replace(/cx="(\d+)"/g,(m,x)=>`cx="${584+(+x)%432}"`).replace(/cy="(\d+)"/g,(m,y)=>`cy="${134+(+y)%300}"`)}<path d="M584 420 Q700 380 800 410 Q900 380 1016 410 V466 H584Z" fill="#fff"/><path d="M800 134 V466 M584 300 H1016" stroke="#f5e6d3" stroke-width="12"/>
-<path d="M530 100 H1070" stroke="#166534" stroke-width="28" stroke-linecap="round"/>${[...Array(8)].map((_,i)=>xGlowDot(560+i*70,108,7,['#ef4444','#facc15','#38bdf8','#f472b6'][i%4],id)).join('')}
+<rect x="${wx}" y="${wy}" width="${ww}" height="${wh}" rx="14" fill="#f5e6d3"/><rect x="${wx+20}" y="${wy+20}" width="${ww-40}" height="${wh-40}" fill="url(#${id}s)"/>${lit?sCloud(wx+120,wy+110,0.6,'#fff',0.9):wStars(1414+port,36,wh-60).replace(/cx="(\d+)"/g,(m,x)=>`cx="${wx+20+(+x)%(ww-40)}"`).replace(/cy="(\d+)"/g,(m,y)=>`cy="${wy+20+(+y)}"`)}<path d="M${wx+20} ${wy+wh-60} Q${wx+ww*0.3} ${wy+wh-100} ${wx+ww/2} ${wy+wh-70} Q${wx+ww*0.7} ${wy+wh-100} ${wx+ww-20} ${wy+wh-70} V${wy+wh-20} H${wx+20}Z" fill="#fff"/><path d="M${wx+ww/2} ${wy+20} V${wy+wh-20} M${wx+20} ${wy+wh/2} H${wx+ww-20}" stroke="#f5e6d3" stroke-width="12"/>
+<path d="M${wx-30} ${wy-10} H${wx+ww+30}" stroke="#166534" stroke-width="28" stroke-linecap="round"/>${[...Array(8)].map((_,i)=>xGlowDot((wx+(ww/7)*i).toFixed(0),wy-2,7,['#ef4444','#facc15','#38bdf8','#f472b6'][i%4],id)).join('')}
 <rect x="0" y="790" width="1600" height="210" fill="#78350f"/><rect x="0" y="780" width="1600" height="16" fill="#451a03"/>
-<g transform="translate(300 790)"><rect x="-200" y="-330" width="400" height="330" fill="#a8a29e"/><rect x="-230" y="-360" width="460" height="40" fill="#57534e"/><rect x="-110" y="-230" width="220" height="230" fill="#1c1917"/><ellipse cx="0" cy="-40" rx="90" ry="120" fill="url(#${id}fire)" class="x-flame"/>${[[-150,-360],[-60,-360],[30,-360],[120,-360]].map(([x,y],i)=>`<path d="M${x} ${y} v40 h-8 q-14 30 14 36 h20 v-76z" fill="${['#dc2626','#16a34a','#dc2626','#16a34a'][i]}"/><rect x="${x-10}" y="${y}" width="32" height="12" fill="#fff"/>`).join('')}</g>
-<g transform="translate(1300 790)">${xPine(0,0,3.2,'#166534',0)}${[...Array(16)].map((_,i)=>{ const yy=-60-((i*37)%380), xx=((i*53)%(220-yy*0.2))-110+yy*0.12; return xGlowDot(xx.toFixed(0),yy,9,['#ef4444','#facc15','#38bdf8','#f472b6','#a78bfa'][i%5],id); }).join('')}<path d="M0 -490 l14 28 l30 4 l-22 20 l6 30 l-28 -14 l-28 14 l6 -30 l-22 -20 l30 -4z" fill="#fde047"/>${xGlowDot(0,-460,14,'#fef08a',id)}
-${lit?[[-140,0,'#dc2626'],[-40,0,'#2563eb'],[80,0,'#16a34a'],[170,0,'#a855f7']].map(([x,y,c])=>`<rect x="${x}" y="${y-70}" width="90" height="70" fill="${c}"/><path d="M${x+45} ${y-70} V${y} M${x} ${y-40} H${x+90}" stroke="#fde047" stroke-width="10"/><path d="M${x+45} ${y-70} q-26 -24 -30 0 M${x+45} ${y-70} q26 -24 30 0" stroke="#fde047" stroke-width="8" fill="none"/>`).join(''):''}</g>`;
-  return XWBG(body); }
+<g transform="translate(${F[0]} 790) scale(${F[1]})"><rect x="-200" y="-330" width="400" height="330" fill="#a8a29e"/><rect x="-230" y="-360" width="460" height="40" fill="#57534e"/><rect x="-110" y="-230" width="220" height="230" fill="#1c1917"/><ellipse cx="0" cy="-40" rx="90" ry="120" fill="url(#${id}fire)" class="x-flame"/>${[[-150,-360],[-60,-360],[30,-360],[120,-360]].map(([x,y],i)=>`<path d="M${x} ${y} v40 h-8 q-14 30 14 36 h20 v-76z" fill="${['#dc2626','#16a34a','#dc2626','#16a34a'][i]}"/><rect x="${x-10}" y="${y}" width="32" height="12" fill="#fff"/>`).join('')}</g>
+<g transform="translate(${TR[0]} 790)">${xPine(0,0,TR[1],'#166534',0)}${[...Array(16)].map((_,i)=>{ const yy=-60-((i*37)%380)*(TR[1]/3.2), xx=(((i*53)%(220-yy*0.2))-110+yy*0.12)*(TR[1]/3.2); return xGlowDot(xx.toFixed(0),yy.toFixed(0),9,['#ef4444','#facc15','#38bdf8','#f472b6','#a78bfa'][i%5],id); }).join('')}<g transform="scale(${TR[1]/3.2})"><path d="M0 -490 l14 28 l30 4 l-22 20 l6 30 l-28 -14 l-28 14 l6 -30 l-22 -20 l30 -4z" fill="#fde047"/>${xGlowDot(0,-460,14,'#fef08a',id)}</g>
+${lit?[[-140,0,'#dc2626'],[-40,0,'#2563eb'],[80,0,'#16a34a'],[170,0,'#a855f7']].map(([x,y,c])=>`<g transform="scale(${Math.min(1,TR[1]/3.2+0.15)})"><rect x="${x}" y="${y-70}" width="90" height="70" fill="${c}"/><path d="M${x+45} ${y-70} V${y} M${x} ${y-40} H${x+90}" stroke="#fde047" stroke-width="10"/><path d="M${x+45} ${y-70} q-26 -24 -30 0 M${x+45} ${y-70} q26 -24 30 0" stroke="#fde047" stroke-width="8" fill="none"/></g>`).join(''):''}</g>`;
+  return XWBG(body).replace('class="w-bg"',`class="w-bg ${port?'x-onlyp':'x-onlyl'}"`); }
 const X_SCENES=[xScene1,xScene2,xScene3,xScene4,xScene5,xScene6,xScene7,xScene8,xScene9,xScene10,xScene11,xScene12];
 const xSceneHTML=(svg,d)=>`<div class="scene">${svg}${xSnowLayer(d)}</div>`;
 
@@ -5716,7 +5758,7 @@ const xSceneHTML=(svg,d)=>`<div class="scene">${svg}${xSnowLayer(d)}</div>`;
 /* ---------- Day 1. Find the partridge: listen to the clues and find the right pear ---------- */
 const XPC=[{k:'green',c:'#84cc16',d:'#4d7c0f'},{k:'yellow',c:'#facc15',d:'#a16207'},{k:'red',c:'#ef4444',d:'#991b1b'}];
 const XROWN=['top','middle','bottom'];
-function xPearSVG(col,big){ const s=big?1:0.72; return `<svg viewBox="0 0 60 72"><g transform="translate(30 40) scale(${s})"><path d="M0 -26 v-8" stroke="#5b3a1e" stroke-width="4" stroke-linecap="round"/><path d="M4 -32 q10 -6 14 2 q-8 4 -14 -2z" fill="#16a34a"/><path d="M0 -26 q-12 12 -10 24 q-14 8 -10 22 q6 14 20 14 q14 0 20 -14 q4 -14 -10 -22 q2 -12 -10 -24z" fill="${col.c}" stroke="${col.d}" stroke-width="2.5"/><ellipse cx="-7" cy="6" rx="4" ry="8" fill="#fff" opacity=".45"/></g></svg>`; }
+function xPearSVG(col,big){ const s=big?1:0.6; return `<svg viewBox="0 0 60 72"><g transform="translate(30 40) scale(${s})"><path d="M0 -26 v-8" stroke="#5b3a1e" stroke-width="4" stroke-linecap="round"/><path d="M4 -32 q10 -6 14 2 q-8 4 -14 -2z" fill="#16a34a"/><path d="M0 -26 q-12 12 -10 24 q-14 8 -10 22 q6 14 20 14 q14 0 20 -14 q4 -14 -10 -22 q2 -12 -10 -24z" fill="${col.c}" stroke="${col.d}" stroke-width="2.5"/><ellipse cx="-7" cy="6" rx="4" ry="8" fill="#fff" opacity=".45"/></g></svg>`; }
 function xg1(area,done){
   const L=lvl('x1'); let miss=0, r=0; const N=3;
   function makeBoard(){ for(let tries=0;tries<400;tries++){
@@ -5950,7 +5992,7 @@ function xg8(area,done){
 }
 
 /* ---------- Day 9. Nine ladies dancing: finish the dance pattern ---------- */
-const XPOSE=['up','out','hip','round'], XPOSEN={up:'arms up',out:'arms out',hip:'hands on hips',round:'arms in a circle'};
+const XPOSE=['up','out','hip','side'], XPOSEN={up:'arms up',out:'arms out',hip:'hands on hips',side:'one arm up'};
 const XTUTU=[['pink','#ec4899','#fbcfe8'],['purple','#8b5cf6','#ddd6fe'],['blue','#0ea5e9','#bae6fd']];
 const xLady=(p,c)=>XLADY({arms:p,coat:XTUTU[c][1],trim:XTUTU[c][2]});
 function xg9(area,done){
@@ -6142,7 +6184,7 @@ function xVerseShow(n,stk,opts){ opts=opts||{};
   xStopSong(); let t=0.4;
   line.textContent=`On the ${XORD[n-1]} day of Christmas...`;
   ph.forEach((x,i)=>{ const at=t; t=xPlay(x.notes,beat,{delay:at,jingle:1});
-    if(i>0) T(()=>{ const el=items[i-1]; el.classList.add('on','pop'); xBurst(el.querySelector('.x-vi'),8); line.textContent=(i===ph.length-1&&n>1?'and ':'')+XGIFTS[x.g].line; },at*1000); });
+    if(i>0) T(()=>{ const el=items[i-1]; el.classList.add('on','pop'); xBurst(el.querySelector('.x-vi'),8); line.textContent=i===ph.length-1&&n>1?'and a partridge in a pear tree!':XGIFTS[x.g].line; },at*1000); });
   T(()=>{ fin(); sfx.chime(); say((n===1?'You found the partridge! ':`You found ${XGIFTS[n-1].sh}! `)+(stk?`And a new sticker: ${stk.n}! `:'')+(n<12?`The music box can sing ${n} ${n===1?'verse':'verses'} now.`:'The music box is ready for the whole song!')); },(t+0.3)*1000);
   skip.onclick=()=>{ sfx.tap(); xStopSong(); fin(); };
   go.onclick=()=>{ sfx.tap(); xStopSong(); if(opts.onEnd) opts.onEnd(); else showMap(); };
@@ -6174,7 +6216,7 @@ function xMap(){
   const wrap=el.querySelector('.x-mapwrap'), tb=el.querySelector('.x-treebox'), bar=el.querySelector('.x-giftbar');
   const fit=()=>{ const r=wrap.getBoundingClientRect(), port=r.height>=r.width*0.9; el.classList.toggle('x-port',port); el.classList.toggle('x-land',!port);
     const br=bar.getBoundingClientRect(); const aw=port?r.width:r.width-br.width-16, ah=port?r.height-br.height-10:r.height;
-    let th=ah, tw=th*0.8; if(tw>aw){ tw=aw; th=tw/0.8; } tb.style.width=tw+'px'; tb.style.height=th+'px'; tb.style.setProperty('--ts',(tw/100).toFixed(2)+'px'); };
+    const asp=port?0.72:0.8; let th=ah, tw=th*asp; if(tw>aw){ tw=aw; th=tw/asp; } tb.style.width=tw+'px'; tb.style.height=th+'px'; tb.style.setProperty('--ts',(tw/100).toFixed(2)+'px'); };
   fit(); T(fit,60); window.onresize=fit;
   el.querySelector('.home').onclick=()=>{ sfx.tap(); showTitle(); };
   el.querySelector('.again').onclick=()=>say(instr);
@@ -6223,7 +6265,7 @@ function xFinale(){
   const row=XGIFTS.map(g=>`<div class="x-pp">${g.a()}</div>`).join('');
   sc.insertAdjacentHTML('beforeend',`<div class="x-parade"><div class="x-ptrack">${row}${row}</div></div>`);
   const btns=sc.querySelector('.btns'); const sing=h(`<button class="pill x-singall">🎶 Sing the whole song</button>`); btns.insertBefore(sing,btns.children[1]);
-  const song=()=>{ xStopSong(); let t=0.3; const ph=xVerse(12); ph.forEach((x,i)=>{ const at=t; t=xPlay(x.notes,0.32,{delay:at,jingle:1}); T(()=>{ showCaption(i===0?'On the twelfth day of Christmas, my true love gave to me...':(i===ph.length-1?'and ':'')+XGIFTS[x.g].line); const o=sc.querySelectorAll('.x-orbit span')[x.g]; if(o){ o.classList.remove('sing'); void o.offsetWidth; o.classList.add('sing'); } },at*1000); }); T(()=>{ confetti(); xGoldRain(50); },t*1000); };
+  const song=()=>{ xStopSong(); let t=0.3; const ph=xVerse(12); ph.forEach((x,i)=>{ const at=t; t=xPlay(x.notes,0.32,{delay:at,jingle:1}); T(()=>{ showCaption(i===0?'On the twelfth day of Christmas, my true love gave to me...':i===ph.length-1?'and a partridge in a pear tree!':XGIFTS[x.g].line); const o=sc.querySelectorAll('.x-orbit span')[x.g]; if(o){ o.classList.remove('sing'); void o.offsetWidth; o.classList.add('sing'); } },at*1000); }); T(()=>{ confetti(); xGoldRain(50); },t*1000); };
   sing.onclick=()=>{ sfx.tap(); song(); };
   T(()=>{ xGoldRain(40); },600);
   T(song,14000);
