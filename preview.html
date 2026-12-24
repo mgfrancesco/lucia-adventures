@@ -1,8 +1,10 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"></head><body style="margin:0;background:#333">
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><style>body{margin:0;background:#333;font:12px sans-serif;color:#fff}.f{position:absolute;overflow:hidden;outline:2px solid #888}.f iframe{border:0;transform-origin:0 0;display:block}</style></head><body>
 <script>
-const q=new URLSearchParams(location.search); const W=+q.get('w')||390, H=+q.get('h')||844, sc=+q.get('s')||1;
-document.write(`<iframe id=f src="index.html" style="width:${W}px;height:${H}px;border:0;transform:scale(${sc});transform-origin:0 0;display:block"></iframe>`);
-const f=document.getElementById('f');
-f.onload=()=>{ const cw=f.contentWindow; setTimeout(()=>{ try{ cw.eval(q.get('do')||''); document.title='ran'; }catch(e){ document.title='ERR '+e.message; } },700); };
-window.run=js=>f.contentWindow.eval(js);
+const q=new URLSearchParams(location.search); const L=(q.get('f')||'390x844@1@0@0,844x390@.7@400@0,1180x820@.42@400@290,820x1180@.42@905@290').split(',');
+let n=0;
+L.forEach((s,i)=>{ const [wh,sc,x,y]=s.split('@'); const [W,H]=wh.split('x').map(Number); const k=+sc;
+  const d=document.createElement('div'); d.className='f'; d.style.cssText=`left:${x}px;top:${y}px;width:${W*k}px;height:${H*k}px`;
+  const f=document.createElement('iframe'); f.src='index.html'; f.style.cssText=`width:${W}px;height:${H}px;transform:scale(${k})`;
+  f.onload=()=>setTimeout(()=>{ try{ f.contentWindow.eval(q.get('do')||''); n++; document.title='ran '+n; }catch(e){ document.title='ERR '+e.message; } },700+i*150);
+  d.appendChild(f); document.body.appendChild(d); });
 </script></body></html>
